@@ -1,26 +1,111 @@
 {
-  "crawledAt": "2026-11-28T16:43:39.849Z",
+  "crawledAt": "2026-11-29T05:52:31.760Z",
   "count": 40,
   "articles": [
     {
-      "title": "Separuh Lebih Asupan Gula Warga +62 Berasal dari Dapur, Jus Buah Termasuk",
-      "url": "https://health.detik.com/diet/d-8773667/separuh-lebih-asupan-gula-warga-62-berasal-dari-dapur-jus-buah-termasuk",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/28/1401137649-1795825709145_169.jpeg?w=360&amp;q=90",
-      "summary": "Riset terbaru menunjukkan lebih dari separuh asupan gula warga +62 datang dari makanan dan minuman yang dibuat sendiri di rumah. Jus buah termasuk di antaranya.",
-      "publishedAt": "Sat, 28 Nov 2026 13:09:44 GMT",
+      "title": "Genetik Vs Kebiasaan Sehari-hari, Mana yang Lebih Pengaruhi Warna Gigi?",
+      "url": "https://health.detik.com/berita-detikhealth/d-8774770/genetik-vs-kebiasaan-sehari-hari-mana-yang-lebih-pengaruhi-warna-gigi",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/09/01/1262270436-1788260750981_169.jpeg?w=360&amp;q=90",
+      "summary": "Banyak orang bertanya-tanya, rona warna gigi lebih banyak ditentukan oleh faktor bawaan sejak lahir atau kebiasaan sehari-hari yang dijalani? Ini faktanya.",
+      "publishedAt": "Sun, 29 Nov 2026 05:09:47 GMT",
       "source": "Detik Health",
       "color": "#e63a2e",
       "trending": true,
       "trendRank": 1
     },
     {
-      "title": "Ricu's Secret Hadirkan Inovasi untuk Gaya Hidup Sehat yang Menyenangkan",
-      "url": "https://health.detik.com/berita-detikhealth/d-8774501/ricus-secret-hadirkan-inovasi-untuk-gaya-hidup-sehat-yang-menyenangkan",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/28/ricus-secret-1795869204569_43.jpeg?w=360&amp;q=90",
-      "summary": "Ricu's Secret hadir untuk memudahkan gaya hidup sehat dengan produk inovatif. Fokus pada nutrisi, serat, dan cita rasa, menjadikan hidup sehat menyenangkan.",
-      "publishedAt": "Sat, 28 Nov 2026 12:36:16 GMT",
+      "title": "Mengapa Terlambat Makan Bisa Membuat Tangan Gemetar? Ini Penjelasannya",
+      "url": "https://jogja.tribunnews.com/kesehatan/1229231/mengapa-terlambat-makan-bisa-membuat-tangan-gemetar-ini-penjelasannya",
+      "image": "https://asset.tribunnews.com/P4dfAkRpD5xkLy_10HWKHsLMBBU=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/ILUSTRASI-Tangan-Gemetar-karena-Terlambat-Makan.jpg",
+      "summary": "Kondisi ini sering berkaitan dengan perubahan kadar gula darah di dalam tubuh.",
+      "publishedAt": "Sun, 29 Nov 2026 04:28:44 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
+    },
+    {
+      "title": "Belajar dari Kasus Bubuk Merica, Ini Pentingnya Mengawasi Penggunaan Pestisida",
+      "url": "https://health.detik.com/berita-detikhealth/d-8774769/belajar-dari-kasus-bubuk-merica-ini-pentingnya-mengawasi-penggunaan-pestisida",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/26/1207411396-1795659319070_169.jpeg?w=360&amp;q=90",
+      "summary": "Penggunaan pestisida menjadi salah satu aspek yang perlu diperhatikan. Pengawasan jadi tantangan tersendiri sejak proses penanaman, penyimpanan, dan pengolahan.",
+      "publishedAt": "Sun, 29 Nov 2026 04:09:06 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e",
+      "trending": true,
+      "trendRank": 6
+    },
+    {
+      "title": "Benarkah Air Gula Bisa Membantu Mengembalikan Energi? Ini Penjelasannya",
+      "url": "https://jogja.tribunnews.com/kesehatan/1229226/benarkah-air-gula-bisa-membantu-mengembalikan-energi-ini-penjelasannya",
+      "image": "https://asset.tribunnews.com/ysmh7kAnOXN_jcsyxqnEN0-3vuU=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/ILUSTRASI-Menuangkan-Gula-ke-Air-Putih.jpg",
+      "summary": "Ketika air gula diminum, kandungan gulanya akan diproses dan masuk ke dalam darah.",
+      "publishedAt": "Sun, 29 Nov 2026 03:12:21 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
+    },
+    {
+      "title": "Kapan 'Diet Suntik' Diperlukan? Dokter Beberkan Aturannya",
+      "url": "https://health.detik.com/diet/d-8774768/kapan-diet-suntik-diperlukan-dokter-beberkan-aturannya",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/29/466320510-1795898600012_169.jpeg?w=360&amp;q=90",
+      "summary": "Ramainya pro-kontra 'suntik reta' atau Retatrutide untuk mengatasi obesitas memunculkan pertanyaan. Kapan sebenarnya terapi semacam itu sebenarnya diperlukan?",
+      "publishedAt": "Sun, 29 Nov 2026 03:09:03 GMT",
       "source": "Detik Health",
       "color": "#e63a2e"
+    },
+    {
+      "title": "Kenapa Warna Gigi Tak Selalu Bisa Putih Meski Sudah Sangat Bersih? Ini Kata Pakar",
+      "url": "https://health.detik.com/berita-detikhealth/d-8774767/kenapa-warna-gigi-tak-selalu-bisa-putih-meski-sudah-sangat-bersih-ini-kata-pakar",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/29/2255549959-1795897877000_169.jpeg?w=360&amp;q=90",
+      "summary": "Banyak orang mengira gigi alami yang sehat seharusnya berwarna putih bersih layaknya kertas. Faktanya warna gigi tidak selalu bisa dibikin benar-benar putih.",
+      "publishedAt": "Sun, 29 Nov 2026 02:09:41 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
+      "title": "Kenapa Membaca Nada Pesan Chat Bisa Diartikan Berbeda? Ini Penjelasannya - Halaman 2",
+      "url": "https://jogja.tribunnews.com/kesehatan/1229224/kenapa-membaca-nada-pesan-chat-bisa-diartikan-berbeda-ini-penjelasannya?page=2",
+      "image": "https://asset.tribunnews.com/IBU9LGmqcY1nZ4HBxus4Z2NVthg=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/ILUSTRASI-Bermain-Ponsel-Sebelum-Tidur.jpg",
+      "summary": "Berbeda dengan percakapan langsung, pesan teks tidak selalu dilengkapi petunjuk, seperti ekspresi wajah atau intonasi suara. - Halaman 2",
+      "publishedAt": "Sun, 29 Nov 2026 02:06:04 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
+    },
+    {
+      "title": "Cara Kerja 'Suntik Reta', Obat Diet yang Lagi Viral Diburu di Black Market",
+      "url": "https://health.detik.com/diet/d-8774766/cara-kerja-suntik-reta-obat-diet-yang-lagi-viral-diburu-di-black-market",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/29/1382159889-1795897215836_169.jpeg?w=360&amp;q=90",
+      "summary": "Suntik reta atau Retatrutide banyak disoroti karena diklaim bisa menurunkan berat badan dengan cepat. Cara kerjanya menekan nafsu makan dan pembakaran energi.",
+      "publishedAt": "Sun, 29 Nov 2026 01:09:45 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
+      "title": "Prabowo Akui Takut Dokter: Saya Dulu Tentara tapi Nervous Lihat Suntikan",
+      "url": "https://kesehatan.liputan6.com/persona/read/8344619/prabowo-akui-takut-dokter-saya-dulu-tentara-tapi-nervous-lihat-suntikan",
+      "image": "https://cdn1-production-images-kly.akamaized.net/k5H0X7YllMEUeGXof7tira-A_Cg=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9408276/original/032369400_1795919047-55678236826_238f381c8e_k.jpg",
+      "summary": "Presiden Prabowo mengenang pengalaman bertemu dokter tentara saat ia muda dulu.",
+      "publishedAt": "Sun, 29 Nov 2026 00:48:42 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
+    },
+    {
+      "title": "Marak Kecanduan ChatGPT, Banyak Orang Pilih Curhat ke AI",
+      "url": "https://health.detik.com/berita-detikhealth/d-8774408/marak-kecanduan-chatgpt-banyak-orang-pilih-curhat-ke-ai",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/08/07/ilustrasi-main-hp-1786094605321_169.jpeg?w=360&amp;q=90",
+      "summary": "Kecanduan chatbot AI meningkat, dengan pengguna merasa terikat emosional. Pakar kesehatan mendesak pengakuan kecanduan ini sebagai gangguan mental serius.",
+      "publishedAt": "Sat, 28 Nov 2026 23:08:15 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
+      "title": "Boyong Dokter Spesialis, Malaysia Healthcare Fasilitasi Warga Semarang Konsultasi dengan Pakar",
+      "url": "https://www.tribunnews.com/kesehatan/7917933/boyong-dokter-spesialis-malaysia-healthcare-fasilitasi-warga-semarang-konsultasi-dengan-pakar",
+      "image": "https://asset.tribunnews.com/9OrSq8OiQcd5HrW7vOrDxf3c6f8=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/Liau-Chai-Jiun-8767213JKKJ.jpg",
+      "summary": "Malaysia Healthcare Travel Council (MHTC) memperluas jangkauan layanan wisata medisnya di Jawa Tengah lewat Health Talks Series.",
+      "publishedAt": "Sat, 28 Nov 2026 19:07:00 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400",
+      "trending": true,
+      "trendRank": 9
     },
     {
       "title": "Prabowo Terima Laporan Setiap Kabupaten Kini Sudah Punya CT Scan",
@@ -34,31 +119,20 @@
       "trendRank": 4
     },
     {
+      "title": "Siswi di Malang Meninggal, Ortu Perlu Kenali Tanda Anak Jadi Pelaku Bullying",
+      "url": "https://health.detik.com/berita-detikhealth/d-8774449/siswi-di-malang-meninggal-ortu-perlu-kenali-tanda-anak-jadi-pelaku-bullying",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2016/08/25/53e7d566-bc94-45ee-8314-a5272295324a_169.jpg?w=360&amp;q=90",
+      "summary": "Tragedi meninggalnya siswi di Malang mengingatkan orang tua untuk mengenali tanda anak pelaku perundungan. Pentingnya peran keluarga dalam pencegahan.",
+      "publishedAt": "Sat, 28 Nov 2026 11:51:46 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
       "title": "Resmikan RS Harkit-Tokushukai, Prabowo Harap Warga Tak Berobat ke Luar Negeri",
       "url": "https://health.detik.com/berita-detikhealth/d-8774391/resmikan-rs-harkit-tokushukai-prabowo-harap-warga-tak-berobat-ke-luar-negeri",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/28/presiden-prabowo-subianto-meresmikan-gedung-harapan-kita-tokushukai-1795856486217_169.jpeg?w=360&amp;q=90",
       "summary": "Prabowo meresmikan RS Harkit-Tokushukai, berharap warga tidak perlu berobat ke luar negeri. Fasilitas modern ini mendukung keadilan sosial dan akses kesehatan.",
       "publishedAt": "Sat, 28 Nov 2026 11:16:59 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e",
-      "trending": true,
-      "trendRank": 6
-    },
-    {
-      "title": "Ortu Wajib Tahu, Ini Tanda-tanda Anak Kekurangan Zat Besi",
-      "url": "https://health.detik.com/diet/d-8773660/ortu-wajib-tahu-ini-tanda-tanda-anak-kekurangan-zat-besi",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/03/13/2184362055-1773375466314_169.jpeg?w=360&amp;q=90",
-      "summary": "Anak yang tetap aktif tak selalu berarti baik-baik saja. Kekurangan zat besi bisa muncul perlahan dan luput dari perhatian lantaran tak terlihat ada masalah.",
-      "publishedAt": "Sat, 28 Nov 2026 10:09:53 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
-      "title": "Anak Picky Eater, Bagaimana Memastikan Asupan Zat Besi Tercukupi?",
-      "url": "https://health.detik.com/diet/d-8773621/anak-picky-eater-bagaimana-memastikan-asupan-zat-besi-tercukupi",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/02/04/adv-1770187288197_169.png?w=360&amp;q=90",
-      "summary": "Anak yang pilih-pilih makanan atau picky eater kerap membuat orang tua khawatir. Bagaimana kebutuhan zat besi bisa terpenuhi kalau asupannya tak seimbang?",
-      "publishedAt": "Sat, 28 Nov 2026 08:08:52 GMT",
       "source": "Detik Health",
       "color": "#e63a2e"
     },
@@ -72,40 +146,15 @@
       "color": "#d35400"
     },
     {
-      "title": "Kasus Bullying Siswi SMA di Malang, Kepala BKKBN Soroti Rapuhnya Pengasuhan",
-      "url": "https://health.detik.com/berita-detikhealth/d-8774058/kasus-bullying-siswi-sma-di-malang-kepala-bkkbn-soroti-rapuhnya-pengasuhan",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2024/02/21/ilustrasi-bullying_169.jpeg?w=360&amp;q=90",
-      "summary": "Kepala BKKBN Wihaji soroti rapuhnya pengasuhan setelah kasus bullying siswi SMA di Malang. Ia dorong orang tua terapkan pengasuhan positif.",
-      "publishedAt": "Sat, 28 Nov 2026 07:02:04 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
-      "title": "Gofar Hilman Disarankan Coba Japanese Walking, Gimana Sih Caranya?",
-      "url": "https://health.detik.com/kebugaran/d-8773579/gofar-hilman-disarankan-coba-japanese-walking-gimana-sih-caranya",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2024/11/20/ilustrasi-olahraga-jalan-kaki_169.jpeg?w=360&amp;q=90",
-      "summary": "Japanese walking, metode jalan kaki interval, mudah dilakukan dan bermanfaat bagi kesehatan. Rutin melakukannya dapat tingkatkan kebugaran dan kesehatan mental.",
-      "publishedAt": "Sat, 28 Nov 2026 03:03:01 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
       "title": "Dokter Magang Singapura Rekam 874 Rekan Kerja di Toilet RS",
       "url": "https://www.liputan6.com/global/read/8343533/dokter-magang-singapura-rekam-874-rekan-kerja-di-toilet-rs",
       "image": "https://cdn0-production-images-kly.akamaized.net/3GOVTeXoqHGvLsB4vkNl6riwhRg=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/5099595/original/076851300_1737187075-1737186206385_mimpi-masuk-rumah-sakit-menurut-islam.jpg",
       "summary": "Dokter magang asal Singapura ditahan di Melbourne setelah merekam ratusan rekan kerja di toilet rumah sakit.",
       "publishedAt": "Sat, 28 Nov 2026 00:00:40 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22"
-    },
-    {
-      "title": "Saran Dokter Jika Asupan Zat Besi Anak Belum Tercukupi dari Makanan Sehari-hari",
-      "url": "https://health.detik.com/berita-detikhealth/d-8773581/saran-dokter-jika-asupan-zat-besi-anak-belum-tercukupi-dari-makanan-sehari-hari",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/28/1193154264-1795801186107_169.jpeg?w=360&amp;q=90",
-      "summary": "Memilih susu untuk anak yang picky eater penting untuk memenuhi gizi seimbang. Susu terfortifikasi membantu menutup kekurangan zat besi dan vitamin C.",
-      "publishedAt": "Fri, 27 Nov 2026 23:09:02 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 3
     },
     {
       "title": "Cuma 10 Menit, Ini Rutinitas Self Care Harian untuk Menjaga Kesehatan Fisik dan Mental",
@@ -145,9 +194,7 @@
       "summary": "Jantung berdebar meski tidak berolahraga terkadang membuat seseorang merasa khawatir",
       "publishedAt": "Fri, 27 Nov 2026 09:40:22 GMT",
       "source": "Tribunnews.com",
-      "color": "#d35400",
-      "trending": true,
-      "trendRank": 9
+      "color": "#d35400"
     },
     {
       "title": "Kalium Darah Rendah Bisa Ganggu Irama Jantung, Ini Penyebabnya",
@@ -156,7 +203,9 @@
       "summary": "Kadar kalium dalam darah yang rendah terkadang tidak menimbulkan gejala, tetapi tetap bisa berdampak pada kesehatan.",
       "publishedAt": "Fri, 27 Nov 2026 08:40:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b"
+      "color": "#c0392b",
+      "trending": true,
+      "trendRank": 7
     },
     {
       "title": "Surabaya Raih Dua Penghargaan Kemenkes, Perkuat Pengendalian Superbug dan Layanan Kesehatan Tradisional",
@@ -170,33 +219,13 @@
       "trendRank": 10
     },
     {
-      "title": "Sering Makan Terlalu Cepat? Kenali Dampaknya bagi Pencernaan",
-      "url": "https://jogja.tribunnews.com/kesehatan/1229087/sering-makan-terlalu-cepat-kenali-dampaknya-bagi-pencernaan",
-      "image": "https://asset.tribunnews.com/SZM9SWT2O9V09_58Ay6fEPEBiwg=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/ILUSTRASI-Orang-Makan-dengan-Cepat.jpg",
-      "summary": "Ketika makan terlalu cepat, tubuh memiliki waktu yang lebih sedikit untuk mengunyah dan mengenali rasa kenyang.",
-      "publishedAt": "Fri, 27 Nov 2026 06:09:18 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
-    },
-    {
-      "title": "Amran Bocorkan Isi Obrolan dengan Sugiono Saat Cek Kesehatan",
-      "url": "https://www.liputan6.com/news/read/8343678/amran-bocorkan-isi-obrolan-dengan-sugiono-saat-cek-kesehatan",
-      "image": "https://cdn1-production-images-kly.akamaized.net/0YdfRxCmZvY0XlgJneACGNIPkTU=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9407226/original/028796200_1795760002-Screenshot_2026-11-27_095949.jpg",
-      "summary": "Amran mengatakan, suasana pertemuan berlangsung akrab. Keduanya tidak membahas hal yang serius",
-      "publishedAt": "Fri, 27 Nov 2026 06:08:43 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
-    },
-    {
       "title": "Dokter Richard Lee Dituntut 3 Tahun Penjara Terkait Dugaan Produk Ilegal",
       "url": "https://www.liputan6.com/showbiz/read/8343645/dokter-richard-lee-dituntut-3-tahun-penjara-terkait-dugaan-produk-ilegal",
       "image": "https://cdn1-production-images-kly.akamaized.net/gqro_TF7HCkZNXYvwi-MMKQ_JfQ=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9407177/original/006443700_1795757896-1200.jpg",
       "summary": "Selain hukuman penjara, jaksa meminta Richard Lee langsung ditahan di rutan. Simak selengkapnya di sini.",
       "publishedAt": "Fri, 27 Nov 2026 05:38:15 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22",
-      "trending": true,
-      "trendRank": 3
+      "color": "#e67e22"
     },
     {
       "title": "54 Persen Masyarakat Indonesia Kehilangan Gigi di Usia Produktif, Ini Penyebabnya",
@@ -232,18 +261,7 @@
       "summary": "BPJS Kesehatan nonaktif? Jangan khawatir, peserta bisa mengajukan pengaktifan kembali lewat WhatsApp PANDAWA tanpa harus datang ke kantor BPJS.",
       "publishedAt": "Fri, 27 Nov 2026 04:05:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b",
-      "trending": true,
-      "trendRank": 7
-    },
-    {
-      "title": "Kenapa Makanan Asin Bisa Membuat Cepat Haus? Ini Penjelasannya",
-      "url": "https://jogja.tribunnews.com/kesehatan/1229072/kenapa-makanan-asin-bisa-membuat-cepat-haus-ini-penjelasannya",
-      "image": "https://asset.tribunnews.com/q10Q2PtFz562ge0Q8nBYXEMoqSo=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/ILUSTRASI-Makanan-Asin.jpg",
-      "summary": "Untuk menjaga keseimbangan cairan dan mineral, tubuh akan memberi sinyal berupa rasa haus, sehingga terdorong untuk minum.",
-      "publishedAt": "Fri, 27 Nov 2026 04:01:17 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
+      "color": "#c0392b"
     },
     {
       "title": "BPOM Temukan Kosmetik Ilegal Senilai Rp131,8 Miliar, Mayoritas Dijual di Marketplace",
@@ -329,15 +347,6 @@
       "color": "#2c3e50"
     },
     {
-      "title": "Sentul City Gandeng IPB University Bangun Pusat Riset Kesehatan Berstandar Internasional",
-      "url": "https://www.tempo.co/info-tempo/sentul-city-gandeng-ipb-university-bangun-pusat-riset-kesehatan-berstandar-internasional-2306793",
-      "image": null,
-      "summary": "Sentul City Gandeng IPB University Bangun Pusat Riset Kesehatan Berstandar Internasional Tempo.co",
-      "publishedAt": "Thu, 26 Nov 2026 13:14:00 GMT",
-      "source": "Tempo.co",
-      "color": "#2c3e50"
-    },
-    {
       "title": "Kanker Paru Bukan Cuma Soal Perokok, Stigma Bikin Pasien Takut Berobat",
       "url": "https://health.kompas.com/read/26K26192700168/kanker-paru-bukan-cuma-soal-perokok-stigma-bikin-pasien-takut-berobat?source=wp_terkini",
       "image": "https://asset.kompas.com/crops/RceTANri1mQmFU7bo6MjkJZ341Y=/0x0:800x533/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2019/12/11/5df0da0fc37bf.jpg",
@@ -356,13 +365,13 @@
       "color": "#2c3e50"
     },
     {
-      "title": "BPOM Ungkap Hasil Uji Laboratorium Kopi Indonesia yang Ditahan di Taiwan karena Residu Pestisida - Halaman 2",
-      "url": "https://m.tribunnews.com/kesehatan/7916838/bpom-ungkap-hasil-uji-laboratorium-kopi-indonesia-yang-ditahan-di-taiwan-karena-residu-pestisida?page=2",
-      "image": "https://asset.tribunnews.com/_UCbYHB8NlMvJQgLvA7XO6YE0U4=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/ilustrasi-biji-kopi-luwak.jpg",
-      "summary": "BPOM umumkan hasil pengujian biji kopi asal Indonesia yang sebelumnya ditahan otoritas Taiwan karena mengandung residu pestisida. - Halaman 2",
-      "publishedAt": "Thu, 26 Nov 2026 06:50:28 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
+      "title": "Calon Wakil Presiden Jalani Pemeriksaan Kesehatan",
+      "url": "https://www.tempo.co/foto/arsip/calon-wakil-presiden-jalani-pemeriksaan-kesehatan-2306753",
+      "image": null,
+      "summary": "Calon Wakil Presiden Jalani Pemeriksaan Kesehatan Tempo.co",
+      "publishedAt": "Thu, 26 Nov 2026 04:30:00 GMT",
+      "source": "Tempo.co",
+      "color": "#2c3e50"
     },
     {
       "title": "Bayang-bayang Risiko Kebocoran Data Genom BGSi",
@@ -372,15 +381,6 @@
       "publishedAt": "Thu, 26 Nov 2026 03:15:00 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50"
-    },
-    {
-      "title": "Jangan Salah Kaprah, Dokter Jelaskan Fakta Medis Penyakit Lupus - Halaman 4",
-      "url": "https://m.tribunnews.com/kesehatan/7916335/jangan-salah-kaprah-dokter-jelaskan-fakta-medis-penyakit-lupus?page=4",
-      "image": "https://asset.tribunnews.com/D7VXd5COQrV6XZf0bFsBm1bO4Ig=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/dr-Ratih-Pramuningtyas.jpg",
-      "summary": "Inilah sejumlah mitos dan fakta seputar penyakit lupus, termasuk faktor penyebab, penularan, pengobatan, hingga pentingnya menjaga kondisi tubuh. - Halaman 4",
-      "publishedAt": "Wed, 25 Nov 2026 07:31:00 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
     }
   ]
 }
