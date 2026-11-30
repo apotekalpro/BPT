@@ -1,22 +1,136 @@
 {
-  "crawledAt": "2026-11-29T16:50:42.974Z",
+  "crawledAt": "2026-11-30T06:31:27.045Z",
   "count": 40,
   "articles": [
     {
-      "title": "Kenali 3 Bahan Aktif yang Membantu Menjaga Kesehatan Kulit Kepala, Ada Niacinamide",
-      "url": "https://health.kompas.com/read/26K29224940968/kenali-3-bahan-aktif-yang-membantu-menjaga-kesehatan-kulit-kepala-ada-niacinamide",
-      "image": "https://asset.kompas.com/crops/VYk6-vDauJJVOWJVP6EsguHagRw=/0x0:993x662/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2022/08/12/62f6056121ec4.jpg",
-      "summary": "Dokter menjelaskan 3 bahan aktif yang membantu menjaga kesehatan kulit kepala, mulai dari mengatasi ketombe hingga menjaga skin barrier.",
-      "publishedAt": "Sun, 29 Nov 2026 15:49:00 GMT",
+      "title": "Bullying Makin Marak, Ini Saran Psikolog untuk Para Guru di Sekolah",
+      "url": "https://health.detik.com/berita-detikhealth/d-8776382/bullying-makin-marak-ini-saran-psikolog-untuk-para-guru-di-sekolah",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2024/08/09/ilustrasi-wanita-depresi_169.jpeg?w=360&amp;q=90",
+      "summary": "Kasus perundungan yang menyebabkan kematian siswi 17 tahun di Malang menyoroti pentingnya peran sekolah dalam mencegah kekerasan di kalangan remaja.",
+      "publishedAt": "Mon, 30 Nov 2026 06:12:39 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
+      "title": "Beda Fungsi VABE untuk Tumor Jinak dan Dugaan Kanker Payudara",
+      "url": "https://health.kompas.com/read/26K30130657868/beda-fungsi-vabe-untuk-tumor-jinak-dan-dugaan-kanker-payudara",
+      "image": "https://asset.kompas.com/crops/N9MUyW8Z2nNUP5vezwDLo2aFyAk=/103x0:1183x720/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/11/30/6b0cef11d13b2.jpeg",
+      "summary": "Dokter spesialis bedah onkologi menegaskan teknologi vakum bukan terapi utama kanker payudara, melainkan alat diagnostik sampel berukuran kecil.",
+      "publishedAt": "Mon, 30 Nov 2026 06:06:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b",
+      "trending": true,
+      "trendRank": 2
+    },
+    {
+      "title": "IDAI Perbarui Rekomendasi Imunisasi Anak 2027, Ini 8 Hal yang Perlu Diketahui Orangtua",
+      "url": "https://health.kompas.com/read/26K30122000868/idai-perbarui-rekomendasi-imunisasi-anak-2027-ini-8-hal-yang-perlu-diketahui",
+      "image": "https://asset.kompas.com/crops/4jK5MM0enDOdmM4psxe43M7vxhc=/0x0:1000x667/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2023/09/19/65092aed87da2.jpg",
+      "summary": "IDAI memperbarui jadwal imunisasi anak 2027. Simak 8 perubahan rekomendasi vaksin influenza, polio, tifoid, dengue, hingga HPV yang perlu diketahui.",
+      "publishedAt": "Mon, 30 Nov 2026 05:20:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b"
     },
     {
-      "title": "Tensi Tinggi Tak Selalu Bergejala, Tahu-tahu Jantung Jebol",
-      "url": "https://health.detik.com/berita-detikhealth/d-8775167/tensi-tinggi-tak-selalu-bergejala-tahu-tahu-jantung-jebol",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2025/09/05/1472000200-1757023745239_169.jpeg?w=360&amp;q=90",
-      "summary": "Hipertensi yang kronis dan tak tertangani dapat membebani kerja jantung. Kabar buruknya lagi, kondisi ini kerap terabaikan karena memang tak bergejala.",
-      "publishedAt": "Sun, 29 Nov 2026 13:09:18 GMT",
+      "title": "Cara Membersihkan Gigi Tiruan yang Benar Menurut Dokter, Jangan Hanya Sebelum Tidur",
+      "url": "https://health.kompas.com/read/26K30121600068/cara-membersihkan-gigi-tiruan-yang-benar-menurut-dokter-jangan-hanya-sebelum-tidur",
+      "image": "https://asset.kompas.com/crops/UgkNoyydm51jROlAF1b9lgvHtr0=/0x0:1500x1000/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/11/30/6b0cf51683635.jpg",
+      "summary": "Merawat gigi tiruan ternyata lebih menantang daripada membuatnya. Simak cara membersihkan gigi tiruan yang benar menurut dokter.",
+      "publishedAt": "Mon, 30 Nov 2026 05:16:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b",
+      "trending": true,
+      "trendRank": 7
+    },
+    {
+      "title": "Gejala HIV Tahap Awal Sulit Dikenali, Mirip Banyak Penyakit",
+      "url": "https://kesehatan.liputan6.com/info-sehat/read/8345088/gejala-hiv-tahap-awal-sulit-dikenali-mirip-banyak-penyakit",
+      "image": "https://cdn1-production-images-kly.akamaized.net/zm4NvJbAoje_9hsRR3tt3QBuxO0=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4767437/original/034487500_1709974364-bermix-studio-Gg6OrxUotLQ-unsplash.jpg",
+      "summary": "Gejala HIV tahap awal sulit dikenali karena mirip flu dan penyakit lain. Kenali tanda serta cara tesnya.",
+      "publishedAt": "Mon, 30 Nov 2026 04:29:01 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
+    },
+    {
+      "title": "Psikolog Ungkap Alasan Anak Bisa Jadi Pelaku Bullying-Picu Kematian",
+      "url": "https://health.detik.com/berita-detikhealth/d-8776182/psikolog-ungkap-alasan-anak-bisa-jadi-pelaku-bullying-picu-kematian",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/29/aksi-solidaritas-suarakan-gerakan-antiperundungan-1795946564948_169.jpeg?w=360&amp;q=90",
+      "summary": "Viral aksi pengeroyokan yang dilakukan sejumlah siswi berujung maut. Kenapa ada anak yang bisa melakukan hal sekeji itu?",
+      "publishedAt": "Mon, 30 Nov 2026 04:26:54 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
+      "title": "Mayapada Hospital Kenalkan VABE, Angkat Benjolan Payudara Minim Luka",
+      "url": "https://health.kompas.com/read/26K30111102368/mayapada-hospital-kenalkan-vabe-angkat-benjolan-payudara-minim-luka",
+      "image": "https://asset.kompas.com/crops/N9MUyW8Z2nNUP5vezwDLo2aFyAk=/103x0:1183x720/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/11/30/6b0cef11d13b2.jpeg",
+      "summary": "VABE mengangkat benjolan jinak payudara lewat satu sayatan sekitar 8 mm dengan panduan USG. Dokter jelaskan siapa yang cocok dan risikonya.",
+      "publishedAt": "Mon, 30 Nov 2026 04:11:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b"
+    },
+    {
+      "title": "BGN Targetkan Seluruh Dapur MBG Terpantau CCTV Terpusat pada 2027",
+      "url": "https://health.detik.com/berita-detikhealth/d-8776070/bgn-targetkan-seluruh-dapur-mbg-terpantau-cctv-terpusat-pada-2027",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2025/12/25/ilustrasi-mbg-1766632589617_169.jpeg?w=360&amp;q=90",
+      "summary": "Badan Gizi Nasional menargetkan semua dapur program Makan Bergizi Gratis terhubung CCTV pada 2027 untuk pengawasan lebih ketat dan pemantauan operasional.",
+      "publishedAt": "Mon, 30 Nov 2026 03:18:21 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
+      "title": "Rahasia Panjang Umur Warren Buffett hingga 96 Tahun, Ngaku Masih Doyan Junk Food",
+      "url": "https://health.detik.com/berita-detikhealth/d-8775963/rahasia-panjang-umur-warren-buffett-hingga-96-tahun-ngaku-masih-doyan-junk-food",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2020/08/31/warren-buffett-suka-fast-food-2_169.jpeg?w=360&amp;q=90",
+      "summary": "Warren Buffett, 96 tahun, tetap aktif meski pola makannya tidak sehat. Temukan rahasia umur panjangnya dari kebahagiaan hingga keterlibatan sosial.",
+      "publishedAt": "Mon, 30 Nov 2026 02:15:47 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
+      "title": "Wajah Sering Merah dan Muncul Bintik Mirip Jerawat, Waspadai Rosacea",
+      "url": "https://health.kompas.com/read/26K30083500168/wajah-sering-merah-dan-muncul-bintik-mirip-jerawat-waspadai-rosacea",
+      "image": "https://asset.kompas.com/crops/XGKe0PFHE-Pi4ZLYnTajwcM1e0s=/0x265:1066x976/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2025/04/18/6802258549666.jpeg",
+      "summary": "Rosacea dapat menyerupai jerawat biasa, tetapi memiliki gejala dan pemicu kekambuhan yang berbeda.",
+      "publishedAt": "Mon, 30 Nov 2026 01:35:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b"
+    },
+    {
+      "title": "Apa Perbedaan Virus dan Bakteri? Ini Penjelasan Lengkapnya",
+      "url": "https://jogja.tribunnews.com/kesehatan/1229278/apa-perbedaan-virus-dan-bakteri-ini-penjelasan-lengkapnya",
+      "image": "https://asset.tribunnews.com/Fu2yJllqmKk4IAnBNDXcHnNjdlM=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/ILUSTRASI-Virus-dan-Bakteri.jpg",
+      "summary": "Virus dan bakteri merupakan organisme berukuran sangat kecil yang dapat memengaruhi kesehatan.",
+      "publishedAt": "Mon, 30 Nov 2026 00:43:11 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
+    },
+    {
+      "title": "Penyakit Pernapasan Renggut 270 Ribu Nyawa Tiap Tahun",
+      "url": "https://kesehatan.liputan6.com/info-sehat/read/8344763/penyakit-pernapasan-renggut-270-ribu-nyawa-tiap-tahun",
+      "image": "https://cdn0-production-images-kly.akamaized.net/-vySDxB-5vgctk7MKnwiGmbrq_c=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/3225877/original/004447000_1599018585-257568-P4GDK9-284.jpg",
+      "summary": "Bukan cuma stroke serta penyakit jantung dan ginjal yang menyebabkan tingginya angka kematian tiap tahun.",
+      "publishedAt": "Mon, 30 Nov 2026 00:00:21 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 8
+    },
+    {
+      "title": "Di Balik Aroma yang Khas, Sereh Punya Beragam Manfaat Bagi Tubuh",
+      "url": "https://jogja.tribunnews.com/kesehatan/1229267/di-balik-aroma-yang-khas-sereh-punya-beragam-manfaat-bagi-tubuh",
+      "image": "https://asset.tribunnews.com/o4aL_ucomj32UoL6Xpg-DIC6Vnc=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/ILUSTRASI-minum-sereh.jpg",
+      "summary": "Sereh merupakan tanaman herbal yang sering dimanaatkan untuk bumbu masakan dan minuman tradisional.",
+      "publishedAt": "Sun, 29 Nov 2026 22:59:56 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
+    },
+    {
+      "title": "Penting! Dokter Beberkan Cara Efektif Selamatkan Henti Jantung",
+      "url": "https://health.detik.com/berita-detikhealth/d-8775823/penting-dokter-beberkan-cara-efektif-selamatkan-henti-jantung",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2023/12/23/1460992314_169.jpeg?w=360&amp;q=90",
+      "summary": "Apa yang akan dilakukan jika tiba-tiba melihat seseorang pingsan dan tidak sadarkan diri? Siapapun bisa belajar memberikan pertolongan untuk henti jantung.",
+      "publishedAt": "Sun, 29 Nov 2026 22:06:04 GMT",
       "source": "Detik Health",
       "color": "#e63a2e"
     },
@@ -38,9 +152,7 @@
       "summary": "Membiarkan celah gigi kosong dapat memicu pergeseran gigi lain hingga karies. Simak alasan pentingnya segera memakai gigi tiruan.",
       "publishedAt": "Sun, 29 Nov 2026 12:45:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b",
-      "trending": true,
-      "trendRank": 2
+      "color": "#c0392b"
     },
     {
       "title": "Benarkah Makin Tua Makin Mudah Kehilangan Gigi? Ini Kata Dokter",
@@ -49,18 +161,7 @@
       "summary": "Benarkah bertambahnya usia membuat gigi cepat hilang? Dokter ungkap bahwa usia lanjut hanyalah faktor pemberat, bukan penyebab utama.",
       "publishedAt": "Sun, 29 Nov 2026 11:45:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b",
-      "trending": true,
-      "trendRank": 7
-    },
-    {
-      "title": "Waspadai Efek Keseringan Doomscrolling Sebelum Tidur, Gen Z Perlu Tahu Nih!",
-      "url": "https://health.detik.com/berita-detikhealth/d-8775457/waspadai-efek-keseringan-doomscrolling-sebelum-tidur-gen-z-perlu-tahu-nih",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/07/17/ilustrasi-main-hp-1784301698622_169.jpeg?w=360&amp;q=90",
-      "summary": "Hati-hati, kebanyakan doomscrolling sebelum tidur dapat menyebabkan masalah kesehatan serius. Masih banyak dilakukan oleh Gen Z!",
-      "publishedAt": "Sun, 29 Nov 2026 11:02:16 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
+      "color": "#c0392b"
     },
     {
       "title": "Sulit Menahan BAB hingga Keluar Tanpa Kontrol, Waspadai Gejala Kanker Kolorektal",
@@ -72,13 +173,15 @@
       "color": "#c0392b"
     },
     {
-      "title": "Resistansi Antibiotik dan Ilusi Kesehatan yang Terkotak-kotak",
-      "url": "https://health.kompas.com/read/26K29162000868/resistansi-antibiotik-dan-ilusi-kesehatan-yang-terkotak-kotak?source=kolom",
-      "image": "https://asset.kompas.com/crops/fUGmijR7poyiTRIe8S_pEQipHNg=/9x100:1059x800/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2024/11/13/6734ab45712d7.jpg",
-      "summary": "Jangan sampai generasi mendatang mewarisi dunia dengan ribuan jenis obat, tapi kehilangan kemampuan menyembuhkan infeksi yang paling sederhana.",
-      "publishedAt": "Sun, 29 Nov 2026 09:20:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
+      "title": "Viral Kisah Wanita Bogor Idap Kanker Tiroid di Usia 29, Ini Gejala Awalnya",
+      "url": "https://health.detik.com/true-story/d-8775312/viral-kisah-wanita-bogor-idap-kanker-tiroid-di-usia-29-ini-gejala-awalnya",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/29/viral-wanita-bogor-kena-kanker-tiroid-di-usia-29-tahun-1795934358958_169.jpeg?w=360&amp;q=90",
+      "summary": "Viral kisah wanita Bogor kena kanker tiroid di usia 29 tahun. Sederet gejala ini menjadi tanda awal sebelum diagnosisnya diketahui.",
+      "publishedAt": "Sun, 29 Nov 2026 09:02:06 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e",
+      "trending": true,
+      "trendRank": 1
     },
     {
       "title": "Prabowo Ingin Semua Puskesmas Direnovasi-Ada Ambulans Udara Tiap Provinsi",
@@ -89,7 +192,7 @@
       "source": "Detik Health",
       "color": "#e63a2e",
       "trending": true,
-      "trendRank": 1
+      "trendRank": 6
     },
     {
       "title": "Waspadai Ancaman ISPA pada Anak dan Lansia, Kenali Gejala Bahaya hingga Cara Pencegahannya",
@@ -103,76 +206,11 @@
       "trendRank": 4
     },
     {
-      "title": "Cerita Pengguna 'Suntik Reta' Ilegal, Beli Online gara-gara Gemuk Bikin Tak Percaya Diri",
-      "url": "https://health.detik.com/diet/d-8774772/cerita-pengguna-suntik-reta-ilegal-beli-online-gara-gara-gemuk-bikin-tak-percaya-diri",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/02/15/663848802-1771096377143_169.jpeg?w=360&amp;q=90",
-      "summary": "Tren penggunaan 'suntik reta' menjadi polemik lantaran izin edar dan keamanannya masih dipertanyakan. Faktanya, obat ini banyak dicari lewat jalur pasar gelap.",
-      "publishedAt": "Sun, 29 Nov 2026 06:09:44 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
-      "title": "Jangan Asal Melarang, Ini Cara Mendidik Anak agar Disiplin Tanpa Banyak Drama - Halaman 2",
-      "url": "https://m.tribunnews.com/kesehatan/7918026/jangan-asal-melarang-ini-cara-mendidik-anak-agar-disiplin-tanpa-banyak-drama?page=2",
-      "image": "https://asset.tribunnews.com/qvJ-t4vdOb1K6DA7aq5qV5A6b7c=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/tak-bayar-iuran-ketua-rw-usir-siswa-paud-di-tangerang_20211118_175101.jpg",
-      "summary": "Kamila Assegaf, anggota Momsquad menjelaskan pola asuhnya agar anak disiplin yaitu selalu menjelaskan alasan dari setiap larangan dan aturan. - Halaman 2",
-      "publishedAt": "Sun, 29 Nov 2026 05:18:00 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
-    },
-    {
-      "title": "Genetik Vs Kebiasaan Sehari-hari, Mana yang Lebih Pengaruhi Warna Gigi?",
-      "url": "https://health.detik.com/berita-detikhealth/d-8774770/genetik-vs-kebiasaan-sehari-hari-mana-yang-lebih-pengaruhi-warna-gigi",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/09/01/1262270436-1788260750981_169.jpeg?w=360&amp;q=90",
-      "summary": "Banyak orang bertanya-tanya, rona warna gigi lebih banyak ditentukan oleh faktor bawaan sejak lahir atau kebiasaan sehari-hari yang dijalani? Ini faktanya.",
-      "publishedAt": "Sun, 29 Nov 2026 05:09:47 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e",
-      "trending": true,
-      "trendRank": 6
-    },
-    {
-      "title": "Kenali Tanda Awal Gigi Berlubang, Muncul Bercak Putih pada Gigi - Halaman 3",
-      "url": "https://m.tribunnews.com/kesehatan/7918019/kenali-tanda-awal-gigi-berlubang-muncul-bercak-putih-pada-gigi?page=3",
-      "image": "https://asset.tribunnews.com/qwN1vecvA_Pqxt0CmngNHBuD2ww=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/Kesehatan-gigi-susu-h.jpg",
-      "summary": "Dokter menjelaskan bercak putih bisa menjadi tanda awal gigi berlubang sehingga penting rutin memeriksakan gigi. - Halaman 3",
-      "publishedAt": "Sun, 29 Nov 2026 05:00:00 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
-    },
-    {
-      "title": "Belajar dari Kasus Bubuk Merica, Ini Pentingnya Mengawasi Penggunaan Pestisida",
-      "url": "https://health.detik.com/berita-detikhealth/d-8774769/belajar-dari-kasus-bubuk-merica-ini-pentingnya-mengawasi-penggunaan-pestisida",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/26/1207411396-1795659319070_169.jpeg?w=360&amp;q=90",
-      "summary": "Penggunaan pestisida menjadi salah satu aspek yang perlu diperhatikan. Pengawasan jadi tantangan tersendiri sejak proses penanaman, penyimpanan, dan pengolahan.",
-      "publishedAt": "Sun, 29 Nov 2026 04:09:06 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
-      "title": "Kapan 'Diet Suntik' Diperlukan? Dokter Beberkan Aturannya",
-      "url": "https://health.detik.com/diet/d-8774768/kapan-diet-suntik-diperlukan-dokter-beberkan-aturannya",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/29/466320510-1795898600012_169.jpeg?w=360&amp;q=90",
-      "summary": "Ramainya pro-kontra 'suntik reta' atau Retatrutide untuk mengatasi obesitas memunculkan pertanyaan. Kapan sebenarnya terapi semacam itu sebenarnya diperlukan?",
-      "publishedAt": "Sun, 29 Nov 2026 03:09:03 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
-      "title": "Kenapa Warna Gigi Tak Selalu Bisa Putih Meski Sudah Sangat Bersih? Ini Kata Pakar",
-      "url": "https://health.detik.com/berita-detikhealth/d-8774767/kenapa-warna-gigi-tak-selalu-bisa-putih-meski-sudah-sangat-bersih-ini-kata-pakar",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/29/2255549959-1795897877000_169.jpeg?w=360&amp;q=90",
-      "summary": "Banyak orang mengira gigi alami yang sehat seharusnya berwarna putih bersih layaknya kertas. Faktanya warna gigi tidak selalu bisa dibikin benar-benar putih.",
-      "publishedAt": "Sun, 29 Nov 2026 02:09:41 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
-      "title": "Kenapa Membaca Nada Pesan Chat Bisa Diartikan Berbeda? Ini Penjelasannya - Halaman 2",
-      "url": "https://jogja.tribunnews.com/kesehatan/1229224/kenapa-membaca-nada-pesan-chat-bisa-diartikan-berbeda-ini-penjelasannya?page=2",
-      "image": "https://asset.tribunnews.com/IBU9LGmqcY1nZ4HBxus4Z2NVthg=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/ILUSTRASI-Bermain-Ponsel-Sebelum-Tidur.jpg",
-      "summary": "Berbeda dengan percakapan langsung, pesan teks tidak selalu dilengkapi petunjuk, seperti ekspresi wajah atau intonasi suara. - Halaman 2",
-      "publishedAt": "Sun, 29 Nov 2026 02:06:04 GMT",
+      "title": "Mengapa Terlambat Makan Bisa Membuat Tangan Gemetar? Ini Penjelasannya",
+      "url": "https://jogja.tribunnews.com/kesehatan/1229231/mengapa-terlambat-makan-bisa-membuat-tangan-gemetar-ini-penjelasannya",
+      "image": "https://asset.tribunnews.com/P4dfAkRpD5xkLy_10HWKHsLMBBU=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/ILUSTRASI-Tangan-Gemetar-karena-Terlambat-Makan.jpg",
+      "summary": "Kondisi ini sering berkaitan dengan perubahan kadar gula darah di dalam tubuh.",
+      "publishedAt": "Sun, 29 Nov 2026 04:28:44 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400"
     },
@@ -184,6 +222,15 @@
       "publishedAt": "Sun, 29 Nov 2026 00:48:42 GMT",
       "source": "Liputan6.com",
       "color": "#e67e22"
+    },
+    {
+      "title": "Siswi Tewas Dikeroyok di Malang, Waspadai Tanda Bahaya Anak Jadi Pelaku Bullying",
+      "url": "https://health.detik.com/berita-detikhealth/d-8774763/siswi-tewas-dikeroyok-di-malang-waspadai-tanda-bahaya-anak-jadi-pelaku-bullying",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/28/2-mobil-polisi-dibakar-massa-saat-geruduk-rumah-abh-yang-keroyok-silva-hingga-tewas-1795830846854_169.jpeg?w=360&amp;q=90",
+      "summary": "Perundungan atau bullying berujung siswi tewas dikeroyok di Malang jadi pengingat bagi para orang tua. Psikolog mengingatkan risiko anak jadi pelaku bullying.",
+      "publishedAt": "Sun, 29 Nov 2026 00:07:01 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
     },
     {
       "title": "Boyong Dokter Spesialis, Malaysia Healthcare Fasilitasi Warga Semarang Konsultasi dengan Pakar",
@@ -206,33 +253,22 @@
       "trendRank": 9
     },
     {
-      "title": "Tak Cukup CT Scan, Prabowo Ingin Tiap Kabupaten Punya Alat Medis Canggih",
-      "url": "https://www.liputan6.com/news/read/8344406/tak-cukup-ct-scan-prabowo-ingin-tiap-kabupaten-punya-alat-medis-canggih",
-      "image": "https://cdn1-production-images-kly.akamaized.net/ASCKpkBxfiyUS4J1ybfPjDDwyIY=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9406827/original/093084700_1795694662-Screenshot_20261126_181357_YouTube.jpg",
-      "summary": "Prabowo menegaskan komitmen pemerintah untuk meningkatkan pemerataan layanan kesehatan di seluruh Indonesia.",
-      "publishedAt": "Sat, 28 Nov 2026 10:20:35 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
-    },
-    {
       "title": "Prabowo Kelakar Enggan Masuk Ruang Operasi Usai Didoakan Menkes Berumur 100 Tahun - Halaman 2",
-      "url": "https://m.tribunnews.com/kesehatan/7917841/prabowo-kelakar-enggan-masuk-ruang-operasi-usai-didoakan-menkes-berumur-100-tahun?page=2",
-      "image": "https://asset.tribunnews.com/HmNuzUWCfIQN29Mfau9imUawoaw=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/Ngab-Owo-Prabowo-Subianto-13421sdgsd.jpg",
-      "summary": "Presiden Prabowo Subianto berkelakar enggan masuk ke ruang operasi saat meresmikan Gedung Harapan Kita–Tokushukai di Jakarta Barat - Halaman 2",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZGhJTEk1TURkSmdWZ0ZrUk5mYWstVHlMRXVyS3FOeXVHWXpHNk5uSzE1TXlrSFNVaS1URk0yNUVlVE53NHNLbFM0eW5nZ1NrQURqa2E4QnhGUWZ0dHMtemJ1alZFay0tbDFCSzFUZWJRcFpwQUo3M1VwVHhFZmxnYWc3TlcwSVJJT0Fpb2xvSnhkemZkZUQzMXo1NUttck1OQS1RU05JSEdQNVBuUFBFQnFhOFNfZUEybUpSTlhvYVd1Z2pyb0xYSUVMNA?oc=5",
+      "image": null,
+      "summary": "Prabowo Kelakar Enggan Masuk Ruang Operasi Usai Didoakan Menkes Berumur 100 Tahun - Halaman 2 Tribunnews.com",
       "publishedAt": "Sat, 28 Nov 2026 09:00:27 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400"
     },
     {
       "title": "Dokter Magang Singapura Rekam 874 Rekan Kerja di Toilet RS",
-      "url": "https://www.liputan6.com/global/read/8343533/dokter-magang-singapura-rekam-874-rekan-kerja-di-toilet-rs",
-      "image": "https://cdn0-production-images-kly.akamaized.net/3GOVTeXoqHGvLsB4vkNl6riwhRg=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/5099595/original/076851300_1737187075-1737186206385_mimpi-masuk-rumah-sakit-menurut-islam.jpg",
-      "summary": "Dokter magang asal Singapura ditahan di Melbourne setelah merekam ratusan rekan kerja di toilet rumah sakit.",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb0FQMmtqVWZScE1KZzcxdC1LN05qWGg3VmZpYWFZRExTTnpaNk5VTVNiSEktMWZJaWxNbmdHcHAtR0dyVkFkT0dTaHRPSEFQUnVIaENNVWNWRkhzcVVXdnlMbTV3WThRRXd0T3I5blZqbG9nSmtHY2V3TG1acmQtRHAzWE1YM1VlbFdXVzlDeVg0d2loZWt4M09ENGxiWFY2MnNjRE5R0gGbAUFVX3lxTFBkRVJVdUxNS01VTHpMU2VUZ0dwS2hiZmhVSmdqU1VSSnBYZ0NzYUlWYWx3RnNieWtoWUJlQXRaeVFKdW5oQ21fQXNHR0pPZkpnc29hWTFjdUIybUVsNE1oQk5Kb3lXSHQ3X0dGRXZOVW9FY0NkME9mOE5CbjN1Z2dVTldBWkFFQURzand4NjR2ODJ3QmpsMkR2Q2Rj?oc=5",
+      "image": null,
+      "summary": "Dokter Magang Singapura Rekam 874 Rekan Kerja di Toilet RS Liputan6.com",
       "publishedAt": "Sat, 28 Nov 2026 00:00:40 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22",
-      "trending": true,
-      "trendRank": 8
+      "color": "#e67e22"
     },
     {
       "title": "Cuma 10 Menit, Ini Rutinitas Self Care Harian untuk Menjaga Kesehatan Fisik dan Mental",
@@ -242,15 +278,6 @@
       "publishedAt": "Fri, 27 Nov 2026 14:00:30 GMT",
       "source": "Liputan6.com",
       "color": "#e67e22"
-    },
-    {
-      "title": "RS Awal Bros Kembangkan 28 Layanan Unggulan di Riau dan Kepri",
-      "url": "https://health.kompas.com/read/26K27195100568/rs-awal-bros-kembangkan-28-layanan-unggulan-di-riau-dan-kepri?source=wp_terkini",
-      "image": "https://asset.kompas.com/crops/jX1mC89zI6nSNAJ06SwYhU_zGPo=/408x442:3672x2618/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/11/25/6b06ab38625bd.jpg",
-      "summary": "RS Awal Bros raih penghargaan atas penyediaan layanan kesehatan spesialistik di Kepulauan Riau dan Riau. ",
-      "publishedAt": "Fri, 27 Nov 2026 12:51:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
     },
     {
       "title": "BKKBN dan Kemensos Perkuat Pendampingan Kesehatan Mental Siswa Sekolah Rakyat",
@@ -271,15 +298,6 @@
       "color": "#d35400"
     },
     {
-      "title": "Kalium Darah Rendah Bisa Ganggu Irama Jantung, Ini Penyebabnya",
-      "url": "https://health.kompas.com/read/26K27154000668/kalium-darah-rendah-bisa-ganggu-irama-jantung-ini-penyebabnya",
-      "image": "https://asset.kompas.com/crops/xLlfxRdiMOZWuX1oTq92PA21npQ=/159x699:1428x1546/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2024/11/04/6728bfa083504.png",
-      "summary": "Kadar kalium dalam darah yang rendah terkadang tidak menimbulkan gejala, tetapi tetap bisa berdampak pada kesehatan.",
-      "publishedAt": "Fri, 27 Nov 2026 08:40:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
-    },
-    {
       "title": "Surabaya Raih Dua Penghargaan Kemenkes, Perkuat Pengendalian Superbug dan Layanan Kesehatan Tradisional",
       "url": "https://www.tempo.co/politik/surabaya-raih-dua-penghargaan-kemenkes-perkuat-pengendalian-superbug-dan-layanan-kesehatan-tradisional-2306901",
       "image": null,
@@ -298,24 +316,6 @@
       "publishedAt": "Fri, 27 Nov 2026 05:38:15 GMT",
       "source": "Liputan6.com",
       "color": "#e67e22"
-    },
-    {
-      "title": "BRI Peduli Salurkan 843 Ambulans dan Gelar Cek Kesehatan Gratis bagi 20 Ribu Warga",
-      "url": "https://www.liputan6.com/bisnis/read/8343595/bri-peduli-salurkan-843-ambulans-dan-gelar-cek-kesehatan-gratis-bagi-20-ribu-warga",
-      "image": "https://cdn1-production-images-kly.akamaized.net/OI7X_-RazU2IsO-_UJpx7XpEXOI=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9407122/original/030769800_1795753155-WhatsApp_Image_2026-11-23_at_10.44.30__1_.jpeg",
-      "summary": "BRI Peduli memperkuat layanan kesehatan masyarakat melalui penyaluran ambulans dan cek kesehatan gratis bagi puluhan ribu warga pada Hari Kesehatan Nasional.",
-      "publishedAt": "Fri, 27 Nov 2026 04:48:52 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
-    },
-    {
-      "title": "Cara Mengaktifkan Kembali BPJS Kesehatan yang Nonaktif lewat WhatsApp",
-      "url": "https://health.kompas.com/read/26K27110500568/cara-mengaktifkan-kembali-bpjs-kesehatan-yang-nonaktif-lewat-whatsapp",
-      "image": "https://asset.kompas.com/crops/3jWZSoowniCcSmfInK1CTLyaT6U=/256x277:2304x1643/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/02/19/6996abe096841.jpeg",
-      "summary": "BPJS Kesehatan nonaktif? Jangan khawatir, peserta bisa mengajukan pengaktifan kembali lewat WhatsApp PANDAWA tanpa harus datang ke kantor BPJS.",
-      "publishedAt": "Fri, 27 Nov 2026 04:05:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
     },
     {
       "title": "Kemendukbangga Luncurkan Uji Coba Survei Demografi dan Kesehatan Indonesia 2027",
@@ -356,15 +356,6 @@
       "color": "#2c3e50"
     },
     {
-      "title": "Sentul City Gandeng IPB University Bangun Pusat Riset Kesehatan Berstandar Internasional",
-      "url": "https://www.tempo.co/info-tempo/sentul-city-gandeng-ipb-university-bangun-pusat-riset-kesehatan-berstandar-internasional-2306793",
-      "image": null,
-      "summary": "Sentul City Gandeng IPB University Bangun Pusat Riset Kesehatan Berstandar Internasional Tempo.co",
-      "publishedAt": "Thu, 26 Nov 2026 13:14:00 GMT",
-      "source": "Tempo.co",
-      "color": "#2c3e50"
-    },
-    {
       "title": "Calon Wakil Presiden Jalani Pemeriksaan Kesehatan",
       "url": "https://www.tempo.co/foto/arsip/calon-wakil-presiden-jalani-pemeriksaan-kesehatan-2306753",
       "image": null,
@@ -379,6 +370,15 @@
       "image": null,
       "summary": "Bayang-bayang Risiko Kebocoran Data Genom BGSi Tempo.co",
       "publishedAt": "Thu, 26 Nov 2026 03:15:00 GMT",
+      "source": "Tempo.co",
+      "color": "#2c3e50"
+    },
+    {
+      "title": "BPJS Umumkan Pemenang Healthkathon 2026, Ajak Anak Muda Perkuat Ekosistem JKN",
+      "url": "https://www.tempo.co/politik/bpjs-umumkan-pemenang-healthkathon-2026-ajak-anak-muda-perkuat-ekosistem-jkn--2306610",
+      "image": null,
+      "summary": "BPJS Umumkan Pemenang Healthkathon 2026, Ajak Anak Muda Perkuat Ekosistem JKN Tempo.co",
+      "publishedAt": "Wed, 25 Nov 2026 11:14:00 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50"
     }
