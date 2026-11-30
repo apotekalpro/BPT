@@ -1,5 +1,5 @@
 {
-  "crawledAt": "2026-11-30T14:58:22.692Z",
+  "crawledAt": "2026-11-30T20:58:20.198Z",
   "count": 40,
   "articles": [
     {
@@ -14,15 +14,6 @@
       "trendRank": 5
     },
     {
-      "title": "Perhimpunan Dokter Jiwa Angkat Bicara soal Bullying Berujung Maut di Malang",
-      "url": "https://health.detik.com/berita-detikhealth/d-8777170/perhimpunan-dokter-jiwa-angkat-bicara-soal-bullying-berujung-maut-di-malang",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/29/aksi-solidaritas-suarakan-gerakan-antiperundungan-1795946564783_169.jpeg?w=360&amp;q=90",
-      "summary": "PDSKJI menyoroti kasus kekerasan antarremaja yang mengakibatkan kematian siswi di Malang. Mereka menekankan pentingnya perlindungan dan keadilan bagi korban.",
-      "publishedAt": "Mon, 30 Nov 2026 13:05:49 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
       "title": "Biaya Angkat Benjolan Payudara dengan Teknik VABE di Mayapada Hospital",
       "url": "https://health.kompas.com/read/26K30200300168/biaya-angkat-benjolan-payudara-dengan-teknik-vabe-di-mayapada-hospital",
       "image": "https://asset.kompas.com/crops/59ELGulb8qgfi1aYuENQ5FhJdY0=/83x0:1211x752/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/11/30/6b0d036f5efd4.jpeg",
@@ -31,7 +22,7 @@
       "source": "Kompas.com",
       "color": "#c0392b",
       "trending": true,
-      "trendRank": 2
+      "trendRank": 7
     },
     {
       "title": "Berita Kementerian Kesehatan Iran Hari Ini - Kabar Terbaru Terkini",
@@ -44,7 +35,7 @@
     },
     {
       "title": "Tak Perlu ke Luar Negeri, Layanan Kanker Payudara Terpadu Ada di MHJS",
-      "url": "https://health.kompas.com/read/26K30191300968/tak-perlu-ke-luar-negeri-layanan-kanker-payudara-terpadu-ada-di-mhjs",
+      "url": "https://health.kompas.com/read/26K30191300968/tak-perlu-ke-luar-negeri-layanan-kanker-payudara-terpadu-ada-di-mhjs?source=sorotan",
       "image": "https://asset.kompas.com/crops/b-vtvwiM-L0jVYgAWR_IEianPBI=/1x0:1600x1066/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/11/25/6b06d44e26444.jpeg",
       "summary": "Didukung teknologi mamografi 3D, PET/CT Scan, hingga kolaborasi tim Tumor Board, layanan payudara MHJS dirancang dalam satu atap.",
       "publishedAt": "Mon, 30 Nov 2026 12:13:00 GMT",
@@ -80,7 +71,7 @@
     },
     {
       "title": "Dokter Ungkap 2 Jenis Ketombe, Ada yang Disebabkan Jamur dan Autoimun",
-      "url": "https://health.kompas.com/read/26K30172500768/dokter-ungkap-2-jenis-ketombe-ada-yang-disebabkan-jamur-dan-autoimun",
+      "url": "https://health.kompas.com/read/26K30172500768/dokter-ungkap-2-jenis-ketombe-ada-yang-disebabkan-jamur-dan-autoimun?source=wp_terkini",
       "image": "https://asset.kompas.com/crops/OhDDeQzxfGXVlPoHZai1bFYSaO8=/0x0:826x551/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2024/03/06/65e84479b7f4d.jpg",
       "summary": "Perbedaan ketombe dengan sisik kecil yang umumnya disebabkan jamur dan sisik besar yang berkaitan dengan psoriasis.",
       "publishedAt": "Mon, 30 Nov 2026 10:25:00 GMT",
@@ -115,6 +106,15 @@
       "color": "#e67e22"
     },
     {
+      "title": "Anak Mendadak Takut Sekolah dan Menyendiri? Awas, Kenali Tanda-tanda Bullying",
+      "url": "https://health.detik.com/berita-detikhealth/d-8776653/anak-mendadak-takut-sekolah-dan-menyendiri-awas-kenali-tanda-tanda-bullying",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/29/aksi-solidaritas-suarakan-gerakan-antiperundungan-1795946564868_169.jpeg?w=360&amp;q=90",
+      "summary": "Kasus perundungan yang menewaskan siswi kelas XII SMAN 7 Kota Malang, Jawa Timur, menjadi pengingat pentingnya mengenali perubahan perilaku siswa.",
+      "publishedAt": "Mon, 30 Nov 2026 08:14:52 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
       "title": "1.465 Calon Jemaah Haji Tak Penuhi Syarat Kesehatan",
       "url": "https://www.liputan6.com/news/read/8345338/1465-calon-jemaah-haji-tak-penuhi-syarat-kesehatan",
       "image": "https://cdn1-production-images-kly.akamaized.net/vyL75j36wYTLU3b6TuZUIrI4Q9w=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4858180/original/029627600_1717939832-WhatsApp_Image_2024-05-29_at_10.56.30.jpeg",
@@ -135,6 +135,15 @@
       "color": "#e67e22"
     },
     {
+      "title": "Tubuh Tetap Berbau setelah Mandi, Waspadai Kondisi Trimethylaminuria - Halaman 3",
+      "url": "https://jogja.tribunnews.com/kesehatan/1229328/tubuh-tetap-berbau-setelah-mandi-waspadai-kondisi-trimethylaminuria?page=3",
+      "image": "https://asset.tribunnews.com/Ni0sVSUyeRklrGEslLplSmdgDyE=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/Ilustrasi-Bau-Badan.jpg",
+      "summary": "Kenapa, pada sebagian orang bau badan tetap muncul meskipun sudah membersihkan diri? - Halaman 3",
+      "publishedAt": "Mon, 30 Nov 2026 07:50:41 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
+    },
+    {
       "title": "Benjolan Payudara Tak Terasa Nyeri Justru Perlu Diwaspadai, Kenapa?",
       "url": "https://health.kompas.com/read/26K30142100068/benjolan-payudara-tak-terasa-nyeri-justru-perlu-diwaspadai-kenapa-?source=terkini_artikel",
       "image": "https://asset.kompas.com/crops/_DEDRm_Og00c1HElTloBcgTe6tw=/0x0:1536x1024/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/06/19/6a3545e4a1a3e.png",
@@ -142,6 +151,15 @@
       "publishedAt": "Mon, 30 Nov 2026 07:21:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b"
+    },
+    {
+      "title": "Cuaca Tak Menentu Bikin Gampang Sakit, Dokter Gizi Beberkan Cara Jaga Imun",
+      "url": "https://health.detik.com/diet/d-8776483/cuaca-tak-menentu-bikin-gampang-sakit-dokter-gizi-beberkan-cara-jaga-imun",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/01/01/ilustrasi-flu-1767242908536_169.jpeg?w=360&amp;q=90",
+      "summary": "Perubahan cuaca mempengaruhi daya tahan tubuh. Dokter gizi menyarankan beberapa vitamin dan makanan agar imunitas tetap terjaga.",
+      "publishedAt": "Mon, 30 Nov 2026 07:12:25 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
     },
     {
       "title": "Beda Fungsi VABE untuk Tumor Jinak dan Dugaan Kanker Payudara",
@@ -152,11 +170,11 @@
       "source": "Kompas.com",
       "color": "#c0392b",
       "trending": true,
-      "trendRank": 7
+      "trendRank": 2
     },
     {
       "title": "IDAI Perbarui Rekomendasi Imunisasi Anak 2027, Ini 8 Hal yang Perlu Diketahui Orangtua",
-      "url": "https://health.kompas.com/read/26K30122000868/idai-perbarui-rekomendasi-imunisasi-anak-2027-ini-8-hal-yang-perlu-diketahui",
+      "url": "https://health.kompas.com/read/26K30122000868/idai-perbarui-rekomendasi-imunisasi-anak-2027-ini-8-hal-yang-perlu-diketahui?source=wp_terkini",
       "image": "https://asset.kompas.com/crops/4jK5MM0enDOdmM4psxe43M7vxhc=/0x0:1000x667/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2023/09/19/65092aed87da2.jpg",
       "summary": "IDAI memperbarui jadwal imunisasi anak 2027. Simak 8 perubahan rekomendasi vaksin influenza, polio, tifoid, dengue, hingga HPV yang perlu diketahui.",
       "publishedAt": "Mon, 30 Nov 2026 05:20:00 GMT",
@@ -182,10 +200,19 @@
       "color": "#e67e22"
     },
     {
-      "title": "Apa Perbedaan Virus dan Bakteri? Ini Penjelasan Lengkapnya",
-      "url": "https://jogja.tribunnews.com/kesehatan/1229278/apa-perbedaan-virus-dan-bakteri-ini-penjelasan-lengkapnya",
+      "title": "Wajah Sering Merah dan Muncul Bintik Mirip Jerawat, Waspadai Rosacea",
+      "url": "https://health.kompas.com/read/26K30083500168/wajah-sering-merah-dan-muncul-bintik-mirip-jerawat-waspadai-rosacea?source=terkini_artikel",
+      "image": "https://asset.kompas.com/crops/XGKe0PFHE-Pi4ZLYnTajwcM1e0s=/0x265:1066x976/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2025/04/18/6802258549666.jpeg",
+      "summary": "Rosacea dapat menyerupai jerawat biasa, tetapi memiliki gejala dan pemicu kekambuhan yang berbeda.",
+      "publishedAt": "Mon, 30 Nov 2026 01:35:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b"
+    },
+    {
+      "title": "Apa Perbedaan Virus dan Bakteri? Ini Penjelasan Lengkapnya - Halaman 2",
+      "url": "https://jogja.tribunnews.com/kesehatan/1229278/apa-perbedaan-virus-dan-bakteri-ini-penjelasan-lengkapnya?page=2",
       "image": "https://asset.tribunnews.com/Fu2yJllqmKk4IAnBNDXcHnNjdlM=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/ILUSTRASI-Virus-dan-Bakteri.jpg",
-      "summary": "Virus dan bakteri merupakan organisme berukuran sangat kecil yang dapat memengaruhi kesehatan.",
+      "summary": "Virus dan bakteri merupakan organisme berukuran sangat kecil yang dapat memengaruhi kesehatan. - Halaman 2",
       "publishedAt": "Mon, 30 Nov 2026 00:43:11 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400"
@@ -220,15 +247,6 @@
       "trendRank": 6
     },
     {
-      "title": "Tensi Tinggi Tak Selalu Bergejala, Tahu-tahu Jantung Jebol",
-      "url": "https://health.detik.com/berita-detikhealth/d-8775167/tensi-tinggi-tak-selalu-bergejala-tahu-tahu-jantung-jebol",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2025/09/05/1472000200-1757023745239_169.jpeg?w=360&amp;q=90",
-      "summary": "Hipertensi yang kronis dan tak tertangani dapat membebani kerja jantung. Kabar buruknya lagi, kondisi ini kerap terabaikan karena memang tak bergejala.",
-      "publishedAt": "Sun, 29 Nov 2026 13:09:18 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
       "title": "Presiden Prabowo Mau Berantas Tuberkulosis, Cek Kesehatan Gratis Digelar di Pesantrean",
       "url": "https://enamplus.liputan6.com/tv/read/8344854/presiden-prabowo-mau-berantas-tuberkulosis-cek-kesehatan-gratis-digelar-di-pesantrean",
       "image": "https://cdn1-production-images-kly.akamaized.net/PtRn7A9V7sruL5xXw_qZ7sr9ybQ=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/thumbnails/9408573/original/012078100_1795957213-pov-ckg-digital-a4c308.jpg",
@@ -238,15 +256,6 @@
       "color": "#e67e22",
       "trending": true,
       "trendRank": 3
-    },
-    {
-      "title": "Gigi Tanggal Harus Segera Diganti, Dokter Ungkap Dampaknya jika Dibiarkan",
-      "url": "https://health.kompas.com/read/26K29194500268/gigi-tanggal-harus-segera-diganti-dokter-ungkap-dampaknya-jika-dibiarkan?source=wp_terkini",
-      "image": "https://asset.kompas.com/crops/aap-sYapUWfsUuXGP-Tu46bgFe8=/0x0:1920x1280/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2025/06/16/68500b5503f20.jpg",
-      "summary": "Membiarkan celah gigi kosong dapat memicu pergeseran gigi lain hingga karies. Simak alasan pentingnya segera memakai gigi tiruan.",
-      "publishedAt": "Sun, 29 Nov 2026 12:45:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
     },
     {
       "title": "Viral Kisah Wanita Bogor Idap Kanker Tiroid di Usia 29, Ini Gejala Awalnya",
@@ -271,20 +280,11 @@
       "trendRank": 4
     },
     {
-      "title": "Mengapa Terlambat Makan Bisa Membuat Tangan Gemetar? Ini Penjelasannya",
-      "url": "https://jogja.tribunnews.com/kesehatan/1229231/mengapa-terlambat-makan-bisa-membuat-tangan-gemetar-ini-penjelasannya",
-      "image": "https://asset.tribunnews.com/P4dfAkRpD5xkLy_10HWKHsLMBBU=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/ILUSTRASI-Tangan-Gemetar-karena-Terlambat-Makan.jpg",
-      "summary": "Kondisi ini sering berkaitan dengan perubahan kadar gula darah di dalam tubuh.",
-      "publishedAt": "Sun, 29 Nov 2026 04:28:44 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
-    },
-    {
-      "title": "Kenapa Membaca Nada Pesan Chat Bisa Diartikan Berbeda? Ini Penjelasannya",
-      "url": "https://jogja.tribunnews.com/kesehatan/1229224/kenapa-membaca-nada-pesan-chat-bisa-diartikan-berbeda-ini-penjelasannya",
-      "image": "https://asset.tribunnews.com/IBU9LGmqcY1nZ4HBxus4Z2NVthg=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/ILUSTRASI-Bermain-Ponsel-Sebelum-Tidur.jpg",
-      "summary": "Berbeda dengan percakapan langsung, pesan teks tidak selalu dilengkapi petunjuk, seperti ekspresi wajah atau intonasi suara.",
-      "publishedAt": "Sun, 29 Nov 2026 02:06:04 GMT",
+      "title": "Kenali Tanda Awal Gigi Berlubang, Muncul Bercak Putih pada Gigi - Halaman 3",
+      "url": "https://m.tribunnews.com/kesehatan/7918019/kenali-tanda-awal-gigi-berlubang-muncul-bercak-putih-pada-gigi?page=3",
+      "image": "https://asset.tribunnews.com/qwN1vecvA_Pqxt0CmngNHBuD2ww=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/Kesehatan-gigi-susu-h.jpg",
+      "summary": "Dokter menjelaskan bercak putih bisa menjadi tanda awal gigi berlubang sehingga penting rutin memeriksakan gigi. - Halaman 3",
+      "publishedAt": "Sun, 29 Nov 2026 05:00:00 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400"
     },
@@ -351,9 +351,7 @@
       "summary": "Dari Polindes hingga Posyandu, Upaya Harita Nickel Perluas Akses Kesehatan di Pulau Obi Tempo.co",
       "publishedAt": "Thu, 26 Nov 2026 17:00:00 GMT",
       "source": "Tempo.co",
-      "color": "#2c3e50",
-      "trending": true,
-      "trendRank": 10
+      "color": "#2c3e50"
     },
     {
       "title": "Siasat Akun Dokter Palsu AI Menjual Obat Ilegal",
@@ -362,16 +360,9 @@
       "summary": "Siasat Akun Dokter Palsu AI Menjual Obat Ilegal Tempo.co",
       "publishedAt": "Thu, 26 Nov 2026 16:11:00 GMT",
       "source": "Tempo.co",
-      "color": "#2c3e50"
-    },
-    {
-      "title": "Calon Wakil Presiden Jalani Pemeriksaan Kesehatan",
-      "url": "https://www.tempo.co/foto/arsip/calon-wakil-presiden-jalani-pemeriksaan-kesehatan-2306753",
-      "image": null,
-      "summary": "Calon Wakil Presiden Jalani Pemeriksaan Kesehatan Tempo.co",
-      "publishedAt": "Thu, 26 Nov 2026 04:30:00 GMT",
-      "source": "Tempo.co",
-      "color": "#2c3e50"
+      "color": "#2c3e50",
+      "trending": true,
+      "trendRank": 10
     },
     {
       "title": "Bayang-bayang Risiko Kebocoran Data Genom BGSi",
@@ -379,6 +370,15 @@
       "image": null,
       "summary": "Bayang-bayang Risiko Kebocoran Data Genom BGSi Tempo.co",
       "publishedAt": "Thu, 26 Nov 2026 03:15:00 GMT",
+      "source": "Tempo.co",
+      "color": "#2c3e50"
+    },
+    {
+      "title": "BPJS Umumkan Pemenang Healthkathon 2026, Ajak Anak Muda Perkuat Ekosistem JKN",
+      "url": "https://www.tempo.co/politik/bpjs-umumkan-pemenang-healthkathon-2026-ajak-anak-muda-perkuat-ekosistem-jkn--2306610",
+      "image": null,
+      "summary": "BPJS Umumkan Pemenang Healthkathon 2026, Ajak Anak Muda Perkuat Ekosistem JKN Tempo.co",
+      "publishedAt": "Wed, 25 Nov 2026 11:14:00 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50"
     }
