@@ -1,7 +1,16 @@
 {
-  "crawledAt": "2026-12-01T14:35:18.159Z",
+  "crawledAt": "2026-12-01T22:19:54.428Z",
   "count": 40,
   "articles": [
+    {
+      "title": "Kisah Nurlina Rasakan Manfaat Layanan Kesehatan Pascabanjir Sibolga",
+      "url": "https://www.liputan6.com/news/read/8346419/kisah-nurlina-rasakan-manfaat-layanan-kesehatan-pascabanjir-sibolga",
+      "image": "https://cdn1-production-images-kly.akamaized.net/gs_4H69s9e7NBfeUtlifQ4um9PQ=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9410308/original/049146200_1796140427-WhatsApp_Image_2026-12-01_at_22.46.44.jpeg",
+      "summary": "Kehadiran dokter membuat keluarganya lebih mudah memperoleh pemeriksaan dan pengobatan.",
+      "publishedAt": "Tue, 01 Dec 2026 15:50:07 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
+    },
     {
       "title": "8 Tipe Orang yang Perlu Dijauhi agar Bahagia, untuk Jaga Kesehatan Emosional",
       "url": "https://www.liputan6.com/citizen6/read/8346219/tipe-orang-yang-perlu-dijauhi-agar-bahagia",
@@ -38,7 +47,7 @@
       "source": "Kompas.com",
       "color": "#c0392b",
       "trending": true,
-      "trendRank": 2
+      "trendRank": 7
     },
     {
       "title": "10 Twibbon Hari AIDS Sedunia 2026, Kenali Cara Penularan dan Pencegahan HIV-AIDS",
@@ -46,15 +55,6 @@
       "image": "https://akcdn.detik.net.id/community/media/visual/2023/05/12/ilustrasi-hiv_169.jpeg?w=360&amp;q=90",
       "summary": "Hari AIDS Sedunia diperingati setiap 1 Desember untuk melawan stigma HIV. Tema Ending AIDS Starts with Access, menekankan pentingnya akses layanan kesehatan.",
       "publishedAt": "Tue, 01 Dec 2026 08:33:54 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
-      "title": "Galon Le Minerale Catat Kepuasan dan Loyalitas Konsumen Tertinggi",
-      "url": "https://health.detik.com/berita-detikhealth/d-8778210/galon-le-minerale-catat-kepuasan-dan-loyalitas-konsumen-tertinggi",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/01/galon-le-minerale-catat-kepuasan-dan-loyalitas-konsumen-tertinggi-1796113090655_169.png?w=360&amp;q=90",
-      "summary": "Le Minerale meraih predikat Excellent di IBCSA 2026, mencatat kepuasan konsumen tinggi dengan indeks 4,32. Komitmen pada kualitas dan keamanan produk terbukti.",
-      "publishedAt": "Tue, 01 Dec 2026 08:20:28 GMT",
       "source": "Detik Health",
       "color": "#e63a2e"
     },
@@ -74,9 +74,7 @@
       "summary": "Nyeri haid yang sampai membuat perempuan tidak bisa beraktivitas, muntah, bahkan pingsan, jangan dianggap sebagai keluhan biasa. ",
       "publishedAt": "Tue, 01 Dec 2026 07:39:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b",
-      "trending": true,
-      "trendRank": 7
+      "color": "#c0392b"
     },
     {
       "title": "Peserta Hyrox Usia 55+ di Singapura Membludak, Lansia 82 Tahun Sabet Podium",
@@ -88,6 +86,15 @@
       "color": "#e63a2e",
       "trending": true,
       "trendRank": 6
+    },
+    {
+      "title": "Tiap 2 Menit Nyawa 'Melayang' gegara Penyakit Jantung, YJI Soroti Ini",
+      "url": "https://health.detik.com/berita-detikhealth/d-8777912/tiap-2-menit-nyawa-melayang-gegara-penyakit-jantung-yji-soroti-ini",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/07/23/2268384035-1784797781959_169.jpeg?w=360&amp;q=90",
+      "summary": "Menkes menyebut ada sekitar 300 ribu warga RI yang meninggal akibat penyakit jantung. Yayasan Jantung Indonesia (YJI) menyoroti pentingnya tindakan preventif.",
+      "publishedAt": "Tue, 01 Dec 2026 06:08:04 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
     },
     {
       "title": "Di Usia 45, YJI Periksa 4.000 Anak untuk Cegah Penyakit Jantung Rematik",
@@ -117,6 +124,15 @@
       "color": "#e63a2e"
     },
     {
+      "title": "Usia Harapan Hidup Naik, Kematian Serangan Jantung Juga Naik",
+      "url": "https://www.tempo.co/politik/usia-harapan-hidup-indonesia-76-tahun-2307354",
+      "image": null,
+      "summary": "Usia Harapan Hidup Naik, Kematian Serangan Jantung Juga Naik Tempo.co",
+      "publishedAt": "Tue, 01 Dec 2026 01:15:00 GMT",
+      "source": "Tempo.co",
+      "color": "#2c3e50"
+    },
+    {
       "title": "Tak Perlu Smartwatch, Lensa Kontak dan Plester Kini Bisa Pantau Kesehatan",
       "url": "https://www.liputan6.com/tekno/read/8345135/tak-perlu-smartwatch-lensa-kontak-dan-plester-kini-bisa-pantau-kesehatan",
       "image": "https://cdn0-production-images-kly.akamaized.net/OR5HGGcUHXsdH1WvlvCkHshV8do=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9408848/original/031557600_1796014860-woman-with-smart-contacts.jpg",
@@ -143,7 +159,7 @@
       "source": "Tribunnews.com",
       "color": "#d35400",
       "trending": true,
-      "trendRank": 9
+      "trendRank": 4
     },
     {
       "title": "Daging Ayam Negeri vs Ayam Kampung, Mana yang Lebih Sehat untuk Dikonsumsi?",
@@ -152,7 +168,9 @@
       "summary": "Terdapat dua jenis ayam yang cukup populer untuk dikonsumsi, yakni ayam negeri dan ayam kampung.",
       "publishedAt": "Mon, 30 Nov 2026 22:24:05 GMT",
       "source": "Tribunnews.com",
-      "color": "#d35400"
+      "color": "#d35400",
+      "trending": true,
+      "trendRank": 9
     },
     {
       "title": "Forum Internasional Produk Kesehatan Global Digelar di Bali",
@@ -204,15 +222,6 @@
       "color": "#c0392b"
     },
     {
-      "title": "Debu hingga Suhu Udara, Ini yang Bisa Memengaruhi Kesehatan Kulit Anak",
-      "url": "https://kesehatan.liputan6.com/ibu-dan-anak/read/8344500/debu-hingga-suhu-udara-ini-yang-bisa-memengaruhi-kesehatan-kulit-anak",
-      "image": "https://cdn1-production-images-kly.akamaized.net/mdx0bxMdSMfirEctMPR0-IHLYYo=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9408142/original/082688200_1795876828-WhatsApp_Image_2026-11-28_at_9.18.52_PM.jpeg",
-      "summary": "Kulit yang sehat dan terjaga kelembapannya cenderung tidak mudah mengalami gangguan.",
-      "publishedAt": "Mon, 30 Nov 2026 09:00:11 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
-    },
-    {
       "title": "1.465 Calon Jemaah Haji Tak Penuhi Syarat Kesehatan",
       "url": "https://www.liputan6.com/news/read/8345338/1465-calon-jemaah-haji-tak-penuhi-syarat-kesehatan",
       "image": "https://cdn1-production-images-kly.akamaized.net/vyL75j36wYTLU3b6TuZUIrI4Q9w=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4858180/original/029627600_1717939832-WhatsApp_Image_2024-05-29_at_10.56.30.jpeg",
@@ -233,22 +242,24 @@
       "color": "#d35400"
     },
     {
-      "title": "Beda Fungsi VABE untuk Tumor Jinak dan Dugaan Kanker Payudara",
-      "url": "https://health.kompas.com/read/26K30130657868/beda-fungsi-vabe-untuk-tumor-jinak-dan-dugaan-kanker-payudara?source=wp_terkini",
-      "image": "https://asset.kompas.com/crops/N9MUyW8Z2nNUP5vezwDLo2aFyAk=/103x0:1183x720/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/11/30/6b0cef11d13b2.jpeg",
-      "summary": "Dokter spesialis bedah onkologi menegaskan teknologi vakum bukan terapi utama kanker payudara, melainkan alat diagnostik sampel berukuran kecil.",
-      "publishedAt": "Mon, 30 Nov 2026 06:06:00 GMT",
+      "title": "Benjolan Payudara Tak Terasa Nyeri Justru Perlu Diwaspadai, Kenapa?",
+      "url": "https://health.kompas.com/read/26K30142100068/benjolan-payudara-tak-terasa-nyeri-justru-perlu-diwaspadai-kenapa-?source=terkini_artikel",
+      "image": "https://asset.kompas.com/crops/_DEDRm_Og00c1HElTloBcgTe6tw=/0x0:1536x1024/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/06/19/6a3545e4a1a3e.png",
+      "summary": "Dokter spesialis bedah onkologi menyebut 90–95 persen benjolan payudara yang nyeri dipicu hormon, sedangkan kanker sering tanpa gejala.",
+      "publishedAt": "Mon, 30 Nov 2026 07:21:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b"
     },
     {
-      "title": "Cara Membersihkan Gigi Tiruan yang Benar Menurut Dokter, Jangan Hanya Sebelum Tidur",
-      "url": "https://health.kompas.com/read/26K30121600068/cara-membersihkan-gigi-tiruan-yang-benar-menurut-dokter-jangan-hanya-sebelum-tidur?source=terkini_artikel",
-      "image": "https://asset.kompas.com/crops/UgkNoyydm51jROlAF1b9lgvHtr0=/0x0:1500x1000/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/11/30/6b0cf51683635.jpg",
-      "summary": "Merawat gigi tiruan ternyata lebih menantang daripada membuatnya. Simak cara membersihkan gigi tiruan yang benar menurut dokter.",
-      "publishedAt": "Mon, 30 Nov 2026 05:16:00 GMT",
+      "title": "Beda Fungsi VABE untuk Tumor Jinak dan Dugaan Kanker Payudara",
+      "url": "https://health.kompas.com/read/26K30130657868/beda-fungsi-vabe-untuk-tumor-jinak-dan-dugaan-kanker-payudara",
+      "image": "https://asset.kompas.com/crops/N9MUyW8Z2nNUP5vezwDLo2aFyAk=/103x0:1183x720/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/11/30/6b0cef11d13b2.jpeg",
+      "summary": "Dokter spesialis bedah onkologi menegaskan teknologi vakum bukan terapi utama kanker payudara, melainkan alat diagnostik sampel berukuran kecil.",
+      "publishedAt": "Mon, 30 Nov 2026 06:06:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b"
+      "color": "#c0392b",
+      "trending": true,
+      "trendRank": 2
     },
     {
       "title": "Gejala HIV Tahap Awal Sulit Dikenali, Mirip Banyak Penyakit",
@@ -324,9 +335,7 @@
       "summary": "Presiden Prabowo Subianto berkelakar enggan masuk ke ruang operasi saat meresmikan Gedung Harapan Kita–Tokushukai di Jakarta Barat - Halaman 2",
       "publishedAt": "Sat, 28 Nov 2026 09:00:27 GMT",
       "source": "Tribunnews.com",
-      "color": "#d35400",
-      "trending": true,
-      "trendRank": 4
+      "color": "#d35400"
     },
     {
       "title": "Surabaya Raih Dua Penghargaan Kemenkes, Perkuat Pengendalian Superbug dan Layanan Kesehatan Tradisional",
@@ -343,15 +352,6 @@
       "image": null,
       "summary": "Kemendukbangga Luncurkan Uji Coba Survei Demografi dan Kesehatan Indonesia 2027 Tempo.co",
       "publishedAt": "Fri, 27 Nov 2026 02:33:00 GMT",
-      "source": "Tempo.co",
-      "color": "#2c3e50"
-    },
-    {
-      "title": "Apa Dampaknya ketika Taliban Gunakan Agama Batasi Akses Kesehatan Perempuan Afganistan?",
-      "url": "https://www.tempo.co/internasional/dw/apa-dampaknya-ketika-taliban-gunakan-agama-batasi-akses-kesehatan-perempuan-afganistan-12627",
-      "image": null,
-      "summary": "Apa Dampaknya ketika Taliban Gunakan Agama Batasi Akses Kesehatan Perempuan Afganistan? Tempo.co",
-      "publishedAt": "Fri, 27 Nov 2026 02:04:00 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50"
     },
