@@ -1,62 +1,225 @@
 {
-  "crawledAt": "2026-12-02T05:34:35.215Z",
+  "crawledAt": "2026-12-02T20:21:52.070Z",
   "count": 40,
   "articles": [
     {
-      "title": "Gemar Olahraga Berat tapi Jarang Cek Jantung? Hati-hati Risiko Kolaps",
-      "url": "https://health.kompas.com/read/26L02114600768/gemar-olahraga-berat-tapi-jarang-cek-jantung-hati-hati-risiko-kolaps",
-      "image": "https://asset.kompas.com/crops/YVKy_0i-6epw7qtez2RKaKFH1LA=/301x0:2605x1536/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/03/11/69b069abf0539.png",
-      "summary": "Olahraga terlalu ekstrem tanpa kenali batas tubuh bisa memicu kolaps. Simak saran dokter jantung soal pentingnya medical check up.",
-      "publishedAt": "Wed, 02 Dec 2026 04:46:00 GMT",
+      "title": "Dukungan Keluarga Bantu Orangtua Tetap Aktif di Usia Senja",
+      "url": "https://health.kompas.com/read/26L02213746268/dukungan-keluarga-bantu-orangtua-tetap-aktif-di-usia-senja?source=wp_terkini",
+      "image": "https://asset.kompas.com/crops/P7dQ07vg7YMLAhW4S-OCQeKpfy8=/0x0:1200x800/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/12/02/6b1029b017f9f.jpg",
+      "summary": "Dukungan keluarga berperan penting dalam menjaga kesehatan tulang dan sendi agar orangtua tetap aktif dan mandiri di usia senja.",
+      "publishedAt": "Wed, 02 Dec 2026 14:37:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b"
+    },
+    {
+      "title": "Benarkah Makan Organ Ular Bikin Tubuh Kebal Racun? Begini Kata Dokter",
+      "url": "https://health.detik.com/berita-detikhealth/d-8780192/benarkah-makan-organ-ular-bikin-tubuh-kebal-racun-begini-kata-dokter",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2025/02/25/ilustrasi-ular-1740483381734_169.jpeg?w=360&amp;q=90",
+      "summary": "Mitos mengonsumsi daging dan darah ular untuk kebal racun dibantah. Ahli menjelaskan bahwa tidak ada perlindungan dari bisa ular melalui konsumsi tersebut.",
+      "publishedAt": "Wed, 02 Dec 2026 13:04:09 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
+      "title": "Perempuan yang Tak Merokok Juga Berisiko Kena Kanker Paru",
+      "url": "https://www.tribunnews.com/kesehatan/7919736/perempuan-yang-tak-merokok-juga-berisiko-kena-kanker-paru",
+      "image": "https://asset.tribunnews.com/KjTLDo4aIjObuLDTFM9SSQQm8Ec=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/PEREMPUAN-DAN-KANKER-PARU.jpg",
+      "summary": "Perempuan yang tidak pernah merokok tetap berisiko terkena kanker paru akibat paparan asap rokok pasif, polusi udara, dan faktor lingkungan.",
+      "publishedAt": "Wed, 02 Dec 2026 12:34:35 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400",
+      "trending": true,
+      "trendRank": 9
+    },
+    {
+      "title": "Waspada Penyakit Jantung Rematik pada Anak, Berawal dari Infeksi Tenggorokan Biasa",
+      "url": "https://health.kompas.com/read/26L02191600268/waspada-penyakit-jantung-rematik-pada-anak-berawal-dari-infeksi-tenggorokan-biasa?source=personalisasi",
+      "image": "https://asset.kompas.com/crops/f2ql6qTaBvyjJGvPrlMViN9lt3M=/0x0:6000x4000/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/09/03/6a98e5431a02f.jpg",
+      "summary": "Penyakit jantung rematik pada anak kerap berawal dari infeksi tenggorokan biasa hingga rusak katup jantung. Simak gejalanya.",
+      "publishedAt": "Wed, 02 Dec 2026 12:16:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b",
+      "trending": true,
+      "trendRank": 7
+    },
+    {
+      "title": "Oei Hong Djien Wafat, Dokter Lulusan Belanda yang Mendunia Lewat Seni",
+      "url": "https://www.liputan6.com/regional/read/8347058/oei-hong-djien-wafat-dokter-lulusan-belanda-yang-mendunia-lewat-seni",
+      "image": "https://cdn0-production-images-kly.akamaized.net/IdHahHSInMv0BIjf6BBcmCcmh9o=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9411099/original/073575200_1796211290-Kolektor_seni_sekaligus_dokter_Oei_Hong_Djien.jpg",
+      "summary": "Kolektor seni sekaligus dokter Oei Hong Djien meninggal dunia di usia 87 tahun.",
+      "publishedAt": "Wed, 02 Dec 2026 11:34:50 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
+    },
+    {
+      "title": "Banyak Warga +62 Masih Percaya Mitos untuk Atasi Gigitan Ular, Dokter Ingatkan Risikonya",
+      "url": "https://health.detik.com/berita-detikhealth/d-8780357/banyak-warga-62-masih-percaya-mitos-untuk-atasi-gigitan-ular-dokter-ingatkan-risikonya",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2025/02/25/ilustrasi-ular-1740483381734_169.jpeg?w=360&amp;q=90",
+      "summary": "Penanganan gigitan ular berbisa di Indonesia masih terhambat oleh kesalahan pertolongan pertama masyarakat. Edukasi dan literasi kesehatan perlu ditingkatkan.",
+      "publishedAt": "Wed, 02 Dec 2026 11:04:25 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
+      "title": "Cara Menanam Temulawak untuk Kesehatan, Mudah Ditanam di Pot Rumah",
+      "url": "https://www.liputan6.com/hot/read/8339072/cara-menanam-temulawak",
+      "image": "https://cdn0-production-images-kly.akamaized.net/k24Nul9l7RGcgYu6CEPl0IkHb9g=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/3418847/original/001214900_1617446194-julia-topp-Xz4M49O8QcE-unsplash.jpg",
+      "summary": "Cara menanam temulawak di pot atau pekarangan, mulai dari memilih bibit, menanam, merawat, sampai panen rimpang untuk jamu.",
+      "publishedAt": "Wed, 02 Dec 2026 10:30:10 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 8
+    },
+    {
+      "title": "Cerita Keluarga Pelari 25 Tahun yang Kolaps hingga Meninggal Akibat Rhabdomyolysis",
+      "url": "https://health.detik.com/kebugaran/d-8780219/cerita-keluarga-pelari-25-tahun-yang-kolaps-hingga-meninggal-akibat-rhabdomyolysis",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/06/21/ilustrasi-marathon-1781978214605_169.jpeg?w=360&amp;q=90",
+      "summary": "Anthony Ellis, pelari berusia 25 tahun, meninggal usai kolaps di Philadelphia Marathon. Keluarga menceritakan kondisinya sebelum menghembuskan napas terakhir.",
+      "publishedAt": "Wed, 02 Dec 2026 10:09:45 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
+      "title": "Muncul Benjolan di Leher? Bisa Jadi Tanda Gangguan Tiroid",
+      "url": "https://jogja.tribunnews.com/kesehatan/1229578/muncul-benjolan-di-leher-bisa-jadi-tanda-gangguan-tiroid",
+      "image": "https://asset.tribunnews.com/OEtCh1pPp4aCZdl-W1sGsRiN1TA=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/tiroid.jpg",
+      "summary": "Kelenjar tiroid adalah kelenjar yang terletak dileher dan berfungsi untuk menghasilkan hormon tiroid yang mengatur  metabolisme tubuh.",
+      "publishedAt": "Wed, 02 Dec 2026 10:07:31 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
+    },
+    {
+      "title": "Kasus Bullying di Malang Disorot, Mengapa Remaja Bisa Melakukan Perundungan? Ini Penjelasan PDSKJI",
+      "url": "https://www.tribunnews.com/kesehatan/7919630/kasus-bullying-di-malang-disorot-mengapa-remaja-bisa-melakukan-perundungan-ini-penjelasan-pdskji",
+      "image": "https://asset.tribunnews.com/fdCjEZyYNaarYWAhBBH074IcylA=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/ilustrasi-bullying.jpg",
+      "summary": "Kasus perundungan berujung maut menjadi sorotan. Banyak yang miris, mengapa kasus pembullyan bisa menelan korban?",
+      "publishedAt": "Wed, 02 Dec 2026 09:40:06 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400",
+      "trending": true,
+      "trendRank": 4
+    },
+    {
+      "title": "Michael Caine 'Pelayan Batman' Meninggal di Usia 93 Tahun, Sempat Idap Diabetes",
+      "url": "https://health.detik.com/berita-detikhealth/d-8780087/michael-caine-pelayan-batman-meninggal-di-usia-93-tahun-sempat-idap-diabetes",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2017/04/07/ce6cdc74-138f-4ba9-bd2e-e0dd6b683367_169.jpg?w=360&amp;q=90",
+      "summary": "Aktor Michael Caine yang terkenal sebagai Alfred Pennyworth, pelayan Batman, meninggal dunia di usia 93 tahun. Selama hidup, ia sempat mengidap diabetes tipe 2.",
+      "publishedAt": "Wed, 02 Dec 2026 09:07:05 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
+      "title": "Urine Keluar Tidak Lancar pada Pria, Kapan Perlu Periksa ke Dokter?",
+      "url": "https://health.kompas.com/read/26L02153500268/urine-keluar-tidak-lancar-pada-pria-kapan-perlu-periksa-ke-dokter-?source=wp_terkini",
+      "image": "https://asset.kompas.com/crops/aLJQo3x6nIlkCMzL0-LVgDcQLNE=/0x0:1500x1000/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2025/05/26/68345f6dec731.jpg",
+      "summary": "Urine keluar tidak lancar, pancaran melemah, atau terasa tidak tuntas? Kenali penyebab gangguan berkemih pada pria dan kapan perlu ke dokter.",
+      "publishedAt": "Wed, 02 Dec 2026 08:35:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b"
+    },
+    {
+      "title": "Endometriosis Kurangi Cadangan Sel Telur, Operasi Kista Perlu Ditunda?",
+      "url": "https://health.kompas.com/read/26L02152900968/endometriosis-kurangi-cadangan-sel-telur-operasi-kista-perlu-ditunda-?source=wp_terkini",
+      "image": "https://asset.kompas.com/crops/voLGQEM2ZjdlFsxaW0Hvv1S9134=/26x10:972x641/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2022/07/16/62d2c303397c6.jpg",
+      "summary": "Operasi kista tidak selalu perlu dilakukan terburu-buru dan pemeriksaan kesuburan perlu dipertimbangkan sebelum menentukan penanganan.",
+      "publishedAt": "Wed, 02 Dec 2026 08:29:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b"
+    },
+    {
+      "title": "Aguero Pede Bisa Cetak 1.000 Gol Lebih Cepat dari CR7, Singgung Masalah Jantung",
+      "url": "https://health.detik.com/kebugaran/d-8779904/aguero-pede-bisa-cetak-1-000-gol-lebih-cepat-dari-cr7-singgung-masalah-jantung",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2024/02/27/sergio-aguero_169.jpeg?w=360&amp;q=90",
+      "summary": "Sergio Aguero mengaku bahwa dirinya bisa lebih cepat mencetak 1.000 gol dibandingkan Cristiano Ronaldo. Ia sempat menyinggung masalah jantungnya.",
+      "publishedAt": "Wed, 02 Dec 2026 08:04:01 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e",
+      "trending": true,
+      "trendRank": 6
+    },
+    {
+      "title": "Tulang dan Sendi Sehat sampai Tua, Mulai dari 4 Kebiasaan Ini",
+      "url": "https://health.kompas.com/read/26L02143444268/tulang-dan-sendi-sehat-sampai-tua-mulai-dari-4-kebiasaan-ini",
+      "image": "https://asset.kompas.com/crops/WkbS3X39HmNNufM_OkVEGxnjMCQ=/0x0:1200x800/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/12/02/6b0fc278d304e.jpg",
+      "summary": "Menjaga tulang dan sendi bisa dimulai dari kebiasaan sederhana. Kenali manfaat olahraga, paparan sinar matahari, dan nutrisi tepat.",
+      "publishedAt": "Wed, 02 Dec 2026 07:34:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b"
+    },
+    {
+      "title": "Cegah Penularan HIV dengan Rumus ABCDE, Ini Penjelasannya",
+      "url": "https://health.kompas.com/read/26L02141000068/cegah-penularan-hiv-dengan-rumus-abcde-ini-penjelasannya?source=wp_terkini",
+      "image": "https://asset.kompas.com/crops/UGcELpVWUfsCvjUHlXi14fe6mBs=/0x0:6720x4480/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2024/06/12/6669535597c2b.jpg",
+      "summary": "Kenali rumus ABCDE untuk mencegah penularan HIV, mulai dari menghindari perilaku berisiko hingga meningkatkan edukasi kesehatan.",
+      "publishedAt": "Wed, 02 Dec 2026 07:10:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b",
       "trending": true,
       "trendRank": 2
     },
     {
-      "title": "Pertama Kalinya Jepang Catat Kenaikan Angka Kelahiran dalam 11 Tahun",
-      "url": "https://health.detik.com/berita-detikhealth/d-8779394/pertama-kalinya-jepang-catat-kenaikan-angka-kelahiran-dalam-11-tahun",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/09/01/ilustrasi-bayi-kembar-1788240473338_169.jpeg?w=360&amp;q=90",
-      "summary": "Jepang mencatat kenaikan angka kelahiran pertama dalam 11 tahun, dengan 320.458 bayi lahir pada paruh pertama 2026. Namun, tren ini masih belum pasti berlanjut.",
-      "publishedAt": "Wed, 02 Dec 2026 04:04:34 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
+      "title": "Ketombe Dapat Memicu Gatal hingga Rambut Rontok, Kata Dokter Kulit",
+      "url": "https://health.kompas.com/read/26L02134600868/ketombe-dapat-memicu-gatal-hingga-rambut-rontok-kata-dokter-kulit?source=terkini_artikel",
+      "image": "https://asset.kompas.com/crops/ImX59akgJrOWFkf_0Yor_rZEyhU=/326x354:2938x2094/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/11/27/6b091e893623c.jpg",
+      "summary": "Dokter jelaskan, ketombe dapat berkaitan dengan dermatitis seboroik, peradangan, rasa gatal, iritasi, hingga kerontokan rambut. ",
+      "publishedAt": "Wed, 02 Dec 2026 06:46:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b"
     },
     {
-      "title": "Dokter Sebut Olahraga 150 Menit Seminggu Penting untuk Persiapan Kehamilan",
-      "url": "https://bogor.tribunnews.com/kesehatan/325547/dokter-sebut-olahraga-150-menit-seminggu-penting-untuk-persiapan-kehamilan",
-      "image": "https://asset.tribunnews.com/m_80o81ZeDo3H0n8c1oDMl-aVqI=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/bogor/foto/bank/originals/pelari-superball-flyover.jpg",
-      "summary": "Gaya hidup sehat, termasuk pola makan dan aktivitas fisik, penting untuk kesehatan reproduksi wanita, menurut dr. Muhammad Fadli, Sp.OG.",
-      "publishedAt": "Wed, 02 Dec 2026 03:25:02 GMT",
+      "title": "Sering Merasa Lelah Meski Jam Istirahat Sudah Terpenuhi? Ini Alasannya",
+      "url": "https://jogja.tribunnews.com/kesehatan/1229542/sering-merasa-lelah-meski-jam-istirahat-sudah-terpenuhi-ini-alasannya",
+      "image": "https://asset.tribunnews.com/6upiBmt-MPgRJc-Bu5YurFGCflc=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/ilustrasi-badan-lemas.jpg",
+      "summary": "Padahal, kelelahan tersebut bisa muncul akibat rangkaian rutinitas sehari-hari yang perlahan menyedot stamina tanpa disadari. ",
+      "publishedAt": "Wed, 02 Dec 2026 05:53:55 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400"
     },
     {
-      "title": "Awalnya Nyeri Tenggorokan, Kok Bisa Berujung Radang Jantung? Ini Penjelasannya",
-      "url": "https://health.detik.com/berita-detikhealth/d-8779290/awalnya-nyeri-tenggorokan-kok-bisa-berujung-radang-jantung-ini-penjelasannya",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2025/10/28/ilustrasi-jantung-1761643070204_169.jpeg?w=360&amp;q=90",
-      "summary": "Sakit tenggorokan bisa berujung pada komplikasi serius seperti peradangan jantung. Kenali risiko dan pentingnya penanganan infeksi yang tepat.",
-      "publishedAt": "Wed, 02 Dec 2026 03:00:51 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
+      "title": "Gemar Olahraga Berat tapi Jarang Cek Jantung? Hati-hati Risiko Kolaps",
+      "url": "https://health.kompas.com/read/26L02114600768/gemar-olahraga-berat-tapi-jarang-cek-jantung-hati-hati-risiko-kolaps?source=terkini_artikel",
+      "image": "https://asset.kompas.com/crops/YVKy_0i-6epw7qtez2RKaKFH1LA=/301x0:2605x1536/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/03/11/69b069abf0539.png",
+      "summary": "Olahraga terlalu ekstrem tanpa kenali batas tubuh bisa memicu kolaps. Simak saran dokter jantung soal pentingnya medical check up.",
+      "publishedAt": "Wed, 02 Dec 2026 04:46:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b"
     },
     {
-      "title": "63,7 Persen Rumah Tangga RI Konsumsi Air Minum Tak Aman, Ini Sumbernya",
-      "url": "https://health.detik.com/berita-detikhealth/d-8779227/63-7-persen-rumah-tangga-ri-konsumsi-air-minum-tak-aman-ini-sumbernya",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/08/21/1089207312-1787295541403_169.jpeg?w=360&amp;q=90",
-      "summary": "Kemenkes mencatat 63,7% rumah tangga di Indonesia masih konsumsi air minum tidak aman. Upaya perbaikan kualitas air terus dilakukan untuk kesehatan masyarakat.",
-      "publishedAt": "Wed, 02 Dec 2026 02:07:46 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
+      "title": "Slamet Uliandi Jalani Sidang Etik via Zoom dari Rumah Sakit",
+      "url": "https://www.tempo.co/hukum/slamet-uliandi-jalani-sidang-etik-via-zoom-dari-rumah-sakit-2307576",
+      "image": null,
+      "summary": "Slamet Uliandi Jalani Sidang Etik via Zoom dari Rumah Sakit Tempo.co",
+      "publishedAt": "Wed, 02 Dec 2026 04:39:00 GMT",
+      "source": "Tempo.co",
+      "color": "#2c3e50"
     },
     {
-      "title": "Cara Orang Tua Bertengkar Bisa Memengaruhi Kesehatan Mental Anak",
-      "url": "https://kesehatan.liputan6.com/psikologi/read/8346253/cara-orang-tua-bertengkar-bisa-memengaruhi-kesehatan-mental-anak",
-      "image": "https://cdn1-production-images-kly.akamaized.net/zGmwyEhyHVBwzP130l4biweEkJY=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/1503556/original/097008100_1486717485-playbuzz.jpg",
-      "summary": "Pertengkaran orang tua di depan anak bisa memengaruhi kesehatan mental. Ketahui dampak dan cara mengatasinya.",
-      "publishedAt": "Wed, 02 Dec 2026 01:30:00 GMT",
+      "title": "Peran Penting Megawati di Balik Lahirnya Program JKN",
+      "url": "https://berita.liputan6.com/politik/read/8346836/peran-penting-megawati-di-balik-lahirnya-program-jkn",
+      "image": "https://cdn1-production-images-kly.akamaized.net/OfsJLeSdFyhclJrV9MfgwyV_z-k=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9410838/original/099096200_1796198908-WhatsApp_Image_2026-12-02_at_12.44.10.jpeg",
+      "summary": "Hingga saat ini, terdapat prasasti bertanda tangan Megawati di kantor BPJS Kesehatan yang menjadi pengingat atas dukungan serta pengawalan terhadap program JKN.",
+      "publishedAt": "Wed, 02 Dec 2026 04:12:05 GMT",
       "source": "Liputan6.com",
       "color": "#e67e22"
+    },
+    {
+      "title": "Mengatasi Obesitas Tak Cukup Diet Ketat, Dokter Gizi Tekankan Perubahan Pola Hidup Menyeluruh - Halaman 2",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQY3lQS3ZUQ0VjeFIySE9Qbm1aLW82WjBUMjczd0dIbWxwdkpuYTd1OUQycGF5djBqM1RuUEFjNGFNU3FvdHE1MEszRHFEWkhxMU9DSmlJV2I1QjdXekVKN3JpOHdmM0M4R2VSbkV2VWpDSzhzNDZtcVJxcnRxWUxUdUtKYUJDbWJOTWdha2ppN25wcTdwMDFJNHJiSzMydlFLZ3Q4OTRvT3pPVzluODNqa3ROdGs0MVlMQ3RLck9oUmRFZ1lTc0pDenNpa05fNU43YndvWXIxSXNqUQ?oc=5",
+      "image": null,
+      "summary": "Mengatasi Obesitas Tak Cukup Diet Ketat, Dokter Gizi Tekankan Perubahan Pola Hidup Menyeluruh - Halaman 2 Tribunnews.com",
+      "publishedAt": "Wed, 02 Dec 2026 03:02:02 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
+    },
+    {
+      "title": "Mitos dan Fakta Seputar Kehamilan, Mulai dari Posisi Tidur hingga Makanan Ibu Hamil",
+      "url": "https://www.tribunnews.com/kesehatan/7919325/mitos-dan-fakta-seputar-kehamilan-mulai-dari-posisi-tidur-hingga-makanan-ibu-hamil",
+      "image": "https://asset.tribunnews.com/zjNarFfA3jvB0T500n9Tg_T2cbs=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/uung-victoria-finky-sosok-pendamping-ibu-menyusui_20211231_071634.jpg",
+      "summary": "Dokter Spesialis Obstetri dan Ginekologi RS Pondok Indah, dr. Muhammad Fadli, Sp.OG, menjelaskan sejumlah mitos dan fakta seputar kehamilan.",
+      "publishedAt": "Wed, 02 Dec 2026 01:20:00 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
     },
     {
       "title": "Warren Buffett Meninggal Dunia di Usia 96, Begini Riwayat Sakitnya",
@@ -67,18 +230,16 @@
       "source": "Detik Health",
       "color": "#e63a2e",
       "trending": true,
-      "trendRank": 6
+      "trendRank": 1
     },
     {
       "title": "Apa Risiko Tunda Kehamilan hingga Usia 35 Tahun? Ini Penjelasan Dokter",
-      "url": "https://www.tribunnews.com/kesehatan/7919318/apa-risiko-tunda-kehamilan-hingga-usia-35-tahun-ini-penjelasan-dokter",
-      "image": "https://asset.tribunnews.com/Am3_Fr1R5Iy1BM1g14acLX4WMQQ=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/bkkbn-fasilitasi-vaksinasi-covid-19-bagi-ibu-hamil_20210909_183122.jpg",
-      "summary": "Dokter Spesialis Obstetri dan Ginekologi RS Pondok Indah, dr. Muhammad Fadli, Sp.OG, menjelaskan waktu ideal bagi kehamilan wanita sebelum 35 tahun.",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTThadjdCb1pIeERhRnA2S1JvdGw3TGY5TnFQQnlZTHVlcEdlblcxT2lVUDdYUlhqTTBxZ2hSakg0Q2xQZGM1dlVuTWZDYkZSTUdKWC1qMlRQdEhGVlhtS1NBbThrS1RaSlhVQWJMN3JvT3BUelFKSGd3VFdpVkFhQldsNTEtb0dtRERGbHBRUHBWaE40bTZreEZZRldpd0lIMldrSXZPek5UelZRVVNGR282SWI?oc=5",
+      "image": null,
+      "summary": "Apa Risiko Tunda Kehamilan hingga Usia 35 Tahun? Ini Penjelasan Dokter Tribunnews.com",
       "publishedAt": "Wed, 02 Dec 2026 01:06:00 GMT",
       "source": "Tribunnews.com",
-      "color": "#d35400",
-      "trending": true,
-      "trendRank": 4
+      "color": "#d35400"
     },
     {
       "title": "Seberapa Sehat Beras Porang buat Diet? Begini Kata Dokter Gizi",
@@ -96,9 +257,7 @@
       "summary": "Sendi kaku terjadi ketika bagian tubuh terasa sulit bergerak dan membuat seseorang merasa tidak nyaman. - Halaman 2",
       "publishedAt": "Tue, 01 Dec 2026 22:35:38 GMT",
       "source": "Tribunnews.com",
-      "color": "#d35400",
-      "trending": true,
-      "trendRank": 9
+      "color": "#d35400"
     },
     {
       "title": "Kisah Nurlina Rasakan Manfaat Layanan Kesehatan Pascabanjir Sibolga",
@@ -107,7 +266,9 @@
       "summary": "Kehadiran dokter membuat keluarganya lebih mudah memperoleh pemeriksaan dan pengobatan.",
       "publishedAt": "Tue, 01 Dec 2026 15:50:07 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22"
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 3
     },
     {
       "title": "8 Tipe Orang yang Perlu Dijauhi agar Bahagia, untuk Jaga Kesehatan Emosional",
@@ -125,47 +286,7 @@
       "summary": "Seorang pria di Hanoi mengalami disfungsi ereksi dan penurunan kualitas sperma. Setelah menjalani pemeriksaan, dokter menduga kebiasaan ini yang jadi pemicunya.",
       "publishedAt": "Tue, 01 Dec 2026 12:09:35 GMT",
       "source": "Detik Health",
-      "color": "#e63a2e",
-      "trending": true,
-      "trendRank": 1
-    },
-    {
-      "title": "Dari Jamur hingga Kutil, Masalah Kesehatan yang Ada di Kuku Kaki",
-      "url": "https://health.kompas.com/read/26L01171300168/dari-jamur-hingga-kutil-masalah-kesehatan-yang-ada-di-kuku-kaki",
-      "image": "https://asset.kompas.com/crops/9em4TDDcoBczDVbT_jZRTRZREUo=/0x0:1000x667/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2017/11/05/117630068.jpg",
-      "summary": "Menurut ahli podiatri, ada sejumlah masalah kesehatan pada kuku dan kaki yang gejalanya bisa luput terlihat karena tertutup cat kuku.",
-      "publishedAt": "Tue, 01 Dec 2026 10:13:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b",
-      "trending": true,
-      "trendRank": 7
-    },
-    {
-      "title": "Nyeri Haid Sampai Pingsan, Ternyata Bisa Jadi Tanda Endometriosis",
-      "url": "https://health.kompas.com/read/26L01143912668/nyeri-haid-sampai-pingsan-ternyata-bisa-jadi-tanda-endometriosis?source=terkini_artikel",
-      "image": "https://asset.kompas.com/crops/TP8xVmYmHHtzt2jpnZn_vvDceso=/179x54:830x488/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2023/08/16/64dc6ae990b49.png",
-      "summary": "Nyeri haid yang sampai membuat perempuan tidak bisa beraktivitas, muntah, bahkan pingsan, jangan dianggap sebagai keluhan biasa. ",
-      "publishedAt": "Tue, 01 Dec 2026 07:39:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
-    },
-    {
-      "title": "Peserta Hyrox Usia 55+ di Singapura Membludak, Lansia 82 Tahun Sabet Podium",
-      "url": "https://health.detik.com/kebugaran/d-8778045/peserta-hyrox-usia-55-di-singapura-membludak-lansia-82-tahun-sabet-podium",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/09/14/ilustrasi-hyrox-1789345675299_169.jpeg?w=360&amp;q=90",
-      "summary": "Kompetisi Hyrox di Singapura menarik minat peserta usia 55+, dengan 395 atlet berpartisipasi. Bahkan, lansia 85 tahun bisa sukses menjadi juara.",
-      "publishedAt": "Tue, 01 Dec 2026 07:05:52 GMT",
-      "source": "Detik Health",
       "color": "#e63a2e"
-    },
-    {
-      "title": "Di Usia 45, YJI Periksa 4.000 Anak untuk Cegah Penyakit Jantung Rematik",
-      "url": "https://health.kompas.com/read/26L01123111068/di-usia-45-yji-periksa-4000-anak-untuk-cegah-penyakit-jantung-rematik",
-      "image": "https://asset.kompas.com/crops/lw-WnbKdZhX5u0pMdWE_iPRXy7o=/0x1871:4000x4537/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/06/29/6a41d7f685c39.jpg",
-      "summary": "Peringati 45 tahun, Yayasan Jantung Indonesia telah melakukan skrining Penyakit Jantung Rematik pada lebih dari 4.000 anak sekolah.",
-      "publishedAt": "Tue, 01 Dec 2026 05:31:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
     },
     {
       "title": "Usia Harapan Hidup Naik, Kematian Serangan Jantung Juga Naik",
@@ -175,42 +296,6 @@
       "publishedAt": "Tue, 01 Dec 2026 01:15:00 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50"
-    },
-    {
-      "title": "Tak Perlu Smartwatch, Lensa Kontak dan Plester Kini Bisa Pantau Kesehatan",
-      "url": "https://www.liputan6.com/tekno/read/8345135/tak-perlu-smartwatch-lensa-kontak-dan-plester-kini-bisa-pantau-kesehatan",
-      "image": "https://cdn0-production-images-kly.akamaized.net/OR5HGGcUHXsdH1WvlvCkHshV8do=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9408848/original/031557600_1796014860-woman-with-smart-contacts.jpg",
-      "summary": "Tak hanya smartwatch, kini lensa kontak dan plester pintar bisa memantau kesehatan. Bagaimana cara kerja dua teknologi wearable ini?",
-      "publishedAt": "Tue, 01 Dec 2026 01:13:45 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
-    },
-    {
-      "title": "Polri Buka 750 Formasi CPNS 2026, Ada Tenaga Kesehatan hingga Pendidik",
-      "url": "https://www.liputan6.com/bisnis/read/8345424/polri-buka-750-formasi-cpns-2026-ada-tenaga-kesehatan-hingga-pendidik",
-      "image": "https://cdn0-production-images-kly.akamaized.net/PuEpeETdF6dF-vuPZObnXY86rxg=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4019601/original/096143900_1652264669-polri_2.jpg",
-      "summary": "Polri membuka pengadaan 750 CPNS Tahun Anggaran 2026, mencakup tenaga kesehatan, tenaga teknis, hingga tenaga pendidik.",
-      "publishedAt": "Mon, 30 Nov 2026 23:00:59 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
-    },
-    {
-      "title": "Apa Itu Nocturia? Kondisi Sering Buang Air Kecil pada Malam Hari",
-      "url": "https://jogja.tribunnews.com/kesehatan/1229385/apa-itu-nocturia-kondisi-sering-buang-air-kecil-pada-malam-hari",
-      "image": "https://asset.tribunnews.com/NTlsTFRQ119ti39sjwvqLm5e-HA=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/malam1.jpg",
-      "summary": "Pernah terbangun dari tidur karena ingin buang air kecil, bahkan sampai beberapa kali dalam satu malam?",
-      "publishedAt": "Mon, 30 Nov 2026 22:53:19 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
-    },
-    {
-      "title": "Daging Ayam Negeri vs Ayam Kampung, Mana yang Lebih Sehat untuk Dikonsumsi?",
-      "url": "https://jogja.tribunnews.com/kesehatan/1229382/daging-ayam-negeri-vs-ayam-kampung-mana-yang-lebih-sehat-untuk-dikonsumsi",
-      "image": "https://asset.tribunnews.com/Zhv5u-mpOiFmB1SulIlJjTdfVsk=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/ILUSTRASI-Daging-Ayam.jpg",
-      "summary": "Terdapat dua jenis ayam yang cukup populer untuk dikonsumsi, yakni ayam negeri dan ayam kampung.",
-      "publishedAt": "Mon, 30 Nov 2026 22:24:05 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
     },
     {
       "title": "Forum Internasional Produk Kesehatan Global Digelar di Bali",
@@ -224,42 +309,13 @@
       "trendRank": 5
     },
     {
-      "title": "Biaya Angkat Benjolan Payudara dengan Teknik VABE di Mayapada Hospital",
-      "url": "https://health.kompas.com/read/26K30200300168/biaya-angkat-benjolan-payudara-dengan-teknik-vabe-di-mayapada-hospital",
-      "image": "https://asset.kompas.com/crops/59ELGulb8qgfi1aYuENQ5FhJdY0=/83x0:1211x752/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/11/30/6b0d036f5efd4.jpeg",
-      "summary": "Biaya pengangkatan benjolan payudara dengan teknik VABE lebih hemat sekitar 15–20 persen dibanding bedah terbuka karena pemulihan cepat.",
-      "publishedAt": "Mon, 30 Nov 2026 13:03:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
-    },
-    {
       "title": "Berita Kementerian Kesehatan Iran Hari Ini - Kabar Terbaru Terkini",
       "url": "https://www.liputan6.com/tag/kementerian-kesehatan-iran",
       "image": "https://cdn1-production-images-kly.akamaized.net/YJHfYvIb8gmNxqW1KvcZM2pHZU0=/1200x675/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/3104280/original/015256300_1587041016-hermes-rivera-aK6WGqxyHFw-unsplash.jpg",
       "summary": "Berita Kementerian Kesehatan Iran - Tragedi keracunan alkohol Iran menewaskan 47 orang dan membuat ratusan lainnya dirawat.",
       "publishedAt": "Mon, 30 Nov 2026 12:23:11 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22",
-      "trending": true,
-      "trendRank": 8
-    },
-    {
-      "title": "Tak Perlu ke Luar Negeri, Layanan Kanker Payudara Terpadu Ada di MHJS",
-      "url": "https://health.kompas.com/read/26K30191300968/tak-perlu-ke-luar-negeri-layanan-kanker-payudara-terpadu-ada-di-mhjs",
-      "image": "https://asset.kompas.com/crops/b-vtvwiM-L0jVYgAWR_IEianPBI=/1x0:1600x1066/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/11/25/6b06d44e26444.jpeg",
-      "summary": "Didukung teknologi mamografi 3D, PET/CT Scan, hingga kolaborasi tim Tumor Board, layanan payudara MHJS dirancang dalam satu atap.",
-      "publishedAt": "Mon, 30 Nov 2026 12:13:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
-    },
-    {
-      "title": "Dokter Ungkap 2 Jenis Ketombe, Ada yang Disebabkan Jamur dan Autoimun",
-      "url": "https://health.kompas.com/read/26K30172500768/dokter-ungkap-2-jenis-ketombe-ada-yang-disebabkan-jamur-dan-autoimun?source=wp_terkini",
-      "image": "https://asset.kompas.com/crops/OhDDeQzxfGXVlPoHZai1bFYSaO8=/0x0:826x551/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2024/03/06/65e84479b7f4d.jpg",
-      "summary": "Perbedaan ketombe dengan sisik kecil yang umumnya disebabkan jamur dan sisik besar yang berkaitan dengan psoriasis.",
-      "publishedAt": "Mon, 30 Nov 2026 10:25:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
+      "color": "#e67e22"
     },
     {
       "title": "1.465 Calon Jemaah Haji Tak Penuhi Syarat Kesehatan",
@@ -268,45 +324,7 @@
       "summary": "Pemeriksaan kesehatan menjadi salah satu syarat pelunasan biaya haji 2027.",
       "publishedAt": "Mon, 30 Nov 2026 08:01:02 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22",
-      "trending": true,
-      "trendRank": 3
-    },
-    {
-      "title": "Tubuh Tetap Berbau setelah Mandi, Waspadai Kondisi Trimethylaminuria - Halaman 3",
-      "url": "https://jogja.tribunnews.com/kesehatan/1229328/tubuh-tetap-berbau-setelah-mandi-waspadai-kondisi-trimethylaminuria?page=3",
-      "image": "https://asset.tribunnews.com/Ni0sVSUyeRklrGEslLplSmdgDyE=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/Ilustrasi-Bau-Badan.jpg",
-      "summary": "Kenapa, pada sebagian orang bau badan tetap muncul meskipun sudah membersihkan diri? - Halaman 3",
-      "publishedAt": "Mon, 30 Nov 2026 07:50:41 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
-    },
-    {
-      "title": "Beda Fungsi VABE untuk Tumor Jinak dan Dugaan Kanker Payudara",
-      "url": "https://health.kompas.com/read/26K30130657868/beda-fungsi-vabe-untuk-tumor-jinak-dan-dugaan-kanker-payudara?source=wp_terkini",
-      "image": "https://asset.kompas.com/crops/N9MUyW8Z2nNUP5vezwDLo2aFyAk=/103x0:1183x720/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/11/30/6b0cef11d13b2.jpeg",
-      "summary": "Dokter spesialis bedah onkologi menegaskan teknologi vakum bukan terapi utama kanker payudara, melainkan alat diagnostik sampel berukuran kecil.",
-      "publishedAt": "Mon, 30 Nov 2026 06:06:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
-    },
-    {
-      "title": "Apa Perbedaan Virus dan Bakteri? Ini Penjelasan Lengkapnya - Halaman 2",
-      "url": "https://jogja.tribunnews.com/kesehatan/1229278/apa-perbedaan-virus-dan-bakteri-ini-penjelasan-lengkapnya?page=2",
-      "image": "https://asset.tribunnews.com/Fu2yJllqmKk4IAnBNDXcHnNjdlM=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/ILUSTRASI-Virus-dan-Bakteri.jpg",
-      "summary": "Virus dan bakteri merupakan organisme berukuran sangat kecil yang dapat memengaruhi kesehatan. - Halaman 2",
-      "publishedAt": "Mon, 30 Nov 2026 00:43:11 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
-    },
-    {
-      "title": "Di Balik Aroma yang Khas, Sereh Punya Beragam Manfaat Bagi Tubuh",
-      "url": "https://jogja.tribunnews.com/kesehatan/1229267/di-balik-aroma-yang-khas-sereh-punya-beragam-manfaat-bagi-tubuh",
-      "image": "https://asset.tribunnews.com/o4aL_ucomj32UoL6Xpg-DIC6Vnc=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/ILUSTRASI-minum-sereh.jpg",
-      "summary": "Sereh merupakan tanaman herbal yang sering dimanaatkan untuk bumbu masakan dan minuman tradisional.",
-      "publishedAt": "Sun, 29 Nov 2026 22:59:56 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
+      "color": "#e67e22"
     },
     {
       "title": "Presiden Prabowo Mau Berantas Tuberkulosis, Cek Kesehatan Gratis Digelar di Pesantrean",
@@ -316,15 +334,6 @@
       "publishedAt": "Sun, 29 Nov 2026 13:00:12 GMT",
       "source": "Liputan6.com",
       "color": "#e67e22"
-    },
-    {
-      "title": "Viral Kisah Wanita Bogor Idap Kanker Tiroid di Usia 29, Ini Gejala Awalnya",
-      "url": "https://health.detik.com/true-story/d-8775312/viral-kisah-wanita-bogor-idap-kanker-tiroid-di-usia-29-ini-gejala-awalnya",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/29/viral-wanita-bogor-kena-kanker-tiroid-di-usia-29-tahun-1795934358958_169.jpeg?w=360&amp;q=90",
-      "summary": "Viral kisah wanita Bogor kena kanker tiroid di usia 29 tahun. Sederet gejala ini menjadi tanda awal sebelum diagnosisnya diketahui.",
-      "publishedAt": "Sun, 29 Nov 2026 09:02:06 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
     },
     {
       "title": "Seberapa Besar Kekeliruan AI dalam Mendiagnosis Pasien",
@@ -361,15 +370,6 @@
       "image": null,
       "summary": "Dari Polindes hingga Posyandu, Upaya Harita Nickel Perluas Akses Kesehatan di Pulau Obi Tempo.co",
       "publishedAt": "Thu, 26 Nov 2026 17:00:00 GMT",
-      "source": "Tempo.co",
-      "color": "#2c3e50"
-    },
-    {
-      "title": "Siasat Akun Dokter Palsu AI Menjual Obat Ilegal",
-      "url": "https://www.tempo.co/newsletter/siasat-akun-dokter-palsu-ai-menjual-obat-ilegal-2306818",
-      "image": null,
-      "summary": "Siasat Akun Dokter Palsu AI Menjual Obat Ilegal Tempo.co",
-      "publishedAt": "Thu, 26 Nov 2026 16:11:00 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50"
     },
