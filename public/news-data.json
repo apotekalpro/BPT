@@ -1,11 +1,132 @@
 {
-  "crawledAt": "2026-12-03T09:59:29.935Z",
+  "crawledAt": "2026-12-03T23:58:38.826Z",
   "count": 40,
   "articles": [
     {
-      "title": "Sabastian Sawe Cedera Retak Tulang Kaki, Belum Tahu Kapan Lari Lagi",
+      "title": "Sekilas Mirip, Apa Perbedaan Wortel dan Lobak? Ini Penjelasannya",
+      "url": "https://jogja.tribunnews.com/kesehatan/1229726/sekilas-mirip-apa-perbedaan-wortel-dan-lobak-ini-penjelasannya",
+      "image": "https://asset.tribunnews.com/N28QBhwbAEwlM5Ga5WFm3v9nOa4=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/ILUSTRASI-Wortel-dan-Lobak.jpg",
+      "summary": "Wortel dan lobak merupakan dua jenis sayuran yang cukup mudah ditemukan di berbagai hidangan",
+      "publishedAt": "Thu, 03 Dec 2026 23:04:18 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
+    },
+    {
+      "title": "Bukan Hanya Pemanasan, Ini Pentingnya Pendinginan Setelah Olahraga",
+      "url": "https://jogja.tribunnews.com/kesehatan/1229725/bukan-hanya-pemanasan-ini-pentingnya-pendinginan-setelah-olahraga",
+      "image": "https://asset.tribunnews.com/KqEi2CjLvwf9QWrzM_KiVDNQivU=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/pemanasan-dan-pendinginan-olahraga.jpg",
+      "summary": "Gerakan pendinginan dilakukan secara perlahan dan lebih ringan dibandingkan dengan pemanasan.",
+      "publishedAt": "Thu, 03 Dec 2026 22:48:44 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
+    },
+    {
+      "title": "Manfaat Luar Biasa Makan Tempe, Jadi Warisan Budaya Diakui UNESCO",
+      "url": "https://health.detik.com/berita-detikhealth/d-8782358/manfaat-luar-biasa-makan-tempe-jadi-warisan-budaya-diakui-unesco",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2023/09/21/ilustrasi-tempe-mentah_169.jpeg?w=360&amp;q=90",
+      "summary": "Indonesia berhasil mengukir sejarah dengan pengakuan Tempe sebagai Warisan Budaya Takbenda UNESCO. Ini manfaat kesehatan dari tempe.",
+      "publishedAt": "Thu, 03 Dec 2026 22:05:05 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
+      "title": "10 Jenis Penyakit Bebek yang Wajib Diwaspadai Peternak Pemula agar Tak Rugi, Simak Penanganannya",
+      "url": "https://www.liputan6.com/hot/read/8347873/jenis-penyakit-bebek",
+      "image": "https://cdn0-production-images-kly.akamaized.net/jfASwlDaFPEPr4-ntkHE3GOh9Fc=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9412053/original/089005700_1796293609-Gemini_Generated_Image_769yzg769yzg769y.jpg",
+      "summary": "Kenali berbagai jenis penyakit bebek mulai dari flu burung, kolera, bumble foot, hingga egg binding, lengkap dengan cara penanganannya.",
+      "publishedAt": "Thu, 03 Dec 2026 15:00:59 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 3
+    },
+    {
+      "title": "Kanker Ovarium Bisa ke Paru dan Kelenjar Getah Bening, Begini Jalurnya",
+      "url": "https://health.kompas.com/read/26L03202200668/kanker-ovarium-bisa-ke-paru-dan-kelenjar-getah-bening-begini-jalurnya?source=wp_terkini",
+      "image": "https://asset.kompas.com/crops/jLdObis4T9n4hUo88eM_NLZDCw4=/100x0:700x400/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2024/06/25/667a89d4bf8f1.jpg",
+      "summary": "Dokter obgyn mengibaratkan kanker ovarium seperti balon. Begitu kapsulnya pecah, sel kanker bisa menyebar ke seluruh rongga perut.",
+      "publishedAt": "Thu, 03 Dec 2026 13:22:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b"
+    },
+    {
+      "title": "Studi Ungkap 8 Risiko Kesehatan Akibat Sering Konsumsi UPF",
+      "url": "https://health.detik.com/berita-detikhealth/d-8782087/studi-ungkap-8-risiko-kesehatan-akibat-sering-konsumsi-upf",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/03/30/upf-food-1774855951146_169.jpeg?w=360&amp;q=90",
+      "summary": "Analisis menunjukkan konsumsi UPF meningkatkan risiko penyakit kronis. Mengurangi UPF dapat membantu pencegahan penyakit.",
+      "publishedAt": "Thu, 03 Dec 2026 13:03:45 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
+      "title": "Nyeri Tulang hingga Kejang Bisa Jadi Gejala Kanker Paru, Bukan Hanya Batuk",
+      "url": "https://health.kompas.com/read/26L03191500068/nyeri-tulang-hingga-kejang-bisa-jadi-gejala-kanker-paru-bukan-hanya-batuk?source=terkini_artikel",
+      "image": "https://asset.kompas.com/crops/zLa9NBsDTk5CGxSFkmGdLbmOiG4=/0x0:1000x667/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2023/12/01/65699b91957e0.jpg",
+      "summary": "Menurut dokter, kanker paru tidak selalu ditandai batuk atau sesak napas, tetapi juga bisa diketahui dari nyeri tulang hingga kejang.",
+      "publishedAt": "Thu, 03 Dec 2026 12:15:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b"
+    },
+    {
+      "title": "Studi Ungkap Kebiasaan Makan di Malam Hari yang Berisiko Picu Penyakit Liver",
+      "url": "https://health.detik.com/berita-detikhealth/d-8782086/studi-ungkap-kebiasaan-makan-di-malam-hari-yang-berisiko-picu-penyakit-liver",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/03/1779352509-1796286342685_169.jpeg?w=360&amp;q=90",
+      "summary": "Studi terbaru menemukan orang yang makan menjelang waktu tidur lebih berisiko terkena penyakit hati (liver). Begini temuannya.",
+      "publishedAt": "Thu, 03 Dec 2026 12:03:45 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e",
+      "trending": true,
+      "trendRank": 6
+    },
+    {
+      "title": "Pemprov DKI Kaji Beasiswa Dokter Spesialis untuk Tangani Bayi Kritis",
+      "url": "https://www.liputan6.com/news/read/8347918/pemprov-dki-kaji-beasiswa-dokter-spesialis-untuk-tangani-bayi-kritis",
+      "image": "https://cdn1-production-images-kly.akamaized.net/gs2N-SXEaj7H6Ap9GLqZ5lUSmqE=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9388867/original/044159100_1793686726-pramono.jpeg",
+      "summary": "Usulan beasiswa dokter spesialis perinatologi mencuat di tengah sorotan terhadap ketersediaan layanan NICU dan ambulans khusus bayi di Jakarta.",
+      "publishedAt": "Thu, 03 Dec 2026 11:31:24 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
+    },
+    {
+      "title": "Kanker Paru Juga Mengancam Wanita, Asap Rokok di Rumah Jadi Salah Satu Risikonya",
+      "url": "https://health.kompas.com/read/26L03181500368/kanker-paru-juga-mengancam-wanita-asap-rokok-di-rumah-jadi-salah-satu-risikonya?source=wp_terkini",
+      "image": "https://asset.kompas.com/crops/0h2gZHyNG_nb6hDyxI8nd5rzZLc=/0x0:5850x3900/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/12/03/6b10f233883bf.jpg",
+      "summary": "Berbagai data menunjukkan, wanita yang tidak merokok tetap menghadapi risiko kanker paru akibat paparan asap rokok dari lingkungan sekitar.",
+      "publishedAt": "Thu, 03 Dec 2026 11:15:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b"
+    },
+    {
+      "title": "Polri Optimalkan Layanan Kesehatan bagi Warga Papua di Kendari",
+      "url": "https://www.liputan6.com/news/read/8347899/polri-optimalkan-layanan-kesehatan-bagi-warga-papua-di-kendari",
+      "image": "https://cdn1-production-images-kly.akamaized.net/Y8OGawipUcH7MsPCXrxX3CH0gBI=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4710878/original/029232700_1704815627-d42eee36-ad70-470a-b39d-cd8762603241.jpg",
+      "summary": "Polri mencatat 134 warga asal Papua mendapat perlindungan di Kendari setelah situasi keamanan terganggu.",
+      "publishedAt": "Thu, 03 Dec 2026 11:03:09 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
+    },
+    {
+      "title": "5 Keluhan Perut yang Perlu Diwaspadai sebagai Tanda Kanker Ovarium",
+      "url": "https://health.kompas.com/read/26L03171600668/5-keluhan-perut-yang-perlu-diwaspadai-sebagai-tanda-kanker-ovarium?source=wp_terkini",
+      "image": "https://asset.kompas.com/crops/7R3gx93TdFY02zVK5NYaqxhZTFE=/12x0:504x328/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2023/06/21/6492796fe98b6.png",
+      "summary": "Kanker ovarium kerap diawali keluhan sederhana. Dokter obgyn menyebut cepat kenyang dan kembung sebagai tanda awal yang perlu diperhatikan.",
+      "publishedAt": "Thu, 03 Dec 2026 10:16:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b"
+    },
+    {
+      "title": "6 Cara Menjaga Kesehatan Mental agar Lebih Tenang Hadapi Berbagai Situasi",
+      "url": "https://www.liputan6.com/citizen6/read/8347813/cara-menjaga-kesehatan-mental",
+      "image": "https://cdn0-production-images-kly.akamaized.net/4l6xI1u_eE6w-PXBVZWiPXF-lOE=/0x2662:4480x5187/1200x675/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4930489/original/007171900_1724836824-pexels-karolina-grabowska-8547448.jpg",
+      "summary": "Cara menjaga kesehatan mental agar lebih tenang dapat dimulai dari kebiasaan sederhana, seperti mengenali diri sendiri, dan berpikir positif.",
+      "publishedAt": "Thu, 03 Dec 2026 10:00:14 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
+    },
+    {
+      "title": "Apa Itu Stress Fracture? Dialami Sabastian Sawe Pemegang Rekor Marathon Dunia",
       "url": "https://health.detik.com/kebugaran/d-8781732/apa-itu-stress-fracture-dialami-sabastian-sawe-pemegang-rekor-marathon-dunia",
-      "image": "https://awsimages.detik.net.id/api/wm/2026/04/27/tigst-assefa-sabastian-sawe-1777282309872_169.jpeg?w=1200",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/04/27/tigst-assefa-sabastian-sawe-1777282309872_169.jpeg?w=360&amp;q=90",
       "summary": "Pelari Kenya, Sabastian Sawe, mengalami cedera retak pada kedua kakinya. Saat ini, ia fokus pada pemulihan sebelum merencanakan musim mendatang.",
       "publishedAt": "Thu, 03 Dec 2026 09:02:58 GMT",
       "source": "Detik Health",
@@ -22,7 +143,7 @@
     },
     {
       "title": "Hamil Anggur Bukan Kehamilan Normal, Jaringan Mola Harus Dikeluarkan",
-      "url": "https://health.kompas.com/read/26L03154300768/hamil-anggur-bukan-kehamilan-normal-jaringan-mola-harus-dikeluarkan",
+      "url": "https://health.kompas.com/read/26L03154300768/hamil-anggur-bukan-kehamilan-normal-jaringan-mola-harus-dikeluarkan?source=wp_terkini",
       "image": "https://asset.kompas.com/crops/337KQ2koAYf8L6nGr8GDpwyHDgw=/0x0:1500x1000/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2021/08/18/611cb983f16a0.jpg",
       "summary": "Hamil anggur atau mola hidatidosa terjadi ketika jaringan yang seharusnya berkembang menjadi bagian dari plasenta tumbuh tidak normal. ",
       "publishedAt": "Thu, 03 Dec 2026 08:43:00 GMT",
@@ -49,23 +170,12 @@
     },
     {
       "title": "Kenali 7 Tanda Infeksi HIV yang Perlu Diwaspadai, Kapan Harus Tes?",
-      "url": "https://health.kompas.com/read/26L03140000068/kenali-7-tanda-infeksi-hiv-yang-perlu-diwaspadai-kapan-harus-tes-",
+      "url": "https://health.kompas.com/read/26L03140000068/kenali-7-tanda-infeksi-hiv-yang-perlu-diwaspadai-kapan-harus-tes-?source=wp_terkini",
       "image": "https://asset.kompas.com/crops/9JikIy4f820FREt0A3APuS6s6Do=/72x0:706x422/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2024/12/06/6752cd9a02ddc.jpg",
       "summary": "Infeksi HIV dapat berlangsung tanpa gejala selama bertahun-tahun. Kenali tujuh tanda yang perlu diwaspadai.",
       "publishedAt": "Thu, 03 Dec 2026 07:00:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b",
-      "trending": true,
-      "trendRank": 7
-    },
-    {
-      "title": "Rebahan Sambil Tempelkan Kaki ke Dinding, Ini 5 Manfaatnya untuk Tubuh",
-      "url": "https://jogja.tribunnews.com/kesehatan/1229669/rebahan-sambil-tempelkan-kaki-ke-dinding-ini-5-manfaatnya-untuk-tubuh",
-      "image": "https://asset.tribunnews.com/nSMKU4eE3OxS3w3IzqOzRG5_wXE=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/Mengangkat-kaki-ke-dinding.jpg",
-      "summary": "Gerakan ini bertujuan untuk menenangkan pikiran, merilekskan saraf, dan melancarkan aliran darah kembali ke jantung. ",
-      "publishedAt": "Thu, 03 Dec 2026 06:48:12 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
+      "color": "#c0392b"
     },
     {
       "title": "Makan Sedikit tapi Berat Badan Tetap Bertambah? Ini 2 Saran Dokter",
@@ -76,45 +186,18 @@
       "source": "Liputan6.com",
       "color": "#e67e22",
       "trending": true,
-      "trendRank": 3
-    },
-    {
-      "title": "AS Dihantui Varian Baru COVID-19 PJ.2.1 'Perijove', Ini Gejala yang Perlu Diwaspadai",
-      "url": "https://health.detik.com/berita-detikhealth/d-8781358/as-dihantui-varian-baru-covid-19-pj-2-1-perijove-ini-gejala-yang-perlu-diwaspadai",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2023/07/02/ilustrasi-virus-corona_169.jpeg?w=360&amp;q=90",
-      "summary": "Varian baru COVID-19 yang berpotensi lebih mudah menular dilaporkan tengah menyebar di Amerika Serikat. Ini 5 fakta yang perlu diketahui terkait varian baru.",
-      "publishedAt": "Thu, 03 Dec 2026 06:10:20 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
-      "title": "Terungkap Kebiasaan Tak Biasa Warren Buffett, Tak Minum Air Putih 48 Tahun",
-      "url": "https://health.detik.com/berita-detikhealth/d-8781233/terungkap-kebiasaan-tak-biasa-warren-buffett-tak-minum-air-putih-48-tahun",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/02/selamat-jalan-warren-buffett-sang-oracle-of-omaha-1796210702256_169.jpeg?w=360&amp;q=90",
-      "summary": "Warren Buffett, investor legendaris, meninggal di usia 96. Dirinya dikenal suka minum soda, bahkan disebut tidak meminum air putih selama 48 tahun.",
-      "publishedAt": "Thu, 03 Dec 2026 05:05:13 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
+      "trendRank": 8
     },
     {
       "title": "Kisah Satu Keluarga di Jawa Barat Berobat Jantung dengan JKN",
       "url": "https://www.tempo.co/info-tempo/kisah-satu-keluarga-di-jawa-barat-berobat-jantung-dengan-jkn-2307740",
-      "image": "https://statik.tempo.co/data/2026/12/03/id_1496293/1496293_720.jpg",
-      "summary": "Riwayat gangguan jantung dialami keluarga Achsan Soeriapoetra di Jawa Barat. Mereka dapat menjalani pengobatan jangka panjang dan rutin kontrol rutin memanfaatkan Program Jaminan Kesehatan Nasional (JKN) segmen Pekerja Bukan Penerima Upah.",
+      "image": null,
+      "summary": "Kisah Satu Keluarga di Jawa Barat Berobat Jantung dengan JKN Tempo.co",
       "publishedAt": "Thu, 03 Dec 2026 04:28:00 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50",
       "trending": true,
       "trendRank": 5
-    },
-    {
-      "title": "Plasenta Menempel Terlalu Dalam pada Rahim, Ibu Berisiko Perdarahan",
-      "url": "https://health.kompas.com/read/26L03112500968/plasenta-menempel-terlalu-dalam-pada-rahim-ibu-berisiko-perdarahan",
-      "image": "https://asset.kompas.com/crops/SvPW07RX9P5ZP8LlIQgcSxrIvrU=/0x40:1024x723/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2021/12/13/61b6fb140769b.jpg",
-      "summary": "Plasenta akreta merupakan salah satu komplikasi kehamilan yang dapat menyebabkan perdarahan hebat saat persalinan.",
-      "publishedAt": "Thu, 03 Dec 2026 04:25:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
     },
     {
       "title": "Mengenal Anosmia, Kondisi Hilangnya Kemampuan Mencium Bau",
@@ -126,22 +209,15 @@
       "color": "#d35400"
     },
     {
-      "title": "Kenapa saat Bangun Tidur Bisa Bau Mulut? Ini Pejelasannya",
-      "url": "https://jogja.tribunnews.com/kesehatan/1229632/kenapa-saat-bangun-tidur-bisa-bau-mulut-ini-pejelasannya",
-      "image": "https://asset.tribunnews.com/8LdkcrQI34U1-rjFupOzO6HBtb0=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/bangun-tidur-pagi.jpg",
-      "summary": "Bau mulut saat bangun tidur berkaitan dengan berkurangnya produksi air liur selama malam hari.",
-      "publishedAt": "Thu, 03 Dec 2026 01:11:27 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
-    },
-    {
       "title": "Infertilitas Bukan Hanya Masalah Perempuan, Sperma Perlu Diperiksa",
       "url": "https://health.kompas.com/read/26L03081100968/infertilitas-bukan-hanya-masalah-perempuan-sperma-perlu-diperiksa?source=terkini_artikel",
       "image": "https://asset.kompas.com/crops/CtvBE1JoPGRwvVNSca9ItlXqjBQ=/0x0:780x520/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2025/12/21/6947bba207072.png",
       "summary": "Kualitas sperma, termasuk bentuk, pergerakan, dan kondisi DNA, juga dapat memengaruhi peluang pasangan untuk mendapatkan keturunan.",
       "publishedAt": "Thu, 03 Dec 2026 01:11:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b"
+      "color": "#c0392b",
+      "trending": true,
+      "trendRank": 7
     },
     {
       "title": "Cerita Seru Lansia Ikut Hyrox, dari Lari dan Rowing hingga Sabet Podium",
@@ -201,9 +277,7 @@
       "summary": "Cara menanam temulawak di pot atau pekarangan, mulai dari memilih bibit, menanam, merawat, sampai panen rimpang untuk jamu.",
       "publishedAt": "Wed, 02 Dec 2026 10:30:10 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22",
-      "trending": true,
-      "trendRank": 8
+      "color": "#e67e22"
     },
     {
       "title": "Kasus Bullying di Malang Disorot, Mengapa Remaja Bisa Melakukan Perundungan? Ini Penjelasan PDSKJI",
@@ -215,42 +289,6 @@
       "color": "#d35400",
       "trending": true,
       "trendRank": 4
-    },
-    {
-      "title": "Endometriosis Kurangi Cadangan Sel Telur, Operasi Kista Perlu Ditunda?",
-      "url": "https://health.kompas.com/read/26L02152900968/endometriosis-kurangi-cadangan-sel-telur-operasi-kista-perlu-ditunda-?source=wp_terkini",
-      "image": "https://asset.kompas.com/crops/voLGQEM2ZjdlFsxaW0Hvv1S9134=/26x10:972x641/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2022/07/16/62d2c303397c6.jpg",
-      "summary": "Operasi kista tidak selalu perlu dilakukan terburu-buru dan pemeriksaan kesuburan perlu dipertimbangkan sebelum menentukan penanganan.",
-      "publishedAt": "Wed, 02 Dec 2026 08:29:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
-    },
-    {
-      "title": "PDIP Soroti Nasib Warga Miskin yang Kehilangan Akses JKN",
-      "url": "https://berita.liputan6.com/politik/read/8347009/pdip-soroti-nasib-warga-miskin-yang-kehilangan-akses-jkn",
-      "image": "https://cdn1-production-images-kly.akamaized.net/CxRy6UuXwcUb3aVL_ZnahF_VNzM=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9411057/original/031972200_1796208166-9b450208-cc43-4096-aa2a-eff20fa0d431.jpg",
-      "summary": "PDIP mendesak perbaikan pendataan desil kesejahteraan dalam program JKN guna memastikan warga kurang mampu tidak kehilangan hak atas layanan medis.",
-      "publishedAt": "Wed, 02 Dec 2026 07:10:10 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
-    },
-    {
-      "title": "Cegah Penularan HIV dengan Rumus ABCDE, Ini Penjelasannya",
-      "url": "https://health.kompas.com/read/26L02141000068/cegah-penularan-hiv-dengan-rumus-abcde-ini-penjelasannya?source=wp_terkini",
-      "image": "https://asset.kompas.com/crops/UGcELpVWUfsCvjUHlXi14fe6mBs=/0x0:6720x4480/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2024/06/12/6669535597c2b.jpg",
-      "summary": "Kenali rumus ABCDE untuk mencegah penularan HIV, mulai dari menghindari perilaku berisiko hingga meningkatkan edukasi kesehatan.",
-      "publishedAt": "Wed, 02 Dec 2026 07:10:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
-    },
-    {
-      "title": "Ketombe Dapat Memicu Gatal hingga Rambut Rontok, Kata Dokter Kulit",
-      "url": "https://health.kompas.com/read/26L02134600868/ketombe-dapat-memicu-gatal-hingga-rambut-rontok-kata-dokter-kulit?source=terkini_artikel",
-      "image": "https://asset.kompas.com/crops/ImX59akgJrOWFkf_0Yor_rZEyhU=/326x354:2938x2094/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/11/27/6b091e893623c.jpg",
-      "summary": "Dokter jelaskan, ketombe dapat berkaitan dengan dermatitis seboroik, peradangan, rasa gatal, iritasi, hingga kerontokan rambut. ",
-      "publishedAt": "Wed, 02 Dec 2026 06:46:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
     },
     {
       "title": "Peran Penting Megawati di Balik Lahirnya Program JKN",
@@ -286,9 +324,7 @@
       "summary": "Warren Buffett, investor legendaris, meninggal dunia di usia 96 tahun. Dikenal sukses dan berpengaruh, ia pernah berjuang melawan kanker jenis ini.",
       "publishedAt": "Wed, 02 Dec 2026 01:11:20 GMT",
       "source": "Detik Health",
-      "color": "#e63a2e",
-      "trending": true,
-      "trendRank": 6
+      "color": "#e63a2e"
     },
     {
       "title": "Apa Risiko Tunda Kehamilan hingga Usia 35 Tahun? Ini Penjelasan Dokter",
@@ -298,33 +334,6 @@
       "publishedAt": "Wed, 02 Dec 2026 01:06:00 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400"
-    },
-    {
-      "title": "Seberapa Sehat Beras Porang buat Diet? Begini Kata Dokter Gizi",
-      "url": "https://health.detik.com/diet/d-8778752/seberapa-sehat-beras-porang-buat-diet-begini-kata-dokter-gizi",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/01/06/nasi-porang-untuk-diet-1767665723986_169.jpeg?w=360&amp;q=90",
-      "summary": "Beras porang kerap menjadi pilihan saat diet sebagai pengganti nasi putih. Lantas, seberapa sehat makanan tersebut untuk tubuh? Begini kata dokter gizi.",
-      "publishedAt": "Tue, 01 Dec 2026 23:09:41 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
-      "title": "Kisah Nurlina Rasakan Manfaat Layanan Kesehatan Pascabanjir Sibolga",
-      "url": "https://www.liputan6.com/news/read/8346419/kisah-nurlina-rasakan-manfaat-layanan-kesehatan-pascabanjir-sibolga",
-      "image": "https://cdn1-production-images-kly.akamaized.net/gs_4H69s9e7NBfeUtlifQ4um9PQ=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9410308/original/049146200_1796140427-WhatsApp_Image_2026-12-01_at_22.46.44.jpeg",
-      "summary": "Kehadiran dokter membuat keluarganya lebih mudah memperoleh pemeriksaan dan pengobatan.",
-      "publishedAt": "Tue, 01 Dec 2026 15:50:07 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
-    },
-    {
-      "title": "8 Tipe Orang yang Perlu Dijauhi agar Bahagia, untuk Jaga Kesehatan Emosional",
-      "url": "https://www.liputan6.com/citizen6/read/8346219/tipe-orang-yang-perlu-dijauhi-agar-bahagia",
-      "image": "https://cdn0-production-images-kly.akamaized.net/cXE9qd_hcuD-3f-HZZZO800zW-M=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9395200/original/049127100_1794381291-88899.jpg",
-      "summary": "Mengenali tipe orang yang perlu dijauhi agar bahagia bisa membantu menjaga kesehatan emosional. Kenali beberapa perilakunya berikut ini.",
-      "publishedAt": "Tue, 01 Dec 2026 14:00:38 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
     },
     {
       "title": "Dokter Tangani Pasien Pria Umur 31 Sudah Gangguan Ereksi, Ternyata karena Kebiasaan Ini",
@@ -356,15 +365,6 @@
       "color": "#2c3e50"
     },
     {
-      "title": "1.465 Calon Jemaah Haji Tak Penuhi Syarat Kesehatan",
-      "url": "https://www.liputan6.com/news/read/8345338/1465-calon-jemaah-haji-tak-penuhi-syarat-kesehatan",
-      "image": "https://cdn1-production-images-kly.akamaized.net/vyL75j36wYTLU3b6TuZUIrI4Q9w=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4858180/original/029627600_1717939832-WhatsApp_Image_2024-05-29_at_10.56.30.jpeg",
-      "summary": "Pemeriksaan kesehatan menjadi salah satu syarat pelunasan biaya haji 2027.",
-      "publishedAt": "Mon, 30 Nov 2026 08:01:02 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
-    },
-    {
       "title": "Seberapa Besar Kekeliruan AI dalam Mendiagnosis Pasien",
       "url": "https://www.tempo.co/politik/seberapa-besar-kekeliruan-ai-dalam-mendiagnosis-pasien-2307377",
       "image": null,
@@ -374,11 +374,11 @@
       "color": "#2c3e50"
     },
     {
-      "title": "Surabaya Raih Dua Penghargaan Kemenkes, Perkuat Pengendalian Superbug dan Layanan Kesehatan Tradisional",
-      "url": "https://www.tempo.co/politik/surabaya-raih-dua-penghargaan-kemenkes-perkuat-pengendalian-superbug-dan-layanan-kesehatan-tradisional-2306901",
+      "title": "Kemendukbangga Luncurkan Uji Coba Survei Demografi dan Kesehatan Indonesia 2027",
+      "url": "https://www.tempo.co/digital/kemendukbangga-luncurkan-uji-coba-survei-demografi-dan-kesehatan-indonesia-2027-2306859",
       "image": null,
-      "summary": "Surabaya Raih Dua Penghargaan Kemenkes, Perkuat Pengendalian Superbug dan Layanan Kesehatan Tradisional Tempo.co",
-      "publishedAt": "Fri, 27 Nov 2026 07:31:00 GMT",
+      "summary": "Kemendukbangga Luncurkan Uji Coba Survei Demografi dan Kesehatan Indonesia 2027 Tempo.co",
+      "publishedAt": "Fri, 27 Nov 2026 02:33:00 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50"
     }
