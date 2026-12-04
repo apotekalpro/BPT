@@ -1,7 +1,63 @@
 {
-  "crawledAt": "2026-12-03T23:58:38.826Z",
+  "crawledAt": "2026-12-04T05:01:12.142Z",
   "count": 40,
   "articles": [
+    {
+      "title": "PSA Tinggi Belum Tentu Kanker Prostat, Ini Penyebab Lainnya",
+      "url": "https://health.kompas.com/read/26L04112200168/psa-tinggi-belum-tentu-kanker-prostat-ini-penyebab-lainnya",
+      "image": "https://asset.kompas.com/crops/H7yli5WXDoDRo81EEbruyTXcUfY=/159x699:1428x1546/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2025/05/12/6821cf0da99c1.png",
+      "summary": "PSA tinggi tidak otomatis berarti kanker prostat. Dokter urologi jelaskan penyebab lain, mulai dari infeksi hingga retensi urine.",
+      "publishedAt": "Fri, 04 Dec 2026 04:22:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b"
+    },
+    {
+      "title": "Rezum vs Laser untuk Prostat, Mana yang Bikin Pasien Tak Perlu Obat?",
+      "url": "https://health.kompas.com/read/26L04094900168/rezum-vs-laser-untuk-prostat-mana-yang-bikin-pasien-tak-perlu-obat?source=wp_terkini",
+      "image": "https://asset.kompas.com/crops/1YiPRwJCOQfjtZiJwuAzm-Vp9o4=/0x0:1080x720/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/03/12/69b27d59110eb.png",
+      "summary": "Rezum memakai uap air, enukleasi laser mengupas jaringan dari dalam prostat. Dokter jelaskan perbedaan kebutuhan obat dan efek sampingnya.",
+      "publishedAt": "Fri, 04 Dec 2026 02:49:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b",
+      "trending": true,
+      "trendRank": 7
+    },
+    {
+      "title": "Bukan Cuma Mental, Kesepian Kronis Bisa Ganggu Kesehatan Fisik",
+      "url": "https://kesehatan.liputan6.com/psikologi/read/8347907/bukan-cuma-mental-kesepian-kronis-bisa-ganggu-kesehatan-fisik",
+      "image": "https://cdn0-production-images-kly.akamaized.net/ZgJYjFj3OjvzULPu0MzvpAIFOqE=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/1780942/original/059881600_1511533802-3.jpg",
+      "summary": "Penelitian ini menemukan bahwa perasaan kesepian dapat berdampak pada kesehatan fisik, bahkan ketika seseorang memiliki kehidupan sosial yang cukup.",
+      "publishedAt": "Fri, 04 Dec 2026 02:00:28 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
+    },
+    {
+      "title": "6 Wilayah yang Jadi Lokasi Uji Obat Cegah HIV Gratis, Ini Daftarnya",
+      "url": "https://health.detik.com/berita-detikhealth/d-8782557/6-wilayah-yang-jadi-lokasi-uji-obat-cegah-hiv-gratis-ini-daftarnya",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2023/06/21/ilustrasi-suntik-kb_169.jpeg?w=360&amp;q=90",
+      "summary": "Pemerintah uji coba lenacapavir, obat suntik pencegah HIV, di enam wilayah dengan kasus tinggi. Obat gratis melalui puskesmas, didanai Global Fund.",
+      "publishedAt": "Fri, 04 Dec 2026 01:55:56 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
+      "title": "Kenapa Perut Terasa Mulas Ketika Gugup atau Cemas? Ini Penjelasannya",
+      "url": "https://jogja.tribunnews.com/kesehatan/1229734/kenapa-perut-terasa-mulas-ketika-gugup-atau-cemas-ini-penjelasannya",
+      "image": "https://asset.tribunnews.com/PT4GszLtcb7XwT2NRoVlHXeswps=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/ILUSTRASI-Perut-Mulas.jpg",
+      "summary": "Rasa mulas saat gugup berkaitan dengan reaksi alami tubuh terhadap stres dan tekanan emosional.",
+      "publishedAt": "Fri, 04 Dec 2026 00:28:51 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
+    },
+    {
+      "title": "5 Kebiasaan Sehari-hari Ini Bisa Bantu Jaga Otak Tetap Sehat hingga Tua",
+      "url": "https://health.detik.com/berita-detikhealth/d-8782360/5-kebiasaan-sehari-hari-ini-bisa-bantu-jaga-otak-tetap-sehat-hingga-tua",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2025/12/05/ilustrasi-otak-1764934928051_169.jpeg?w=360&amp;q=90",
+      "summary": "Menjaga kesehatan otak seiring bertambahnya usia penting untuk kualitas hidup. Ini lima kebiasaan sehari-hari yang dapat mendukung fungsi kognitif optimal.",
+      "publishedAt": "Fri, 04 Dec 2026 00:02:11 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
     {
       "title": "Sekilas Mirip, Apa Perbedaan Wortel dan Lobak? Ini Penjelasannya",
       "url": "https://jogja.tribunnews.com/kesehatan/1229726/sekilas-mirip-apa-perbedaan-wortel-dan-lobak-ini-penjelasannya",
@@ -38,16 +94,7 @@
       "source": "Liputan6.com",
       "color": "#e67e22",
       "trending": true,
-      "trendRank": 3
-    },
-    {
-      "title": "Kanker Ovarium Bisa ke Paru dan Kelenjar Getah Bening, Begini Jalurnya",
-      "url": "https://health.kompas.com/read/26L03202200668/kanker-ovarium-bisa-ke-paru-dan-kelenjar-getah-bening-begini-jalurnya?source=wp_terkini",
-      "image": "https://asset.kompas.com/crops/jLdObis4T9n4hUo88eM_NLZDCw4=/100x0:700x400/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2024/06/25/667a89d4bf8f1.jpg",
-      "summary": "Dokter obgyn mengibaratkan kanker ovarium seperti balon. Begitu kapsulnya pecah, sel kanker bisa menyebar ke seluruh rongga perut.",
-      "publishedAt": "Thu, 03 Dec 2026 13:22:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
+      "trendRank": 8
     },
     {
       "title": "Studi Ungkap 8 Risiko Kesehatan Akibat Sering Konsumsi UPF",
@@ -97,6 +144,15 @@
       "color": "#c0392b"
     },
     {
+      "title": "Dokter Ungkap Tanda Gangguan Jantung saat Maraton, Jangan Diabaikan",
+      "url": "https://health.detik.com/berita-detikhealth/d-8781846/dokter-ungkap-tanda-gangguan-jantung-saat-maraton-jangan-diabaikan",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/17/ilustrasi-cheering-lari-1794885090585_169.jpeg?w=360&amp;q=90",
+      "summary": "Olahraga maraton semakin populer, namun pelari perlu waspada terhadap gejala jantung berbahaya. Kenali tanda-tanda dan kapan harus mencari pertolongan medis.",
+      "publishedAt": "Thu, 03 Dec 2026 11:04:44 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
       "title": "Polri Optimalkan Layanan Kesehatan bagi Warga Papua di Kendari",
       "url": "https://www.liputan6.com/news/read/8347899/polri-optimalkan-layanan-kesehatan-bagi-warga-papua-di-kendari",
       "image": "https://cdn1-production-images-kly.akamaized.net/Y8OGawipUcH7MsPCXrxX3CH0gBI=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4710878/original/029232700_1704815627-d42eee36-ad70-470a-b39d-cd8762603241.jpg",
@@ -104,15 +160,6 @@
       "publishedAt": "Thu, 03 Dec 2026 11:03:09 GMT",
       "source": "Liputan6.com",
       "color": "#e67e22"
-    },
-    {
-      "title": "5 Keluhan Perut yang Perlu Diwaspadai sebagai Tanda Kanker Ovarium",
-      "url": "https://health.kompas.com/read/26L03171600668/5-keluhan-perut-yang-perlu-diwaspadai-sebagai-tanda-kanker-ovarium?source=wp_terkini",
-      "image": "https://asset.kompas.com/crops/7R3gx93TdFY02zVK5NYaqxhZTFE=/12x0:504x328/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2023/06/21/6492796fe98b6.png",
-      "summary": "Kanker ovarium kerap diawali keluhan sederhana. Dokter obgyn menyebut cepat kenyang dan kembung sebagai tanda awal yang perlu diperhatikan.",
-      "publishedAt": "Thu, 03 Dec 2026 10:16:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
     },
     {
       "title": "6 Cara Menjaga Kesehatan Mental agar Lebih Tenang Hadapi Berbagai Situasi",
@@ -130,7 +177,9 @@
       "summary": "Pelari Kenya, Sabastian Sawe, mengalami cedera retak pada kedua kakinya. Saat ini, ia fokus pada pemulihan sebelum merencanakan musim mendatang.",
       "publishedAt": "Thu, 03 Dec 2026 09:02:58 GMT",
       "source": "Detik Health",
-      "color": "#e63a2e"
+      "color": "#e63a2e",
+      "trending": true,
+      "trendRank": 1
     },
     {
       "title": "Belajar Menjaga Kesehatan Gigi Bisa Menyenangkan, Yuk Ikuti Family Fun Date Medikids!",
@@ -184,29 +233,18 @@
       "summary": "Cara yang bisa dilakukan untuk bisa menikmati makan tanpa takut berat badan bertambah dengan meningkatkan metabolisme tubuh.",
       "publishedAt": "Thu, 03 Dec 2026 06:30:25 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22",
-      "trending": true,
-      "trendRank": 8
+      "color": "#e67e22"
     },
     {
       "title": "Kisah Satu Keluarga di Jawa Barat Berobat Jantung dengan JKN",
       "url": "https://www.tempo.co/info-tempo/kisah-satu-keluarga-di-jawa-barat-berobat-jantung-dengan-jkn-2307740",
-      "image": null,
-      "summary": "Kisah Satu Keluarga di Jawa Barat Berobat Jantung dengan JKN Tempo.co",
+      "image": "https://statik.tempo.co/data/2026/12/03/id_1496293/1496293_720.jpg",
+      "summary": "Riwayat gangguan jantung dialami keluarga Achsan Soeriapoetra di Jawa Barat. Mereka dapat menjalani pengobatan jangka panjang dan rutin kontrol rutin memanfaatkan Program Jaminan Kesehatan Nasional (JKN) segmen Pekerja Bukan Penerima Upah.",
       "publishedAt": "Thu, 03 Dec 2026 04:28:00 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50",
       "trending": true,
       "trendRank": 5
-    },
-    {
-      "title": "Mengenal Anosmia, Kondisi Hilangnya Kemampuan Mencium Bau",
-      "url": "https://jogja.tribunnews.com/kesehatan/1229642/mengenal-anosmia-kondisi-hilangnya-kemampuan-mencium-bau",
-      "image": "https://asset.tribunnews.com/E0rsICrO-Gp55B-a6eLZLCaMML0=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/dampak.jpg",
-      "summary": "Anosmia merupakan istilah medis untuk kondisi hilangnya kemampuan indra penciuman secara keseluruhan.",
-      "publishedAt": "Thu, 03 Dec 2026 04:00:09 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
     },
     {
       "title": "Infertilitas Bukan Hanya Masalah Perempuan, Sperma Perlu Diperiksa",
@@ -215,18 +253,7 @@
       "summary": "Kualitas sperma, termasuk bentuk, pergerakan, dan kondisi DNA, juga dapat memengaruhi peluang pasangan untuk mendapatkan keturunan.",
       "publishedAt": "Thu, 03 Dec 2026 01:11:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b",
-      "trending": true,
-      "trendRank": 7
-    },
-    {
-      "title": "Cerita Seru Lansia Ikut Hyrox, dari Lari dan Rowing hingga Sabet Podium",
-      "url": "https://health.detik.com/kebugaran/d-8780156/cerita-seru-lansia-ikut-hyrox-dari-lari-dan-rowing-hingga-sabet-podium",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2025/08/08/1129124700-1754672307359_169.jpeg?w=360&amp;q=90",
-      "summary": "Usia bukan penghalang untuk mencoba olahraga intensitas tinggi. Sekitar 395 peserta di Singapura mengikuti ajang Hyrox, bahkan berhasil menyabet podium.",
-      "publishedAt": "Wed, 02 Dec 2026 22:07:03 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
+      "color": "#c0392b"
     },
     {
       "title": "Perempuan yang Tak Merokok Juga Berisiko Kena Kanker Paru",
@@ -262,15 +289,6 @@
       "trendRank": 10
     },
     {
-      "title": "Oei Hong Djien Wafat, Dokter Lulusan Belanda yang Mendunia Lewat Seni",
-      "url": "https://www.liputan6.com/regional/read/8347058/oei-hong-djien-wafat-dokter-lulusan-belanda-yang-mendunia-lewat-seni",
-      "image": "https://cdn0-production-images-kly.akamaized.net/IdHahHSInMv0BIjf6BBcmCcmh9o=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9411099/original/073575200_1796211290-Kolektor_seni_sekaligus_dokter_Oei_Hong_Djien.jpg",
-      "summary": "Kolektor seni sekaligus dokter Oei Hong Djien meninggal dunia di usia 87 tahun.",
-      "publishedAt": "Wed, 02 Dec 2026 11:34:50 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
-    },
-    {
       "title": "Cara Menanam Temulawak untuk Kesehatan, Mudah Ditanam di Pot Rumah",
       "url": "https://www.liputan6.com/hot/read/8339072/cara-menanam-temulawak",
       "image": "https://cdn0-production-images-kly.akamaized.net/k24Nul9l7RGcgYu6CEPl0IkHb9g=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/3418847/original/001214900_1617446194-julia-topp-Xz4M49O8QcE-unsplash.jpg",
@@ -291,13 +309,15 @@
       "trendRank": 4
     },
     {
-      "title": "Peran Penting Megawati di Balik Lahirnya Program JKN",
-      "url": "https://berita.liputan6.com/politik/read/8346836/peran-penting-megawati-di-balik-lahirnya-program-jkn",
-      "image": "https://cdn1-production-images-kly.akamaized.net/OfsJLeSdFyhclJrV9MfgwyV_z-k=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9410838/original/099096200_1796198908-WhatsApp_Image_2026-12-02_at_12.44.10.jpeg",
-      "summary": "Hingga saat ini, terdapat prasasti bertanda tangan Megawati di kantor BPJS Kesehatan yang menjadi pengingat atas dukungan serta pengawalan terhadap program JKN.",
-      "publishedAt": "Wed, 02 Dec 2026 04:12:05 GMT",
+      "title": "PDIP Ingatkan Negara Tak Boleh Komersialisasikan Layanan Kesehatan",
+      "url": "https://berita.liputan6.com/peristiwa/read/8346962/pdip-ingatkan-negara-tak-boleh-komersialisasikan-layanan-kesehatan",
+      "image": "https://cdn1-production-images-kly.akamaized.net/ep6iK76x1oqtHLEOt1SWnpKgVP0=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9410899/original/044687600_1796201306-WhatsApp_Image_2026-12-02_at_12.55.22.jpeg",
+      "summary": "Pelayanan kesehatan adalah hak rakyat yang dijamin oleh konstitusi.",
+      "publishedAt": "Wed, 02 Dec 2026 06:08:28 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22"
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 3
     },
     {
       "title": "Mengatasi Obesitas Tak Cukup Diet Ketat, Dokter Gizi Tekankan Perubahan Pola Hidup Menyeluruh - Halaman 2",
@@ -318,15 +338,6 @@
       "color": "#d35400"
     },
     {
-      "title": "Warren Buffett Meninggal Dunia di Usia 96, Begini Riwayat Sakitnya",
-      "url": "https://health.detik.com/berita-detikhealth/d-8779148/warren-buffett-meninggal-dunia-di-usia-96-begini-riwayat-sakitnya",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2020/08/31/warren-buffett-suka-fast-food-2_169.jpeg?w=360&amp;q=90",
-      "summary": "Warren Buffett, investor legendaris, meninggal dunia di usia 96 tahun. Dikenal sukses dan berpengaruh, ia pernah berjuang melawan kanker jenis ini.",
-      "publishedAt": "Wed, 02 Dec 2026 01:11:20 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
       "title": "Apa Risiko Tunda Kehamilan hingga Usia 35 Tahun? Ini Penjelasan Dokter",
       "url": "https://www.tribunnews.com/kesehatan/7919318/apa-risiko-tunda-kehamilan-hingga-usia-35-tahun-ini-penjelasan-dokter",
       "image": "https://asset.tribunnews.com/Am3_Fr1R5Iy1BM1g14acLX4WMQQ=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/bkkbn-fasilitasi-vaksinasi-covid-19-bagi-ibu-hamil_20210909_183122.jpg",
@@ -334,17 +345,6 @@
       "publishedAt": "Wed, 02 Dec 2026 01:06:00 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400"
-    },
-    {
-      "title": "Dokter Tangani Pasien Pria Umur 31 Sudah Gangguan Ereksi, Ternyata karena Kebiasaan Ini",
-      "url": "https://health.detik.com/true-story/d-8778626/dokter-tangani-pasien-pria-umur-31-sudah-gangguan-ereksi-ternyata-karena-kebiasaan-ini",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2024/06/19/ilustrasi-kanker-penis_169.jpeg?w=360&amp;q=90",
-      "summary": "Seorang pria di Hanoi mengalami disfungsi ereksi dan penurunan kualitas sperma. Setelah menjalani pemeriksaan, dokter menduga kebiasaan ini yang jadi pemicunya.",
-      "publishedAt": "Tue, 01 Dec 2026 12:09:35 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e",
-      "trending": true,
-      "trendRank": 1
     },
     {
       "title": "Usia Harapan Hidup Naik, Kematian Serangan Jantung Juga Naik",
@@ -374,11 +374,11 @@
       "color": "#2c3e50"
     },
     {
-      "title": "Kemendukbangga Luncurkan Uji Coba Survei Demografi dan Kesehatan Indonesia 2027",
-      "url": "https://www.tempo.co/digital/kemendukbangga-luncurkan-uji-coba-survei-demografi-dan-kesehatan-indonesia-2027-2306859",
+      "title": "Surabaya Raih Dua Penghargaan Kemenkes, Perkuat Pengendalian Superbug dan Layanan Kesehatan Tradisional",
+      "url": "https://www.tempo.co/politik/surabaya-raih-dua-penghargaan-kemenkes-perkuat-pengendalian-superbug-dan-layanan-kesehatan-tradisional-2306901",
       "image": null,
-      "summary": "Kemendukbangga Luncurkan Uji Coba Survei Demografi dan Kesehatan Indonesia 2027 Tempo.co",
-      "publishedAt": "Fri, 27 Nov 2026 02:33:00 GMT",
+      "summary": "Surabaya Raih Dua Penghargaan Kemenkes, Perkuat Pengendalian Superbug dan Layanan Kesehatan Tradisional Tempo.co",
+      "publishedAt": "Fri, 27 Nov 2026 07:31:00 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50"
     }
