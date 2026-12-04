@@ -1,5 +1,5 @@
 {
-  "crawledAt": "2026-12-04T13:18:58.860Z",
+  "crawledAt": "2026-12-04T16:44:05.652Z",
   "count": 40,
   "articles": [
     {
@@ -11,25 +11,14 @@
       "source": "Kompas.com",
       "color": "#c0392b",
       "trending": true,
-      "trendRank": 2
+      "trendRank": 7
     },
     {
-      "title": "Benarkah Makan Mi Instan Bikin Gula Darah Melonjak? Ini Penjelasan Dokter Gizi",
-      "url": "https://health.detik.com/diet/d-8783183/benarkah-makan-mi-instan-bikin-gula-darah-melonjak-ini-penjelasan-dokter-gizi",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2021/03/04/ilustrasi-makan-mi-instan_169.jpeg?w=360&amp;q=90",
-      "summary": "Mi instan kerap dianggap sebagai makanan yang bisa memicu kenaikan gula darah. Lantas, benarkah begitu? Dokter gizi menjelaskan fakta di baliknya.",
-      "publishedAt": "Fri, 04 Dec 2026 10:54:52 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e",
-      "trending": true,
-      "trendRank": 1
-    },
-    {
-      "title": "Flu-COVID Merebak di AS, Sejumlah RS Mulai Batasi Kunjungan Pasien",
-      "url": "https://health.detik.com/berita-detikhealth/d-8783363/flu-covid-merebak-di-as-sejumlah-rs-mulai-batasi-kunjungan-pasien",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2023/07/02/ilustrasi-dirawat_169.jpeg?w=360&amp;q=90",
-      "summary": "Sejumlah rumah sakit di Amerika Serikat mulai memberlakukan pembatasan sementara kunjungan pasien di tengah meningkatnya kasus infeksi virus pernapasan.",
-      "publishedAt": "Fri, 04 Dec 2026 10:39:46 GMT",
+      "title": "Ahli Kuak Misteri 'Toxic Lady' Berbau Amonia yang Bikin 23 Nakes Tumbang",
+      "url": "https://health.detik.com/berita-detikhealth/d-8783661/ahli-kuak-misteri-toxic-lady-berbau-amonia-yang-bikin-23-nakes-tumbang",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2025/04/11/ilustrasi-pasien-1744358351515_169.jpeg?w=360&amp;q=90",
+      "summary": "Insiden 'Toxic Lady' di RS California 1994, di mana puluhan tenaga kesehatan tumbang setelah merawat pasien kanker serviks. Ahli pun menguak alasan di baliknya.",
+      "publishedAt": "Fri, 04 Dec 2026 12:13:56 GMT",
       "source": "Detik Health",
       "color": "#e63a2e",
       "trending": true,
@@ -44,7 +33,7 @@
       "source": "Tempo.co",
       "color": "#2c3e50",
       "trending": true,
-      "trendRank": 5
+      "trendRank": 10
     },
     {
       "title": "Operasi Robotik Kanker Prostat Bantu Jaga Fungsi Berkemih dan Ereksi",
@@ -56,6 +45,15 @@
       "color": "#c0392b"
     },
     {
+      "title": "Flu-COVID Merebak di AS, Sejumlah RS Mulai Batasi Kunjungan Pasien",
+      "url": "https://health.detik.com/berita-detikhealth/d-8783363/flu-covid-merebak-di-as-sejumlah-rs-mulai-batasi-kunjungan-pasien",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2023/07/02/ilustrasi-dirawat_169.jpeg?w=360&amp;q=90",
+      "summary": "Sejumlah rumah sakit di Amerika Serikat mulai memberlakukan pembatasan sementara kunjungan pasien di tengah meningkatnya kasus infeksi virus pernapasan.",
+      "publishedAt": "Fri, 04 Dec 2026 09:17:03 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
       "title": "Pemanfaatan AI Dorong Perluasan Akses Layanan Kesehatan di Rumah",
       "url": "https://health.kompas.com/read/26L04154900568/pemanfaatan-ai-dorong-perluasan-akses-layanan-kesehatan-di-rumah?source=terkini_artikel",
       "image": "https://asset.kompas.com/crops/Hua6slAgOZqptxCbbxnzqcey23w=/113x484:1073x1124/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/12/04/6b127cbb8a576.jpeg",
@@ -64,7 +62,7 @@
       "source": "Kompas.com",
       "color": "#c0392b",
       "trending": true,
-      "trendRank": 7
+      "trendRank": 2
     },
     {
       "title": "Perkuat Layanan Jantung BraveHeart Center, Brawijaya Hospital Hadirkan Kolaborasi Multispesialis",
@@ -76,6 +74,17 @@
       "color": "#c0392b"
     },
     {
+      "title": "Benarkah Makan Mi Instan Bikin Gula Darah Melonjak? Ini Penjelasan Dokter Gizi",
+      "url": "https://health.detik.com/diet/d-8783183/benarkah-makan-mi-instan-bikin-gula-darah-melonjak-ini-penjelasan-dokter-gizi",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2021/03/04/ilustrasi-makan-mi-instan_169.jpeg?w=360&amp;q=90",
+      "summary": "Mi instan kerap dianggap sebagai makanan yang bisa memicu kenaikan gula darah. Lantas, benarkah begitu? Dokter gizi menjelaskan fakta di baliknya.",
+      "publishedAt": "Fri, 04 Dec 2026 08:07:18 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e",
+      "trending": true,
+      "trendRank": 1
+    },
+    {
       "title": "Menyesatkan: Klaim Air Kelapa Mampu Mengobati Segala Penyakit Tanpa Obat",
       "url": "https://www.tempo.co/cekfakta/benarkah-air-kelapa-mampu-mengobati-segala-penyakit-tanpa-obat-2307944",
       "image": null,
@@ -84,7 +93,7 @@
       "source": "Tempo.co",
       "color": "#2c3e50",
       "trending": true,
-      "trendRank": 10
+      "trendRank": 5
     },
     {
       "title": "Di Balik Keindahan Batik, Ada Kesehatan Mata Perajin yang Perlu Dijaga",
@@ -95,13 +104,13 @@
       "source": "Liputan6.com",
       "color": "#e67e22",
       "trending": true,
-      "trendRank": 3
+      "trendRank": 8
     },
     {
-      "title": "Kebaikan Alami Buah Pepaya bagi Daya Tahan dan Pencernaan Tubuh",
-      "url": "https://jogja.tribunnews.com/kesehatan/1229768/kebaikan-alami-buah-pepaya-bagi-daya-tahan-dan-pencernaan-tubuh",
+      "title": "Kebaikan Alami Buah Pepaya bagi Daya Tahan dan Pencernaan Tubuh - Halaman 2",
+      "url": "https://jogja.tribunnews.com/kesehatan/1229768/kebaikan-alami-buah-pepaya-bagi-daya-tahan-dan-pencernaan-tubuh?page=2",
       "image": "https://asset.tribunnews.com/dU7aajid1UBWKYFkUNjFL5qaTcE=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/20262611-pepaya.jpg",
-      "summary": "Selain harganya yang terjangkau dan rasanya yang lezat, segar, serta penuh nutrisi, pepaya menyimpan beragam kebaikan bagi kesehatan tubuh. ",
+      "summary": "Selain harganya yang terjangkau dan rasanya yang lezat, segar, serta penuh nutrisi, pepaya menyimpan beragam kebaikan bagi kesehatan tubuh.  - Halaman 2",
       "publishedAt": "Fri, 04 Dec 2026 07:10:01 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400"
@@ -131,17 +140,6 @@
       "summary": "Salah satu alasan ketertarikan Eca Sukma terhadap psikologi, berangkat dari keinginannya memahami berbagai persoalan yang berkaitan dengan perilaku manusia.",
       "publishedAt": "Fri, 04 Dec 2026 06:21:41 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22",
-      "trending": true,
-      "trendRank": 8
-    },
-    {
-      "title": "Jin BTS Berdonasi Rp 4 Miliar Lebih ke 3 Layanan Kesehatan Korea pada Hari Ultahnya",
-      "url": "https://www.liputan6.com/showbiz/read/8348213/jin-bts-berdonasi-rp-4-miliar-lebih-ke-3-layanan-kesehatan-korea-pada-hari-ultahnya",
-      "image": "https://cdn0-production-images-kly.akamaized.net/DYw5FRaxgo5vNExw6RI5DFq0Rtk=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9412487/original/078424800_1796359075-943654947_18144545252690094_5508980810088721774_n.jpg",
-      "summary": "Selamat ulang tahun Jin BTS! Jin BTS berdonasi masing-masing 100 juta won atau sekitar 1,4 miliar rupiah ke tiga layanan kesehatan Korea Selatan.",
-      "publishedAt": "Fri, 04 Dec 2026 06:14:33 GMT",
-      "source": "Liputan6.com",
       "color": "#e67e22"
     },
     {
@@ -155,12 +153,21 @@
     },
     {
       "title": "PSA Tinggi Belum Tentu Kanker Prostat, Ini Penyebab Lainnya",
-      "url": "https://health.kompas.com/read/26L04112200168/psa-tinggi-belum-tentu-kanker-prostat-ini-penyebab-lainnya?source=wp_terkini",
+      "url": "https://health.kompas.com/read/26L04112200168/psa-tinggi-belum-tentu-kanker-prostat-ini-penyebab-lainnya",
       "image": "https://asset.kompas.com/crops/H7yli5WXDoDRo81EEbruyTXcUfY=/159x699:1428x1546/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2025/05/12/6821cf0da99c1.png",
       "summary": "PSA tinggi tidak otomatis berarti kanker prostat. Dokter urologi jelaskan penyebab lain, mulai dari infeksi hingga retensi urine.",
       "publishedAt": "Fri, 04 Dec 2026 04:22:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b"
+    },
+    {
+      "title": "Kemenkes Siagakan Faskes Antisipasi Dampak Cuaca Ekstrem saat Puncak Musim Hujan",
+      "url": "https://health.detik.com/berita-detikhealth/d-8782717/kemenkes-siagakan-faskes-antisipasi-dampak-cuaca-ekstrem-saat-puncak-musim-hujan",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/10/22/ilustrasi-hujan-1792638677706_169.jpeg?w=360&amp;q=90",
+      "summary": "Kemenkes minta daerah dan fasilitas kesehatan siaga hadapi bencana hidrometeorologi. Kesiapsiagaan penting untuk jaminan pelayanan kesehatan saat bencana.",
+      "publishedAt": "Fri, 04 Dec 2026 04:04:41 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
     },
     {
       "title": "Rezum vs Laser untuk Prostat, Mana yang Bikin Pasien Tak Perlu Obat?",
@@ -199,15 +206,6 @@
       "color": "#d35400"
     },
     {
-      "title": "5 Kebiasaan Sehari-hari Ini Bisa Bantu Jaga Otak Tetap Sehat hingga Tua",
-      "url": "https://health.detik.com/berita-detikhealth/d-8782360/5-kebiasaan-sehari-hari-ini-bisa-bantu-jaga-otak-tetap-sehat-hingga-tua",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2025/12/05/ilustrasi-otak-1764934928051_169.jpeg?w=360&amp;q=90",
-      "summary": "Menjaga kesehatan otak seiring bertambahnya usia penting untuk kualitas hidup. Ini lima kebiasaan sehari-hari yang dapat mendukung fungsi kognitif optimal.",
-      "publishedAt": "Fri, 04 Dec 2026 00:02:11 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
       "title": "Sekilas Mirip, Apa Perbedaan Wortel dan Lobak? Ini Penjelasannya",
       "url": "https://jogja.tribunnews.com/kesehatan/1229726/sekilas-mirip-apa-perbedaan-wortel-dan-lobak-ini-penjelasannya",
       "image": "https://asset.tribunnews.com/N28QBhwbAEwlM5Ga5WFm3v9nOa4=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/ILUSTRASI-Wortel-dan-Lobak.jpg",
@@ -244,13 +242,13 @@
       "color": "#e67e22"
     },
     {
-      "title": "Studi Ungkap Kebiasaan Makan di Malam Hari yang Berisiko Picu Penyakit Liver",
-      "url": "https://health.detik.com/berita-detikhealth/d-8782086/studi-ungkap-kebiasaan-makan-di-malam-hari-yang-berisiko-picu-penyakit-liver",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/03/1779352509-1796286342685_169.jpeg?w=360&amp;q=90",
-      "summary": "Studi terbaru menemukan orang yang makan menjelang waktu tidur lebih berisiko terkena penyakit hati (liver). Begini temuannya.",
-      "publishedAt": "Thu, 03 Dec 2026 12:03:45 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
+      "title": "Ingin Berolahraga? Ini Pentingnya Pemanasan Sebelum Olahraga - Halaman 2",
+      "url": "https://jogja.tribunnews.com/kesehatan/1229709/ingin-berolahraga-ini-pentingnya-pemanasan-sebelum-olahraga?page=2",
+      "image": "https://asset.tribunnews.com/KqEi2CjLvwf9QWrzM_KiVDNQivU=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/pemanasan-dan-pendinginan-olahraga.jpg",
+      "summary": "Melakukan pemanasan dapat membantu tubuh untuk mencegah cedera dan meningkatkan manfaat olahraga untuk kebugaran tubuh. - Halaman 2",
+      "publishedAt": "Thu, 03 Dec 2026 14:05:24 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
     },
     {
       "title": "Pemprov DKI Kaji Beasiswa Dokter Spesialis untuk Tangani Bayi Kritis",
@@ -272,7 +270,7 @@
     },
     {
       "title": "Hamil Anggur Bukan Kehamilan Normal, Jaringan Mola Harus Dikeluarkan",
-      "url": "https://health.kompas.com/read/26L03154300768/hamil-anggur-bukan-kehamilan-normal-jaringan-mola-harus-dikeluarkan?source=wp_terkini",
+      "url": "https://health.kompas.com/read/26L03154300768/hamil-anggur-bukan-kehamilan-normal-jaringan-mola-harus-dikeluarkan",
       "image": "https://asset.kompas.com/crops/337KQ2koAYf8L6nGr8GDpwyHDgw=/0x0:1500x1000/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2021/08/18/611cb983f16a0.jpg",
       "summary": "Hamil anggur atau mola hidatidosa terjadi ketika jaringan yang seharusnya berkembang menjadi bagian dari plasenta tumbuh tidak normal. ",
       "publishedAt": "Thu, 03 Dec 2026 08:43:00 GMT",
@@ -325,15 +323,6 @@
       "color": "#2c3e50"
     },
     {
-      "title": "Mengenal Anosmia, Kondisi Hilangnya Kemampuan Mencium Bau",
-      "url": "https://jogja.tribunnews.com/kesehatan/1229642/mengenal-anosmia-kondisi-hilangnya-kemampuan-mencium-bau",
-      "image": "https://asset.tribunnews.com/E0rsICrO-Gp55B-a6eLZLCaMML0=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/dampak.jpg",
-      "summary": "Anosmia merupakan istilah medis untuk kondisi hilangnya kemampuan indra penciuman secara keseluruhan.",
-      "publishedAt": "Thu, 03 Dec 2026 04:00:09 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
-    },
-    {
       "title": "Perempuan yang Tak Merokok Juga Berisiko Kena Kanker Paru",
       "url": "https://www.tribunnews.com/kesehatan/7919736/perempuan-yang-tak-merokok-juga-berisiko-kena-kanker-paru",
       "image": "https://asset.tribunnews.com/KjTLDo4aIjObuLDTFM9SSQQm8Ec=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/PEREMPUAN-DAN-KANKER-PARU.jpg",
@@ -365,6 +354,17 @@
       "trendRank": 4
     },
     {
+      "title": "PDIP Ingatkan Negara Tak Boleh Komersialisasikan Layanan Kesehatan",
+      "url": "https://berita.liputan6.com/peristiwa/read/8346962/pdip-ingatkan-negara-tak-boleh-komersialisasikan-layanan-kesehatan",
+      "image": "https://cdn1-production-images-kly.akamaized.net/ep6iK76x1oqtHLEOt1SWnpKgVP0=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9410899/original/044687600_1796201306-WhatsApp_Image_2026-12-02_at_12.55.22.jpeg",
+      "summary": "Pelayanan kesehatan adalah hak rakyat yang dijamin oleh konstitusi.",
+      "publishedAt": "Wed, 02 Dec 2026 06:08:28 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 3
+    },
+    {
       "title": "Mengatasi Obesitas Tak Cukup Diet Ketat, Dokter Gizi Tekankan Perubahan Pola Hidup Menyeluruh - Halaman 2",
       "url": "https://m.tribunnews.com/kesehatan/7919359/mengatasi-obesitas-tak-cukup-diet-ketat-dokter-gizi-tekankan-perubahan-pola-hidup-menyeluruh?page=2",
       "image": "https://asset.tribunnews.com/FuMLbDLWaVFulQY2dSbUHuWEnps=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/ILUSTRASI-OBESITAS-ANAK-Ilustrasi-obesitas-anak.jpg",
@@ -374,11 +374,11 @@
       "color": "#d35400"
     },
     {
-      "title": "Forum Internasional Produk Kesehatan Global Digelar di Bali",
-      "url": "https://www.tempo.co/info-tempo/forum-internasional-produk-kesehatan-global-digelar-di-bali-2307342",
+      "title": "Seberapa Besar Kekeliruan AI dalam Mendiagnosis Pasien",
+      "url": "https://www.tempo.co/politik/seberapa-besar-kekeliruan-ai-dalam-mendiagnosis-pasien-2307377",
       "image": null,
-      "summary": "Forum Internasional Produk Kesehatan Global Digelar di Bali Tempo.co",
-      "publishedAt": "Mon, 30 Nov 2026 13:25:00 GMT",
+      "summary": "Seberapa Besar Kekeliruan AI dalam Mendiagnosis Pasien Tempo.co",
+      "publishedAt": "Sun, 29 Nov 2026 08:00:00 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50"
     }
