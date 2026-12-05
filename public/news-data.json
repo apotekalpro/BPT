@@ -1,21 +1,61 @@
 {
-  "crawledAt": "2026-12-05T13:00:17.826Z",
+  "crawledAt": "2026-12-05T16:54:53.702Z",
   "count": 40,
   "articles": [
     {
+      "title": "Varises Tak Hanya di Kaki, Dokter Ungkap Risiko Varises Rahim yang Memicu Nyeri Panggul",
+      "url": "https://health.kompas.com/read/26L05230201368/varises-tak-hanya-di-kaki-dokter-ungkap-risiko-varises-rahim-yang-memicu-nyeri",
+      "image": "https://asset.kompas.com/crops/ufWQ1oTQH2dwkFrfzzYoPW2yWnw=/48x32:1500x1000/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/07/02/6a45f42768714.jpg",
+      "summary": "Varises ternyata tak hanya muncul di kaki, tetapi juga bisa terjadi di rahim dan memicu nyeri panggul kronis.",
+      "publishedAt": "Sat, 05 Dec 2026 16:02:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b",
+      "trending": true,
+      "trendRank": 7
+    },
+    {
+      "title": "Sakit Kepala Tingkatkan Risiko Gangguan Pendengaran 70 Persen",
+      "url": "https://health.kompas.com/read/26L05223204468/sakit-kepala-tingkatkan-risiko-gangguan-pendengaran-70-persen?source=wp_terkini",
+      "image": "https://asset.kompas.com/crops/EXVD7em6u9s62dmE3ISZX0RHKpw=/0x0:739x493/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2024/10/26/671c14e60a351.jpg",
+      "summary": "Penelitian terbaru mengungkap, orang dewasa yang kerap mengalami sakit kepala berisiko 70 persen lebih tinggi mengalami gangguan pendengaran.",
+      "publishedAt": "Sat, 05 Dec 2026 15:32:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b",
+      "trending": true,
+      "trendRank": 2
+    },
+    {
+      "title": "Kemenkes Targetkan 9 Juta Dosis Vaksin Heksavalen di 2027, Pakar Soroti Ini",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcDJfTEFtWkQ4NVU2Q1N3R2ZDZUh4MWxLcXNFOEM3cTR6MHlvbzFLdUtXaERpU0tnQkxSSk1iWVVyejhnNS15alZ6NkJNOXVFMFkzZXM5T3NOVTRwcEM5Y1FjdE43emJQS09ZcWRHR0M5RS1vNG1oeU1FZXgyR3BuNFh1d3p3eEZQVzhHZUVlbk40SGdYVWRhTGFGVFJic2JDOHQwRmtlMllGakM4WXFYYUo5cy1nQ2stVlFub05tcVgzcTFHVmtn0gHMAUFVX3lxTE51VkVwMUNza3VnYlRoSmRuZmcwSFg5eW1XazdUd3ZjMFliUFEwTG5RVm13RGxMUDBTcDhtMU9jTzI4N2pxMEJkRk1DZFNNNTJ6bkZGYlk3MzRndGVJam5aa24zQi1TOHpvRm9KdmM4NkJHbDRfZVVfSEJuUjVaV1FjdjdfY1dwQk51RWQ2MnZXTGtfbEFVYlQ4WGZyM2JnNGx0WDFsVWl3NlJNZHpxdjdZYk1xdDNOSHpMcDAzdFNyUFVJZXlNbkFxTHBYSg?oc=5",
+      "image": null,
+      "summary": "Kemenkes Targetkan 9 Juta Dosis Vaksin Heksavalen di 2027, Pakar Soroti Ini detikHealth",
+      "publishedAt": "Sat, 05 Dec 2026 12:10:05 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
+      "title": "Heboh Tepung Kecoak untuk Kue, Ini Catatan Dokter Gizi",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVDJCTlo4WXVZV1lIejd2UFgtcDAwRnctV3I3d2RUTjB5U19rRExnclB4V2JHbWFGVXdCMFkwLTlNcXlaZTVwYmZia0dYYkpvY25XWHRremdyeVQ1bTlWaVdBb1hjUEFIMTlteTZrSGI4RC1abUhMOW5jRDctRE5tSkNEMDZrdEhlN0ZBM1pzWkdYazUtdWl2WdIBngFBVV95cUxONXkyX0JsUFRKelhYbWlUM181Tk9tR2RYa1RDZHRZc3JtaU1PZkdlT3BaWm93aHI5Q2RpYUFyR3RTOGtxLUs1U0dDYUNZWHVaeUhXcE84bGpGdjgyWDByQ3JXeDh2VVE2cnlCMmNGVUtyRFhyUFNpNHVqbjJjOHc3YmFjQkUzNVVtNnM0SEZZNFdNdmkxUnVkLTBCNldldw?oc=5",
+      "image": null,
+      "summary": "Heboh Tepung Kecoak untuk Kue, Ini Catatan Dokter Gizi detikHealth",
+      "publishedAt": "Sat, 05 Dec 2026 10:09:59 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
       "title": "MU Kalah Terus, Pochettino Soroti Kesehatan Mental Pemain",
-      "url": "https://health.detik.com/kebugaran/d-8784588/mu-kalah-terus-pochettino-soroti-kesehatan-mental-pemain",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/03/soccer-england-new-mun-1796261105137_169.jpeg?w=360&amp;q=90",
-      "summary": "Mauricio Pochettino menyoroti masalah mental para pemain MU setelah kekalahan beruntun. Kondisi ini bisa berdampak buruk untuk Setan Merah ke depannya.",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZlkycVBvVE5FaUo0Z0ZxY1NZOFBCVFdyd3FNZ2tqZUoyWEJacnpTNzZVcGVUQTN4QUFXUTJnY2szZXIwQmlIZzFaUXdwSzhRQkxKS0wwYmRqME8tZmNNcVdmcDNzaVAxRTZUcTRzMDBlOEQtNWVIc254SGN2ZnpnQm03ZmxZREtoT2kya21NVGxIRVBUVEJZbDNMMFp4VDhBSW5F0gGoAUFVX3lxTE5OTnlPVndVV3lSN01PaGRSNm54UEZmQ3JNMGNvSzNOU1M2RmgtWTNkOHpzNzdqMS1CZmNMNmZmazBBdTJYU2tndk5wTC03R3hFNEVNSDczV2hSdS1scU1kZTRHM19hMTBNbmhuLXhOS0lkZkpFRkdFbG9iMjkwdXhYTU1zVGZHYmpscERQZGF3QWgwMFJfUEdKY0J2d0lhamQ2Y2kxQXN2OA?oc=5",
+      "image": null,
+      "summary": "MU Kalah Terus, Pochettino Soroti Kesehatan Mental Pemain detikHealth",
       "publishedAt": "Sat, 05 Dec 2026 09:03:54 GMT",
       "source": "Detik Health",
       "color": "#e63a2e"
     },
     {
       "title": "Cegah Minus Sejak Dini, Ini Saran Dokter Mata",
-      "url": "https://health.detik.com/berita-detikhealth/d-8783971/cegah-minus-sejak-dini-ini-saran-dokter-mata",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2023/02/21/814082356_169.jpeg?w=360&amp;q=90",
-      "summary": "Kebiasaan beraktivitas di dalam ruangan dan paparan layar yang tinggi pada anak sering dikaitkan dengan risiko meningkatnya mata minus. Begini mencegahnya.",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONXpvVGR3NG5xTWJ0UTFlWXdWdko2dENpclcxYkJJWWV1YkIybjJTOWNrNmxXM3dlbXg5bVVhMnlRZnkwdG12VHFZdjczLXhNQXRDdFBXbkxMdmFITWVHLTFvWUxqY1J5V2dLOW90Q2huTU5henl3SHhRVlJGYmVmMWE3ZnJiUVBiWlV0R2dzamFhaWdQalh4aEhFZE11M1nSAaQBQVVfeXFMUC1ULUgzQ3BEOW1NVWFqbkpacFVWQTdrMmJYODBoWnFFVW83MXBYQXIxYTU4QUdZQWlQWDlkRFhXZDJabHdQb1FySk53eDN2X3hoNjlORDh6VHZBNlJhZ2M1Qlo2ZzIzaElVVTF0S0FWUGZiTUdrajF2bmEtbDVnelhkamlwQkxRcEE4azQ2R1BPVk1PZEFyU2RQMVhBRkczRzBzemo?oc=5",
+      "image": null,
+      "summary": "Cegah Minus Sejak Dini, Ini Saran Dokter Mata detikHealth",
       "publishedAt": "Sat, 05 Dec 2026 08:09:37 GMT",
       "source": "Detik Health",
       "color": "#e63a2e"
@@ -32,19 +72,19 @@
       "trendRank": 10
     },
     {
-      "title": "Tempe Diakui UNESCO, Benarkah Lebih Sehat Dimakan Mentah?",
-      "url": "https://health.detik.com/diet/d-8783969/tempe-diakui-unesco-benarkah-lebih-sehat-dimakan-mentah",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/04/25/proses-fermentasi-membuat-nilai-gizi-kedelai-berubah-jadi-lebih-kaya-pada-tempe-1777132915545_169.jpeg?w=360&amp;q=90",
-      "summary": "Tempe dikenal sebagai salah satu sumber protein nabati yang mudah ditemukan dan harganya relatif terjangkau. Benarkah nutrisinya bisa rusak ketika dimasak?",
-      "publishedAt": "Sat, 05 Dec 2026 05:09:02 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
+      "title": "Apa Itu Capsanthin? Pigmen Pembentuk Warna Merah Cerah dalam Paprika",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeVRRUjdyVUNHU0ZBWmxfV1JoYzBaM1B0YXFMMzJQRHJpaFhER0g4cVVsR2VNWFB1d3Y3YnBWY0JYTmtBU2tTdURCek9QZ0ZtLUdOZ0p0MW1ycWFjOThuUDZJRVhfYWE0TnlzbXlhS0tTenlDMThJejdVY0NzRldrcnZCSEV2WEVfX19vTG5WdkJjeHY4Qi1QclRzZUNfeHhPR01WOXFSekJVNDRVMUNhem14ODc?oc=5",
+      "image": null,
+      "summary": "Apa Itu Capsanthin? Pigmen Pembentuk Warna Merah Cerah dalam Paprika Tribunjogja.com",
+      "publishedAt": "Sat, 05 Dec 2026 04:10:49 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
     },
     {
       "title": "Mata Minus dan Risiko 'Jeli' Mencair",
-      "url": "https://health.detik.com/berita-detikhealth/d-8783964/mata-minus-dan-risiko-jeli-mencair",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2019/04/05/0994a8d1-87b4-4f7f-aa10-889d1a7ba3f3_169.jpeg?w=360&amp;q=90",
-      "summary": "Diskusi mengenai risiko mata minus tinggi mencuat di Threads. Seorang pengguna membagikan kisah operasi retina dan mengingatkan bahaya ablasi retina.",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYTY1MmwwSjREbkxOUnBpUG5ycG9yN1BtS0Z6NnllR0s3VzNCSFNLNW5MS0R2d25ST2YwZWZSdXB0M2ozMUpZeG9NNnlGQWVOOGJxLVA5dWQ5OG1FRGhuRmpXU1llenBWWXN1V1ZTZW90OVlfeGFXdnJvSDZqcFJSLUZrRkdwR2xlUFVYeWZCRDBVQdIBlwFBVV95cUxON3lrX2dWZGRQb2ltUTZnaXI4cG44ak94S3hIbFJudTRRX0FERVVGSDRweklqeE51c2J5d0p0RG52bm92VWpCTk4ya1FjNEdZZFpqOVRNRHZJRE1IQWRXRVBaX1gyR1RkaFpVZXdfbFNKVFMtaWowSWdtbDA1bE4wZkJ1ME9yTl9BcjVPT1A4MElkdlZLSkt3?oc=5",
+      "image": null,
+      "summary": "Mata Minus dan Risiko 'Jeli' Mencair detikHealth",
       "publishedAt": "Sat, 05 Dec 2026 04:09:42 GMT",
       "source": "Detik Health",
       "color": "#e63a2e"
@@ -71,9 +111,9 @@
     },
     {
       "title": "Punya Mata Minus Wajib Pantang Olahraga Berat? Ini Fakta Medisnya",
-      "url": "https://health.detik.com/kebugaran/d-8783958/punya-mata-minus-wajib-pantang-olahraga-berat-ini-fakta-medisnya",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/05/1388945333-1796403870386_169.jpeg?w=360&amp;q=90",
-      "summary": "Banyak anggapan mata minus sebaiknya tidak berolahraga berat. Dikhawatirkan dapat memicu robekan atau ablasi retina. Ini fakta medisnya.",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNN1Noc3c5QUU2VHZMQUNjdUNHUkpmc05YOFc5QlFmdWVFeENGNkhpVGh0OWEzdk5MSzl1N1FuZ1hxclNLMmJRSGxPZE12ZjYwY2xRcTJ3OUMxNmd1Ml95QW9iaWROcDRPcjFMSzg3NjRwRU1Wd1lncjRxTHFTTU1sSXZJY2p5WVY1cW5CN3J3YldDLTdFOGtGc2p1M1dCUjRwLXMwbnd1Z05uT3pOYWfSAbMBQVVfeXFMTmx4clR1MXNCYVZ4a3BNODQ5eEVQV1A5OVZjV09UaERlNnVfbG1NTFBUXzlfZ2ZwZldKSEsyOWVVQnZDMXR2Wmd6bWZBQjZsRUVaUllfaVJMcE8xVDI5d2tlQ1o4X0MzVVJyMGJWdEJ6QWtIVXdNQUtkYTFiUFBJd2FNd2kzY0U3ZkF2Zk04bG1GcWZkdlpXc1hsaGdaeFhpMjRsVWF0MTFrYVhJSDk1M0lUOXc?oc=5",
+      "image": null,
+      "summary": "Punya Mata Minus Wajib Pantang Olahraga Berat? Ini Fakta Medisnya detikHealth",
       "publishedAt": "Sat, 05 Dec 2026 02:09:44 GMT",
       "source": "Detik Health",
       "color": "#e63a2e",
@@ -92,19 +132,10 @@
       "trendRank": 4
     },
     {
-      "title": "Anggotanya Terdampak Rusuh di Papua, Perhimpunan Dokter Gigi Angkat Bicara",
-      "url": "https://health.detik.com/berita-detikhealth/d-8784045/anggotanya-terdampak-rusuh-di-papua-perhimpunan-dokter-gigi-angkat-bicara",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2022/11/06/ramai-wisata-dokter-gigi-di-turki-pasien-dari-luar-negeri-lho-3_169.jpeg?w=360&amp;q=90",
-      "summary": "PB PDGI menyampaikan keprihatinan atas peristiwa sosial dan gangguan keamanan di Wamena, Papua. Sejumlah dokter gigi di wilayah tersebut turut terdampak.",
-      "publishedAt": "Sat, 05 Dec 2026 01:06:33 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
       "title": "Apa Itu Reta? Obat Diet Suntik Kontroversial yang Lagi Viral",
-      "url": "https://health.detik.com/diet/d-8783951/apa-itu-reta-obat-diet-suntik-kontroversial-yang-lagi-viral",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/04/05/timbangan-1775335727628_169.jpeg?w=360&amp;q=90",
-      "summary": "Retatrutide atau suntik reta belakangan ramai dibicarakan sebagai kandidat obat penurun berat badan. Obat diet suntik ini disebut sebagai triple agonist.",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLWJwWmJsVkU1clZTZDktdDRWbm5idVp0MXZILTZrWUNzSW5ZWGxFOVRfaTlISldZdkkwV2Q5QWVnODR2dEN6VjN6bWpvZ3kwaWZSbmVWMVMxZ0RnZ3JNaGphOU45UXh1dHRuZFlvT1o3d0pHRUJaQlRjNFZRd0dWbWNaa0I5VHByMEc0ekFWNTRQb1ExQmdPRkx3cm5JOWpz0gGmAUFVX3lxTE1HaUQxRkozUnJFajk4ZXJBNm9hNG83a3lkd3E0WmpRY0R5dXJ3aE13OEc1Z0h1SlF6SUhfbUU2aHdxd0F4NzgzcGlYYTRoMTRMZjJydzFBYzAwVnozYzlwaHNLdTFyOVFyaFNOd1l2akNPcmtPeFhKUUs4NE1Bc0Z4SE4zWEVMbTlscnB5OU5BRXpDb2h4ZEtJS0tRYkhtWjdvRGZ6Tmc?oc=5",
+      "image": null,
+      "summary": "Apa Itu Reta? Obat Diet Suntik Kontroversial yang Lagi Viral detikHealth",
       "publishedAt": "Sat, 05 Dec 2026 00:09:51 GMT",
       "source": "Detik Health",
       "color": "#e63a2e"
@@ -140,18 +171,18 @@
     },
     {
       "title": "Pembesaran Prostat Jinak Bisa Picu Gagal Ginjal, Ini Kata Dokter",
-      "url": "https://health.kompas.com/read/26L04191800868/pembesaran-prostat-jinak-bisa-picu-gagal-ginjal-ini-kata-dokter",
-      "image": "https://asset.kompas.com/crops/O3OhpBDSZfySI211z4Snz8HXTt0=/0x0:780x520/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2024/08/22/66c6a57c8bc21.jpeg",
-      "summary": "Pembesaran prostat dapat merusak fungsi kandung kemih hingga ginjal jika tidak ditangani. ",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVmpLcjZ1LVZKX0xUQ2N2TlNlWWtGc25BQzNKNEY4dDBLclhGakFYNlJ5aGMxYlRJSWJDVWdjX3BOTzZpSlY2b2RXZXdNT3lVVjMyMzZpUndsdGJ5RlpEemlrTmN6azBnaF82anBINFJPT25Ob2F0Y3lLVnYzLTd0enphSUpNVk9hNGpDZFRVaDQ0UDlPVENsUFZURF9YU1FGTXdKXzhsTklpWHFaZHc?oc=5",
+      "image": null,
+      "summary": "Pembesaran Prostat Jinak Bisa Picu Gagal Ginjal, Ini Kata Dokter Kompas.com",
       "publishedAt": "Fri, 04 Dec 2026 12:18:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b"
     },
     {
       "title": "Ahli Kuak Misteri 'Toxic Lady' Berbau Amonia yang Bikin 23 Nakes Tumbang",
-      "url": "https://health.detik.com/berita-detikhealth/d-8783661/ahli-kuak-misteri-toxic-lady-berbau-amonia-yang-bikin-23-nakes-tumbang",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2025/04/11/ilustrasi-pasien-1744358351515_169.jpeg?w=360&amp;q=90",
-      "summary": "Insiden 'Toxic Lady' di RS California 1994, di mana puluhan tenaga kesehatan tumbang setelah merawat pasien kanker serviks. Ahli pun menguak alasan di baliknya.",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZHBKQ0d6empxZDlXeVhaU2plVU5kZS1Vb18wbGxyUXhwZHFzNnRzSmVMNWExRzFsQmRGZTVGV09mWGc1MnphZEdqeEx4d0t0dXFleE9ta0FQN2I0cHFvUGZIa3laYXljTC1WRXpPMUJWQVVmbmY1LTRhci1FTlNaN1AxdGVoX2hDRjc2aFF3eXVZYUhUcjRxSnJ2RzNMU1V3c3hqdC01UGhwcnF2WHBsS3dVOGNLelc1X09vQ2MxOFV4UdIBxwFBVV95cUxQR0FjcTJMc2l6a3BncTQwV1hTVmdnS1o4Wmhudndfei1QMDhwZGhVT1NYZ25TN2FMUE9KTEM2RmNEVnZSeFV2Rmo1c2M0VjRVTVhvVS1SbzY3VEc2VWFWWnlzT2JxOTlMLVdBMGpkcnRRd1ZwVlZoSmozNk16QVZUNHo2R01LVGY4d2tIX2VhQWZQaC1XaXRzQWNoeEQ0eTFEbXIzLXBVM2xUbWRRNU9tTlBHOVc5aWxGaE1UeFdwWHlKci1LLXNV?oc=5",
+      "image": null,
+      "summary": "Ahli Kuak Misteri 'Toxic Lady' Berbau Amonia yang Bikin 23 Nakes Tumbang detikHealth",
       "publishedAt": "Fri, 04 Dec 2026 12:13:56 GMT",
       "source": "Detik Health",
       "color": "#e63a2e",
@@ -169,21 +200,12 @@
     },
     {
       "title": "Operasi Robotik Kanker Prostat Bantu Jaga Fungsi Berkemih dan Ereksi",
-      "url": "https://health.kompas.com/read/26L04172100768/operasi-robotik-kanker-prostat-bantu-jaga-fungsi-berkemih-dan-ereksi",
-      "image": "https://asset.kompas.com/crops/CLVBH2MNOA_GetxvwAFUSCjYqa8=/0x43:1200x843/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/11/14/6af86340044f9.jpg",
-      "summary": "Operasi kanker prostat dengan bantuan robot memungkinkan dokter memotong jaringan secara lebih presisi. ",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcHQwOUFOekdqWk00ZC01RWI4U0JBY0M1V2p2UDRLYXcyMC0wTXpMd3Z2V05fLUtIYjA3WUhUWUV1YmxiSWtMSDhaeTNGM1pJY25JempqNWVVUGVBV2ROTHNZTTVWdVZTWlBNcVM2V0tieWVzTHVycHVhOXlPZ0VhTnhHMGM2MTg5dV9pMy1UNmpGWElRTmZ3azB6Sm1WQ0FzQTZ6SkloN3Q2R3ZtMVFrYjdxOXo?oc=5",
+      "image": null,
+      "summary": "Operasi Robotik Kanker Prostat Bantu Jaga Fungsi Berkemih dan Ereksi Kompas.com",
       "publishedAt": "Fri, 04 Dec 2026 10:21:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b"
-    },
-    {
-      "title": "Kemenkes Buka 12.612 Formasi CPNS, Menkes Singgung soal Penempatan",
-      "url": "https://kesehatan.liputan6.com/info-sehat/read/8348429/kemenkes-buka-12612-formasi-cpns-menkes-singgung-soal-penempatan",
-      "image": "https://cdn1-production-images-kly.akamaized.net/9_MZoRoRbjr5NdjLNVULx_tAVPQ=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4974638/original/046513900_1729495599-Tes_SKD_CPNS_2024.jpeg",
-      "summary": "12.612 formasi CPNS dibuka Kemenkes dengan berbagai formasi tenaga medis dan kesehatan. Menkes dorong partisipasi demi perkuat layanan daerah.",
-      "publishedAt": "Fri, 04 Dec 2026 09:08:17 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
     },
     {
       "title": "Pemanfaatan AI Dorong Perluasan Akses Layanan Kesehatan di Rumah",
@@ -192,9 +214,7 @@
       "summary": "Pemanfaatan AI dalam layanan perawatan di rumah membuka peluang perluasan akses kesehatan sekaligus mendukung pemantauan kondisi pasien.",
       "publishedAt": "Fri, 04 Dec 2026 08:49:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b",
-      "trending": true,
-      "trendRank": 2
+      "color": "#c0392b"
     },
     {
       "title": "Perkuat Layanan Jantung BraveHeart Center, Brawijaya Hospital Hadirkan Kolaborasi Multispesialis",
@@ -237,19 +257,10 @@
       "color": "#d35400"
     },
     {
-      "title": "Kemenkes Minta RS dan Puskesmas Siaga Hadapi Banjir dan Longsor",
-      "url": "https://kesehatan.liputan6.com/info-sehat/read/8348311/kemenkes-minta-rs-dan-puskesmas-siaga-hadapi-banjir-dan-longsor",
-      "image": "https://cdn0-production-images-kly.akamaized.net/bwaS5B3e33x9xScoBm_gdUIaLO4=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4692965/original/021595000_1703062289-Ilustrasi_hujan__payung.jpg",
-      "summary": "Memasuki musim hujan, Kemenkes memperkuat kesiapsiagaan sektor kesehatan menghadapi bencana hidrometeorologi.",
-      "publishedAt": "Fri, 04 Dec 2026 06:27:05 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
-    },
-    {
       "title": "Kanker Prostat Stadium Awal Sering Tanpa Gejala, Kapan Mulai Skrining?",
-      "url": "https://health.kompas.com/read/26L04132300468/kanker-prostat-stadium-awal-sering-tanpa-gejala-kapan-mulai-skrining-",
-      "image": "https://asset.kompas.com/crops/4T6YO4Ojm5xFHS-deTyLAS7X98A=/0x0:3000x2000/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/09/16/6aaa2d4d70111.jpg",
-      "summary": "Kanker prostat pada stadium awal sering kali tidak menimbulkan gejala sehingga penderitanya tidak menyadari penyakit tersebut.",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSEdDSUdvQjNuUEJsX1FzV3hsYkg2ak1SdmQ0OG41a1RkNDFlaXJ1VGpZOFB3SmZZRnNxWThUVExJMXdLUE56Nmc3VUJBUHJ1b2dPZ0Zkb2ZGM3BsUzYzbDc5cTlsTVF5bU5WTk5nbHNrdHFBcXhWUnZFY0lqcFBlcGRRZkpsWWVrNUdtUjlvay1wVkpSOEplU2tnQW95d2gxS0dlSXVHUFp0aGREQ19sX2VoZlIzZw?oc=5",
+      "image": null,
+      "summary": "Kanker Prostat Stadium Awal Sering Tanpa Gejala, Kapan Mulai Skrining? Kompas.com",
       "publishedAt": "Fri, 04 Dec 2026 06:23:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b"
@@ -264,22 +275,13 @@
       "color": "#e67e22"
     },
     {
-      "title": "PSA Tinggi Belum Tentu Kanker Prostat, Ini Penyebab Lainnya",
-      "url": "https://health.kompas.com/read/26L04112200168/psa-tinggi-belum-tentu-kanker-prostat-ini-penyebab-lainnya",
-      "image": "https://asset.kompas.com/crops/H7yli5WXDoDRo81EEbruyTXcUfY=/159x699:1428x1546/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2025/05/12/6821cf0da99c1.png",
-      "summary": "PSA tinggi tidak otomatis berarti kanker prostat. Dokter urologi jelaskan penyebab lain, mulai dari infeksi hingga retensi urine.",
-      "publishedAt": "Fri, 04 Dec 2026 04:22:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
-    },
-    {
-      "title": "Rezum vs Laser untuk Prostat, Mana yang Bikin Pasien Tak Perlu Obat?",
-      "url": "https://health.kompas.com/read/26L04094900168/rezum-vs-laser-untuk-prostat-mana-yang-bikin-pasien-tak-perlu-obat",
-      "image": "https://asset.kompas.com/crops/1YiPRwJCOQfjtZiJwuAzm-Vp9o4=/0x0:1080x720/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/03/12/69b27d59110eb.png",
-      "summary": "Rezum memakai uap air, enukleasi laser mengupas jaringan dari dalam prostat. Dokter jelaskan perbedaan kebutuhan obat dan efek sampingnya.",
-      "publishedAt": "Fri, 04 Dec 2026 02:49:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
+      "title": "Jin BTS Berdonasi Rp 4 Miliar Lebih ke 3 Layanan Kesehatan Korea pada Hari Ultahnya",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTFpZWG5ZMUhjRWFmN3VRWmRrUmVsbjRJMnVlR2h4NzRXV1ZJaW5Eb29KT3hNemxUeFNUcmtSV3ItRlA4M2ZqMmlFRnVYb2dYVTVvU0tEMDl1SEpuOTYxM1ExWWRjZGU4NzJEY0trc09oSTEzTWgwd3hnX3d0enM3MkI0b3FLVjV4LVFJSEU0SGR5a1VwOHA0aWtBMEcwYkN4MWxYdjUwX0ticWpBSktUX18xTi1KTFctSllXMmx6VEEtb19TX25obtIBvAFBVV95cUxOWVNYSF9OcmQ0Qlp4TG9SbVpXMnpmM1c1OXdVSE1zUnhlaC1jWVlweFF4SjM0aW5MNTBDV01PWU1UU2xyZU14YVdDUW1HbTIzZnJtMjN4NXh3UndZTFEtWGFVcHNxWkdhZkIwNHh5dHBYS2tlUzVFWXE3M1d0aEFENVBIT3hxWDZQZEdDVWk1dGZYS1hKX3R6djBXOGpSYkxaVG1lRndabklXSTI2ZnBRZ2RVOXNDMGVWREl6WQ?oc=5",
+      "image": null,
+      "summary": "Jin BTS Berdonasi Rp 4 Miliar Lebih ke 3 Layanan Kesehatan Korea pada Hari Ultahnya Liputan6.com",
+      "publishedAt": "Fri, 04 Dec 2026 06:14:33 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
     },
     {
       "title": "Bukan Cuma Mental, Kesepian Kronis Bisa Ganggu Kesehatan Fisik",
@@ -292,55 +294,46 @@
     },
     {
       "title": "Kenapa Perut Terasa Mulas Ketika Gugup atau Cemas? Ini Penjelasannya",
-      "url": "https://jogja.tribunnews.com/kesehatan/1229734/kenapa-perut-terasa-mulas-ketika-gugup-atau-cemas-ini-penjelasannya",
-      "image": "https://asset.tribunnews.com/PT4GszLtcb7XwT2NRoVlHXeswps=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/ILUSTRASI-Perut-Mulas.jpg",
-      "summary": "Rasa mulas saat gugup berkaitan dengan reaksi alami tubuh terhadap stres dan tekanan emosional.",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVnc3ak5IeC1lZnNGWFQzeHltUmgwd3FEYlVrZDVYVWstbDRIbUZHdjdXTmp0NmRaeUtmSk5xZlN1T2V5NGhpWFloR1owMDRONUJoN1UtM2pVUEc3SVhpZFVjOENxcWlGWTJPUndfemU4b1QwUjNPZGpuNUJyWmVlU1dPLVNkdmlDeWZMU3NLY1ctaU1DNjJaQVVzRm54OVN0c2gtaDZmdVhVMmF3Qno1WWtKQzM?oc=5",
+      "image": null,
+      "summary": "Kenapa Perut Terasa Mulas Ketika Gugup atau Cemas? Ini Penjelasannya Tribunjogja.com",
       "publishedAt": "Fri, 04 Dec 2026 00:28:51 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400"
     },
     {
       "title": "Sekilas Mirip, Apa Perbedaan Wortel dan Lobak? Ini Penjelasannya",
-      "url": "https://jogja.tribunnews.com/kesehatan/1229726/sekilas-mirip-apa-perbedaan-wortel-dan-lobak-ini-penjelasannya",
-      "image": "https://asset.tribunnews.com/N28QBhwbAEwlM5Ga5WFm3v9nOa4=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/ILUSTRASI-Wortel-dan-Lobak.jpg",
-      "summary": "Wortel dan lobak merupakan dua jenis sayuran yang cukup mudah ditemukan di berbagai hidangan",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTHR6Ukswb3BJbXV6YWJ1OHVkcGd4c3ZUbk1oaC1sYlhZUkZzQmN3ZUUwbWxzbzVla1AzRVU3cmIyVk5PQ1JzVUtRb2h5WVY0TW1uU24zN083OXFvUUpJTGMwelFnalhKNnFrYVh3LWNQM3lqbThzOWJHMUN0V3Fsa3ZNNWwxRzVYVUZNVlhsVmRCWDBwejJaM0hUZVdIR0tDbGZKWk5jREVXWU0xZVE?oc=5",
+      "image": null,
+      "summary": "Sekilas Mirip, Apa Perbedaan Wortel dan Lobak? Ini Penjelasannya Tribunjogja.com",
       "publishedAt": "Thu, 03 Dec 2026 23:04:18 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400"
     },
     {
-      "title": "Bukan Hanya Pemanasan, Ini Pentingnya Pendinginan Setelah Olahraga",
-      "url": "https://jogja.tribunnews.com/kesehatan/1229725/bukan-hanya-pemanasan-ini-pentingnya-pendinginan-setelah-olahraga",
-      "image": "https://asset.tribunnews.com/KqEi2CjLvwf9QWrzM_KiVDNQivU=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/pemanasan-dan-pendinginan-olahraga.jpg",
-      "summary": "Gerakan pendinginan dilakukan secara perlahan dan lebih ringan dibandingkan dengan pemanasan.",
-      "publishedAt": "Thu, 03 Dec 2026 22:48:44 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
-    },
-    {
       "title": "10 Jenis Penyakit Bebek yang Wajib Diwaspadai Peternak Pemula agar Tak Rugi, Simak Penanganannya",
-      "url": "https://www.liputan6.com/hot/read/8347873/jenis-penyakit-bebek",
-      "image": "https://cdn0-production-images-kly.akamaized.net/jfASwlDaFPEPr4-ntkHE3GOh9Fc=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9412053/original/089005700_1796293609-Gemini_Generated_Image_769yzg769yzg769y.jpg",
-      "summary": "Kenali berbagai jenis penyakit bebek mulai dari flu burung, kolera, bumble foot, hingga egg binding, lengkap dengan cara penanganannya.",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBvRmZFUV83UzNLcF9tdWpQSkVUMjBCUkZseDRZQ2QzSjRxQWgyQXc3RnpfTVNSbmJhNzI0ay10SThWVGZ6SkJ1YUhqcG04Ymx6MTBHYnJaNjJMV21BcXctcS1hM1Rrd04xa3NGdlJPRQ?oc=5",
+      "image": null,
+      "summary": "10 Jenis Penyakit Bebek yang Wajib Diwaspadai Peternak Pemula agar Tak Rugi, Simak Penanganannya Liputan6.com",
       "publishedAt": "Thu, 03 Dec 2026 15:00:59 GMT",
       "source": "Liputan6.com",
       "color": "#e67e22"
     },
     {
+      "title": "6 Cara Menjaga Kesehatan Mental agar Lebih Tenang Hadapi Berbagai Situasi",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM0NibzFNOUNOR1pMcFY4NV9KaHhnMzhIdzl6Ykd3eFAyWkZfTklVT3pmRVcxVG03ZjZEbUxEM2FHT2I1enJHQ1dUV0tGTlNGd1ozOTBUQnA3czl6dGxkU0lxcjFjeG9FWFBuV1BqUV95UFZrUTNDVWdaek80VHZuSmx3?oc=5",
+      "image": null,
+      "summary": "6 Cara Menjaga Kesehatan Mental agar Lebih Tenang Hadapi Berbagai Situasi Liputan6.com",
+      "publishedAt": "Thu, 03 Dec 2026 10:00:14 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
+    },
+    {
       "title": "Mengenal Vaksin TAK-003 untuk Demam Berdarah",
-      "url": "https://www.tempo.co/sains/mengenal-vaksin-tak-003-untuk-demam-berdarah-2307749",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdEd2a1BHcnFLbHpwN0cwaTJEaFItZW9fbGctRS1fX3l3UkFSVFBvbGp4X012OWZrM0JtNDNndGlRSVNGMG00RFlLcVJnSHNMdVBBSDFnM0NqY21pTVBEcDE3S3JXVmZVbTM4TEhQR1ZIakRNcl8tekRGV1d0M25peXVuUTFBQQ?oc=5",
       "image": null,
       "summary": "Mengenal Vaksin TAK-003 untuk Demam Berdarah Tempo.co",
       "publishedAt": "Thu, 03 Dec 2026 08:30:00 GMT",
-      "source": "Tempo.co",
-      "color": "#2c3e50"
-    },
-    {
-      "title": "Vaksin Dengue Imunisasi 2027",
-      "url": "https://www.tempo.co/sains/vaksin-dengue-imunisasi-2027-2307757",
-      "image": null,
-      "summary": "Vaksin Dengue Imunisasi 2027 Tempo.co",
-      "publishedAt": "Thu, 03 Dec 2026 08:00:00 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50"
     },
@@ -354,8 +347,17 @@
       "color": "#2c3e50"
     },
     {
+      "title": "Vaksin Dengue Imunisasi 2027",
+      "url": "https://www.tempo.co/sains/vaksin-dengue-imunisasi-2027-2307757",
+      "image": null,
+      "summary": "Vaksin Dengue Imunisasi 2027 Tempo.co",
+      "publishedAt": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "source": "Tempo.co",
+      "color": "#2c3e50"
+    },
+    {
       "title": "Kisah Satu Keluarga di Jawa Barat Berobat Jantung dengan JKN",
-      "url": "https://www.tempo.co/info-tempo/kisah-satu-keluarga-di-jawa-barat-berobat-jantung-dengan-jkn-2307740",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcmdwcUR3Z1EzUDRJSGowY3h0bGFaZm5JSWNLUzJyV2U2ZU8yc19TWnpsRTBrTjFoWEVRQjg3enRmVHlGVjJKY2t1X0stTmNEMEFRUk9LNGJwLVl1SzRJRU9tVm0wbXhTQ2ItMElya2JkS2hnR256bVhaZThWU2tKNVJKUzJEZVRzeldodC1QQ1NhYUowZnVOWDIxaXZaNzdFTGc?oc=5",
       "image": null,
       "summary": "Kisah Satu Keluarga di Jawa Barat Berobat Jantung dengan JKN Tempo.co",
       "publishedAt": "Thu, 03 Dec 2026 04:28:00 GMT",
@@ -364,7 +366,7 @@
     },
     {
       "title": "DPRD Bogor Mengapresiasi Gerakan Perempuan Sadar Sehat di Pasir Kuda",
-      "url": "https://www.tempo.co/politik/dprd-bogor-mengapresiasi-gerakan-perempuan-sadar-sehat-di-pasir-kuda-2307640",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOXBDcmpwTXNXM1pCUzB4RFZMNXVJTmwxVUJqV0hHSmVrSl93STNYdk5mXzB0WjBXSHliSi1nbkZmeTc3cm1WblhWMlpwV2V6NUJST1pEYlhhUl8wenFTLTJ0Q2FGdElVdEJQanpuWUVyazJ2QmN4SmM2S2xKN1BUY1hPTnhkNnA2MVIwVTVfT2lKN1puckFZV3JrQ1I3WE0zVG5ZT3JxTWI?oc=5",
       "image": null,
       "summary": "DPRD Bogor Mengapresiasi Gerakan Perempuan Sadar Sehat di Pasir Kuda Tempo.co",
       "publishedAt": "Wed, 02 Dec 2026 11:56:00 GMT",
@@ -378,9 +380,7 @@
       "summary": "Operasi kista tidak selalu perlu dilakukan terburu-buru dan pemeriksaan kesuburan perlu dipertimbangkan sebelum menentukan penanganan.",
       "publishedAt": "Wed, 02 Dec 2026 08:29:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b",
-      "trending": true,
-      "trendRank": 7
+      "color": "#c0392b"
     }
   ]
 }
