@@ -1,17 +1,115 @@
 {
-  "crawledAt": "2026-12-04T16:44:05.652Z",
+  "crawledAt": "2026-12-05T06:17:54.937Z",
   "count": 40,
   "articles": [
     {
+      "title": "Mata Minus dan Risiko 'Jeli' Mencair",
+      "url": "https://health.detik.com/berita-detikhealth/d-8783964/mata-minus-dan-risiko-jeli-mencair",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2019/04/05/0994a8d1-87b4-4f7f-aa10-889d1a7ba3f3_169.jpeg?w=360&amp;q=90",
+      "summary": "Diskusi mengenai risiko mata minus tinggi mencuat di Threads. Seorang pengguna membagikan kisah operasi retina dan mengingatkan bahaya ablasi retina.",
+      "publishedAt": "Sat, 05 Dec 2026 04:09:42 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
+      "title": "Berat Badan Turun Drastis Tanpa Sebab, Dokter Ungkap 5 Kemungkinan Penyebabnya",
+      "url": "https://www.tribunnews.com/kesehatan/7920986/berat-badan-turun-drastis-tanpa-sebab-dokter-ungkap-5-kemungkinan-penyebabnya",
+      "image": "https://asset.tribunnews.com/-M_9iCbLRf8VOTYi1Mu43IQPJe0=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/ilustrasi-menimbang-berat-badan2.jpg",
+      "summary": "Dokter mengungkap penurunan berat badan drastis tanpa sebab dapat menjadi tanda diabetes, gangguan tiroid, kanker, TBC, atau HIV.",
+      "publishedAt": "Sat, 05 Dec 2026 04:06:00 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400",
+      "trending": true,
+      "trendRank": 4
+    },
+    {
+      "title": "Teknologi AI Buka Peluang Baru dalam Pemantauan Kesehatan Keluarga",
+      "url": "https://kesehatan.liputan6.com/info-sehat/read/8348433/teknologi-ai-buka-peluang-baru-dalam-pemantauan-kesehatan-keluarga",
+      "image": "https://cdn1-production-images-kly.akamaized.net/rYbAzyXbylXMfMQMImdufQCwKxQ=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9412664/original/069205900_1796372718-WILL0401.JPG",
+      "summary": "Pemantauan kesehatan kini bisa lebih terhubung dengan dukungan teknologi AI yang diperkenalkan Orbiva.",
+      "publishedAt": "Sat, 05 Dec 2026 03:00:00 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 3
+    },
+    {
+      "title": "Punya Mata Minus Wajib Pantang Olahraga Berat? Ini Fakta Medisnya",
+      "url": "https://health.detik.com/kebugaran/d-8783958/punya-mata-minus-wajib-pantang-olahraga-berat-ini-fakta-medisnya",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/05/1388945333-1796403870386_169.jpeg?w=360&amp;q=90",
+      "summary": "Banyak anggapan mata minus sebaiknya tidak berolahraga berat. Dikhawatirkan dapat memicu robekan atau ablasi retina. Ini fakta medisnya.",
+      "publishedAt": "Sat, 05 Dec 2026 02:09:44 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e",
+      "trending": true,
+      "trendRank": 6
+    },
+    {
+      "title": "Dokter Ungkap Penyebab Diabetes Kini Banyak Dialami Remaja, Pola Makan Jadi Sorotan",
+      "url": "https://www.tribunnews.com/kesehatan/7920951/dokter-ungkap-penyebab-diabetes-kini-banyak-dialami-remaja-pola-makan-jadi-sorotan",
+      "image": "https://asset.tribunnews.com/t8plONFbD8A-IwXqHFJZ5o_S_A8=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/PENYEBAB-DIABETES-Pakai-Insulin.jpg",
+      "summary": "Dokter mengungkap pola makan tidak sehat dan kurang aktivitas fisik menjadi faktor meningkatnya risiko diabetes pada usia muda.",
+      "publishedAt": "Sat, 05 Dec 2026 01:20:00 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400",
+      "trending": true,
+      "trendRank": 9
+    },
+    {
+      "title": "Anggotanya Terdampak Rusuh di Papua, Perhimpunan Dokter Gigi Angkat Bicara",
+      "url": "https://health.detik.com/berita-detikhealth/d-8784045/anggotanya-terdampak-rusuh-di-papua-perhimpunan-dokter-gigi-angkat-bicara",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2022/11/06/ramai-wisata-dokter-gigi-di-turki-pasien-dari-luar-negeri-lho-3_169.jpeg?w=360&amp;q=90",
+      "summary": "PB PDGI menyampaikan keprihatinan atas peristiwa sosial dan gangguan keamanan di Wamena, Papua. Sejumlah dokter gigi di wilayah tersebut turut terdampak.",
+      "publishedAt": "Sat, 05 Dec 2026 01:06:33 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
+      "title": "Apa Itu Reta? Obat Diet Suntik Kontroversial yang Lagi Viral",
+      "url": "https://health.detik.com/diet/d-8783951/apa-itu-reta-obat-diet-suntik-kontroversial-yang-lagi-viral",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/04/05/timbangan-1775335727628_169.jpeg?w=360&amp;q=90",
+      "summary": "Retatrutide atau suntik reta belakangan ramai dibicarakan sebagai kandidat obat penurun berat badan. Obat diet suntik ini disebut sebagai triple agonist.",
+      "publishedAt": "Sat, 05 Dec 2026 00:09:51 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
+      "title": "Ini Alasan Mimpi Bisa Terasa seperti Nyata Ketika Tidur",
+      "url": "https://jogja.tribunnews.com/kesehatan/1229829/ini-alasan-mimpi-bisa-terasa-seperti-nyata-ketika-tidur",
+      "image": "https://asset.tribunnews.com/PaWXne3Jwqgvdix3tMfSIJhlEYk=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/20262809-mimpi.jpg",
+      "summary": "Informasi yang diterima selama beraktivitas dapat diproses kembali, sehingga lebih tersimpan dalam memori.",
+      "publishedAt": "Sat, 05 Dec 2026 00:05:00 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
+    },
+    {
+      "title": "5 Manfaat Memelihara Kucing untuk Kesehatan Mental dan Emosional",
+      "url": "https://kesehatan.liputan6.com/info-sehat/read/8348627/5-manfaat-memelihara-kucing-untuk-kesehatan-mental-dan-emosional",
+      "image": "https://cdn0-production-images-kly.akamaized.net/LvusiM2dQCSFpPYLYzTaLO09Jjk=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4010304/original/021811300_1651156271-alena-ganzhela-_OLiar50J-A-unsplash.jpg",
+      "summary": "Kenali 5 manfaat memelihara kucing bagi kesehatan mental serta pentingnya menjaga kesehatan anabul.",
+      "publishedAt": "Fri, 04 Dec 2026 23:00:00 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 8
+    },
+    {
+      "title": "Rahasia Panjang Umur Nenek 105 Tahun, Tetap Aktif dan Suka Makan Dessert",
+      "url": "https://health.detik.com/berita-detikhealth/d-8783744/rahasia-panjang-umur-nenek-105-tahun-tetap-aktif-dan-suka-makan-dessert",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2025/10/02/ilustrasi-tua-1759418261272_169.jpeg?w=360&amp;q=90",
+      "summary": "Ruth Werning, wanita 105 tahun, aktif berolahraga dan hidup sehat. Ia berbagi tips panjang umur, termasuk gaya hidup positif dan makanan bergizi.",
+      "publishedAt": "Fri, 04 Dec 2026 22:08:40 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
       "title": "Pembesaran Prostat Jinak Bisa Picu Gagal Ginjal, Ini Kata Dokter",
-      "url": "https://health.kompas.com/read/26L04191800868/pembesaran-prostat-jinak-bisa-picu-gagal-ginjal-ini-kata-dokter?source=personalisasi",
+      "url": "https://health.kompas.com/read/26L04191800868/pembesaran-prostat-jinak-bisa-picu-gagal-ginjal-ini-kata-dokter",
       "image": "https://asset.kompas.com/crops/O3OhpBDSZfySI211z4Snz8HXTt0=/0x0:780x520/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2024/08/22/66c6a57c8bc21.jpeg",
       "summary": "Pembesaran prostat dapat merusak fungsi kandung kemih hingga ginjal jika tidak ditangani. ",
       "publishedAt": "Fri, 04 Dec 2026 12:18:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b",
-      "trending": true,
-      "trendRank": 7
+      "color": "#c0392b"
     },
     {
       "title": "Ahli Kuak Misteri 'Toxic Lady' Berbau Amonia yang Bikin 23 Nakes Tumbang",
@@ -22,7 +120,16 @@
       "source": "Detik Health",
       "color": "#e63a2e",
       "trending": true,
-      "trendRank": 6
+      "trendRank": 1
+    },
+    {
+      "title": "Dokter Ungkap Dampak Diplopia yang Disebut Jadi Alasan Marc Marquez Pensiun",
+      "url": "https://health.detik.com/kebugaran/d-8783549/dokter-ungkap-dampak-diplopia-yang-disebut-jadi-alasan-marc-marquez-pensiun",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/29/marc-marquez-1795962195867_169.jpeg?w=360&amp;q=90",
+      "summary": "Marc Marquez pensiun akibat diplopia, kondisi penglihatan ganda yang mengganggu balapan. Dokter menyebutnya berbahaya bagi pembalap.",
+      "publishedAt": "Fri, 04 Dec 2026 11:01:51 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
     },
     {
       "title": "Sejauh Mana AI Medis Membantu tanpa Menggantikan Dokter",
@@ -45,13 +152,13 @@
       "color": "#c0392b"
     },
     {
-      "title": "Flu-COVID Merebak di AS, Sejumlah RS Mulai Batasi Kunjungan Pasien",
-      "url": "https://health.detik.com/berita-detikhealth/d-8783363/flu-covid-merebak-di-as-sejumlah-rs-mulai-batasi-kunjungan-pasien",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2023/07/02/ilustrasi-dirawat_169.jpeg?w=360&amp;q=90",
-      "summary": "Sejumlah rumah sakit di Amerika Serikat mulai memberlakukan pembatasan sementara kunjungan pasien di tengah meningkatnya kasus infeksi virus pernapasan.",
-      "publishedAt": "Fri, 04 Dec 2026 09:17:03 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
+      "title": "Kemenkes Buka 12.612 Formasi CPNS, Menkes Singgung soal Penempatan",
+      "url": "https://kesehatan.liputan6.com/info-sehat/read/8348429/kemenkes-buka-12612-formasi-cpns-menkes-singgung-soal-penempatan",
+      "image": "https://cdn1-production-images-kly.akamaized.net/9_MZoRoRbjr5NdjLNVULx_tAVPQ=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4974638/original/046513900_1729495599-Tes_SKD_CPNS_2024.jpeg",
+      "summary": "12.612 formasi CPNS dibuka Kemenkes dengan berbagai formasi tenaga medis dan kesehatan. Menkes dorong partisipasi demi perkuat layanan daerah.",
+      "publishedAt": "Fri, 04 Dec 2026 09:08:17 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
     },
     {
       "title": "Pemanfaatan AI Dorong Perluasan Akses Layanan Kesehatan di Rumah",
@@ -62,7 +169,7 @@
       "source": "Kompas.com",
       "color": "#c0392b",
       "trending": true,
-      "trendRank": 2
+      "trendRank": 7
     },
     {
       "title": "Perkuat Layanan Jantung BraveHeart Center, Brawijaya Hospital Hadirkan Kolaborasi Multispesialis",
@@ -80,9 +187,7 @@
       "summary": "Mi instan kerap dianggap sebagai makanan yang bisa memicu kenaikan gula darah. Lantas, benarkah begitu? Dokter gizi menjelaskan fakta di baliknya.",
       "publishedAt": "Fri, 04 Dec 2026 08:07:18 GMT",
       "source": "Detik Health",
-      "color": "#e63a2e",
-      "trending": true,
-      "trendRank": 1
+      "color": "#e63a2e"
     },
     {
       "title": "Menyesatkan: Klaim Air Kelapa Mampu Mengobati Segala Penyakit Tanpa Obat",
@@ -102,9 +207,7 @@
       "summary": "IWAN TIRTA melibatkan mahasiswa Kriya Batik Universitas Pekalongan dalam program pemeriksaan mata yang sebelumnya menyasar para perajin.",
       "publishedAt": "Fri, 04 Dec 2026 08:00:59 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22",
-      "trending": true,
-      "trendRank": 8
+      "color": "#e67e22"
     },
     {
       "title": "Kebaikan Alami Buah Pepaya bagi Daya Tahan dan Pencernaan Tubuh - Halaman 2",
@@ -116,17 +219,8 @@
       "color": "#d35400"
     },
     {
-      "title": "Masuk Daftar Pantauan WHO, Ini Negara yang Laporkan Varian Baru COVID PJ.2.1 'Perijove'",
-      "url": "https://health.detik.com/berita-detikhealth/d-8783048/masuk-daftar-pantauan-who-ini-negara-yang-laporkan-varian-baru-covid-pj-2-1-perijove",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2025/11/26/ilustrasi-virus-influenza-1764130986484_169.jpeg?w=360&amp;q=90",
-      "summary": "Varian baru COVID PJ.2.1 atau disebut Perijove telah ditetapkan sebagai variant under monitoring (VUM) oleh WHO. Ini daftar negara yang melaporkan.",
-      "publishedAt": "Fri, 04 Dec 2026 07:09:19 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
       "title": "Kanker Prostat Stadium Awal Sering Tanpa Gejala, Kapan Mulai Skrining?",
-      "url": "https://health.kompas.com/read/26L04132300468/kanker-prostat-stadium-awal-sering-tanpa-gejala-kapan-mulai-skrining-?source=terkini_artikel",
+      "url": "https://health.kompas.com/read/26L04132300468/kanker-prostat-stadium-awal-sering-tanpa-gejala-kapan-mulai-skrining-?source=wp_terkini",
       "image": "https://asset.kompas.com/crops/4T6YO4Ojm5xFHS-deTyLAS7X98A=/0x0:3000x2000/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/09/16/6aaa2d4d70111.jpg",
       "summary": "Kanker prostat pada stadium awal sering kali tidak menimbulkan gejala sehingga penderitanya tidak menyadari penyakit tersebut.",
       "publishedAt": "Fri, 04 Dec 2026 06:23:00 GMT",
@@ -143,13 +237,13 @@
       "color": "#e67e22"
     },
     {
-      "title": "Hantui AS, Varian Baru COVID PJ.2.1 'Perijove' Masuk Daftar 'Pantauan' WHO",
-      "url": "https://health.detik.com/berita-detikhealth/d-8782804/hantui-as-varian-baru-covid-pj-2-1-perijove-masuk-daftar-pantauan-who",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2021/12/29/who_169.jpeg?w=360&amp;q=90",
-      "summary": "Varian COVID-19 baru PJ.2.1 atau kerap disebut Perijove, ditetapkan sebagai variant under monitoring (VUM) atau varian yang perlu dipantau oleh WHO.",
-      "publishedAt": "Fri, 04 Dec 2026 05:03:02 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
+      "title": "Jin BTS Berdonasi Rp 4 Miliar Lebih ke 3 Layanan Kesehatan Korea pada Hari Ultahnya",
+      "url": "https://www.liputan6.com/showbiz/read/8348213/jin-bts-berdonasi-rp-4-miliar-lebih-ke-3-layanan-kesehatan-korea-pada-hari-ultahnya",
+      "image": "https://cdn0-production-images-kly.akamaized.net/DYw5FRaxgo5vNExw6RI5DFq0Rtk=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9412487/original/078424800_1796359075-943654947_18144545252690094_5508980810088721774_n.jpg",
+      "summary": "Selamat ulang tahun Jin BTS! Jin BTS berdonasi masing-masing 100 juta won atau sekitar 1,4 miliar rupiah ke tiga layanan kesehatan Korea Selatan.",
+      "publishedAt": "Fri, 04 Dec 2026 06:14:33 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
     },
     {
       "title": "PSA Tinggi Belum Tentu Kanker Prostat, Ini Penyebab Lainnya",
@@ -159,15 +253,6 @@
       "publishedAt": "Fri, 04 Dec 2026 04:22:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b"
-    },
-    {
-      "title": "Kemenkes Siagakan Faskes Antisipasi Dampak Cuaca Ekstrem saat Puncak Musim Hujan",
-      "url": "https://health.detik.com/berita-detikhealth/d-8782717/kemenkes-siagakan-faskes-antisipasi-dampak-cuaca-ekstrem-saat-puncak-musim-hujan",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/10/22/ilustrasi-hujan-1792638677706_169.jpeg?w=360&amp;q=90",
-      "summary": "Kemenkes minta daerah dan fasilitas kesehatan siaga hadapi bencana hidrometeorologi. Kesiapsiagaan penting untuk jaminan pelayanan kesehatan saat bencana.",
-      "publishedAt": "Fri, 04 Dec 2026 04:04:41 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
     },
     {
       "title": "Rezum vs Laser untuk Prostat, Mana yang Bikin Pasien Tak Perlu Obat?",
@@ -186,15 +271,6 @@
       "publishedAt": "Fri, 04 Dec 2026 02:00:28 GMT",
       "source": "Liputan6.com",
       "color": "#e67e22"
-    },
-    {
-      "title": "6 Wilayah yang Jadi Lokasi Uji Obat Cegah HIV Gratis, Ini Daftarnya",
-      "url": "https://health.detik.com/berita-detikhealth/d-8782557/6-wilayah-yang-jadi-lokasi-uji-obat-cegah-hiv-gratis-ini-daftarnya",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2023/06/21/ilustrasi-suntik-kb_169.jpeg?w=360&amp;q=90",
-      "summary": "Pemerintah uji coba lenacapavir, obat suntik pencegah HIV, di enam wilayah dengan kasus tinggi. Obat gratis melalui puskesmas, didanai Global Fund.",
-      "publishedAt": "Fri, 04 Dec 2026 01:55:56 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
     },
     {
       "title": "Kenapa Perut Terasa Mulas Ketika Gugup atau Cemas? Ini Penjelasannya",
@@ -224,15 +300,6 @@
       "color": "#d35400"
     },
     {
-      "title": "Manfaat Luar Biasa Makan Tempe, Jadi Warisan Budaya Diakui UNESCO",
-      "url": "https://health.detik.com/berita-detikhealth/d-8782358/manfaat-luar-biasa-makan-tempe-jadi-warisan-budaya-diakui-unesco",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2023/09/21/ilustrasi-tempe-mentah_169.jpeg?w=360&amp;q=90",
-      "summary": "Indonesia berhasil mengukir sejarah dengan pengakuan Tempe sebagai Warisan Budaya Takbenda UNESCO. Ini manfaat kesehatan dari tempe.",
-      "publishedAt": "Thu, 03 Dec 2026 22:05:05 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
       "title": "10 Jenis Penyakit Bebek yang Wajib Diwaspadai Peternak Pemula agar Tak Rugi, Simak Penanganannya",
       "url": "https://www.liputan6.com/hot/read/8347873/jenis-penyakit-bebek",
       "image": "https://cdn0-production-images-kly.akamaized.net/jfASwlDaFPEPr4-ntkHE3GOh9Fc=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9412053/original/089005700_1796293609-Gemini_Generated_Image_769yzg769yzg769y.jpg",
@@ -249,33 +316,6 @@
       "publishedAt": "Thu, 03 Dec 2026 14:05:24 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400"
-    },
-    {
-      "title": "Pemprov DKI Kaji Beasiswa Dokter Spesialis untuk Tangani Bayi Kritis",
-      "url": "https://www.liputan6.com/news/read/8347918/pemprov-dki-kaji-beasiswa-dokter-spesialis-untuk-tangani-bayi-kritis",
-      "image": "https://cdn1-production-images-kly.akamaized.net/gs2N-SXEaj7H6Ap9GLqZ5lUSmqE=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9388867/original/044159100_1793686726-pramono.jpeg",
-      "summary": "Usulan beasiswa dokter spesialis perinatologi mencuat di tengah sorotan terhadap ketersediaan layanan NICU dan ambulans khusus bayi di Jakarta.",
-      "publishedAt": "Thu, 03 Dec 2026 11:31:24 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
-    },
-    {
-      "title": "6 Cara Menjaga Kesehatan Mental agar Lebih Tenang Hadapi Berbagai Situasi",
-      "url": "https://www.liputan6.com/citizen6/read/8347813/cara-menjaga-kesehatan-mental",
-      "image": "https://cdn0-production-images-kly.akamaized.net/4l6xI1u_eE6w-PXBVZWiPXF-lOE=/0x2662:4480x5187/1200x675/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4930489/original/007171900_1724836824-pexels-karolina-grabowska-8547448.jpg",
-      "summary": "Cara menjaga kesehatan mental agar lebih tenang dapat dimulai dari kebiasaan sederhana, seperti mengenali diri sendiri, dan berpikir positif.",
-      "publishedAt": "Thu, 03 Dec 2026 10:00:14 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
-    },
-    {
-      "title": "Hamil Anggur Bukan Kehamilan Normal, Jaringan Mola Harus Dikeluarkan",
-      "url": "https://health.kompas.com/read/26L03154300768/hamil-anggur-bukan-kehamilan-normal-jaringan-mola-harus-dikeluarkan",
-      "image": "https://asset.kompas.com/crops/337KQ2koAYf8L6nGr8GDpwyHDgw=/0x0:1500x1000/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2021/08/18/611cb983f16a0.jpg",
-      "summary": "Hamil anggur atau mola hidatidosa terjadi ketika jaringan yang seharusnya berkembang menjadi bagian dari plasenta tumbuh tidak normal. ",
-      "publishedAt": "Thu, 03 Dec 2026 08:43:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
     },
     {
       "title": "Mengenal Vaksin TAK-003 untuk Demam Berdarah",
@@ -305,15 +345,6 @@
       "color": "#2c3e50"
     },
     {
-      "title": "Makan Sedikit tapi Berat Badan Tetap Bertambah? Ini 2 Saran Dokter",
-      "url": "https://kesehatan.liputan6.com/diet-dan-kebugaran/read/8347534/makan-sedikit-tapi-berat-badan-tetap-bertambah-ini-2-saran-dokter",
-      "image": "https://cdn0-production-images-kly.akamaized.net/PrwAQPtxMxn-T49pZBxK8EkGSaA=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4765549/original/022645500_1709818647-Ilustrasi_olahraga_di_pagi_hari__joging__lari.jpg",
-      "summary": "Cara yang bisa dilakukan untuk bisa menikmati makan tanpa takut berat badan bertambah dengan meningkatkan metabolisme tubuh.",
-      "publishedAt": "Thu, 03 Dec 2026 06:30:25 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
-    },
-    {
       "title": "Kisah Satu Keluarga di Jawa Barat Berobat Jantung dengan JKN",
       "url": "https://www.tempo.co/info-tempo/kisah-satu-keluarga-di-jawa-barat-berobat-jantung-dengan-jkn-2307740",
       "image": null,
@@ -321,17 +352,6 @@
       "publishedAt": "Thu, 03 Dec 2026 04:28:00 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50"
-    },
-    {
-      "title": "Perempuan yang Tak Merokok Juga Berisiko Kena Kanker Paru",
-      "url": "https://www.tribunnews.com/kesehatan/7919736/perempuan-yang-tak-merokok-juga-berisiko-kena-kanker-paru",
-      "image": "https://asset.tribunnews.com/KjTLDo4aIjObuLDTFM9SSQQm8Ec=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/PEREMPUAN-DAN-KANKER-PARU.jpg",
-      "summary": "Perempuan yang tidak pernah merokok tetap berisiko terkena kanker paru akibat paparan asap rokok pasif, polusi udara, dan faktor lingkungan.",
-      "publishedAt": "Wed, 02 Dec 2026 12:34:35 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400",
-      "trending": true,
-      "trendRank": 9
     },
     {
       "title": "DPRD Bogor Mengapresiasi Gerakan Perempuan Sadar Sehat di Pasir Kuda",
@@ -343,35 +363,15 @@
       "color": "#2c3e50"
     },
     {
-      "title": "Kasus Bullying di Malang Disorot, Mengapa Remaja Bisa Melakukan Perundungan? Ini Penjelasan PDSKJI",
-      "url": "https://www.tribunnews.com/kesehatan/7919630/kasus-bullying-di-malang-disorot-mengapa-remaja-bisa-melakukan-perundungan-ini-penjelasan-pdskji",
-      "image": "https://asset.tribunnews.com/fdCjEZyYNaarYWAhBBH074IcylA=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/ilustrasi-bullying.jpg",
-      "summary": "Kasus perundungan berujung maut menjadi sorotan. Banyak yang miris, mengapa kasus pembullyan bisa menelan korban?",
-      "publishedAt": "Wed, 02 Dec 2026 09:40:06 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400",
+      "title": "Endometriosis Kurangi Cadangan Sel Telur, Operasi Kista Perlu Ditunda?",
+      "url": "https://health.kompas.com/read/26L02152900968/endometriosis-kurangi-cadangan-sel-telur-operasi-kista-perlu-ditunda",
+      "image": "https://asset.kompas.com/crops/Q81NTxiun7tFsR784t3Z67ZSSp4=/408x442:3672x2618/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/11/30/6b0d694d02764.jpg",
+      "summary": "Operasi kista tidak selalu perlu dilakukan terburu-buru dan pemeriksaan kesuburan perlu dipertimbangkan sebelum menentukan penanganan.",
+      "publishedAt": "Wed, 02 Dec 2026 08:29:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b",
       "trending": true,
-      "trendRank": 4
-    },
-    {
-      "title": "PDIP Ingatkan Negara Tak Boleh Komersialisasikan Layanan Kesehatan",
-      "url": "https://berita.liputan6.com/peristiwa/read/8346962/pdip-ingatkan-negara-tak-boleh-komersialisasikan-layanan-kesehatan",
-      "image": "https://cdn1-production-images-kly.akamaized.net/ep6iK76x1oqtHLEOt1SWnpKgVP0=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9410899/original/044687600_1796201306-WhatsApp_Image_2026-12-02_at_12.55.22.jpeg",
-      "summary": "Pelayanan kesehatan adalah hak rakyat yang dijamin oleh konstitusi.",
-      "publishedAt": "Wed, 02 Dec 2026 06:08:28 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22",
-      "trending": true,
-      "trendRank": 3
-    },
-    {
-      "title": "Mengatasi Obesitas Tak Cukup Diet Ketat, Dokter Gizi Tekankan Perubahan Pola Hidup Menyeluruh - Halaman 2",
-      "url": "https://m.tribunnews.com/kesehatan/7919359/mengatasi-obesitas-tak-cukup-diet-ketat-dokter-gizi-tekankan-perubahan-pola-hidup-menyeluruh?page=2",
-      "image": "https://asset.tribunnews.com/FuMLbDLWaVFulQY2dSbUHuWEnps=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/ILUSTRASI-OBESITAS-ANAK-Ilustrasi-obesitas-anak.jpg",
-      "summary": "Perubahan pola makan tidak harus dilakukan dengan diet ketat yang membuat seseorang merasa tersiksa karena harus menghindari berbagai jenis makanan. - Halaman 2",
-      "publishedAt": "Wed, 02 Dec 2026 03:02:02 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
+      "trendRank": 2
     },
     {
       "title": "Seberapa Besar Kekeliruan AI dalam Mendiagnosis Pasien",
