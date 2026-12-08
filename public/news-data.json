@@ -1,15 +1,160 @@
 {
-  "crawledAt": "2026-12-07T21:33:52.267Z",
+  "crawledAt": "2026-12-08T09:59:55.842Z",
   "count": 40,
   "articles": [
     {
-      "title": "Sering Mengalami Mimpi Buruk? Kenali Nightmare Disorder",
-      "url": "https://jogja.tribunnews.com/kesehatan/1230016/sering-mengalami-mimpi-buruk-kenali-nightmare-disorder",
-      "image": "https://asset.tribunnews.com/FV06qbj8F5ywRFFknKSfoKYNePY=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/Malam.jpg",
-      "summary": "Pernah terbangun dari tidur karena mengalami mimpi buruk yang terasa begitu nyata?",
-      "publishedAt": "Mon, 07 Dec 2026 15:06:44 GMT",
+      "title": "3 Pilihan Terapi Kanker Nasofaring, Tergantung Luas Penyebaran",
+      "url": "https://health.kompas.com/read/26L08154800868/3-pilihan-terapi-kanker-nasofaring-tergantung-luas-penyebaran",
+      "image": "https://asset.kompas.com/crops/U0rsHlPG6BCyzAYG4Urshopwvo4=/0x91:2768x1936/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2022/01/30/61f66e9f4ca17.png",
+      "summary": "Tidak semua pasien harus kemoterapi. Kapan radioterapi saja sudah cukup untuk pengobatan kanker nasofaring? Ini penjelasan dokter.",
+      "publishedAt": "Tue, 08 Dec 2026 08:48:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b"
+    },
+    {
+      "title": "Menkes RI Apresiasi Program Mantap Nak Badung Sehat",
+      "url": "https://www.tempo.co/politik/menkes-ri-apresiasi-program-mantap-nak-badung-sehat-2308717",
+      "image": null,
+      "summary": "Menkes RI Apresiasi Program Mantap Nak Badung Sehat Tempo.co",
+      "publishedAt": "Tue, 08 Dec 2026 08:43:00 GMT",
+      "source": "Tempo.co",
+      "color": "#2c3e50"
+    },
+    {
+      "title": "Nutrifarm Setop Sementara Penjualan Stevia Cair Usai Disorot Dokter Detektif",
+      "url": "https://health.kompas.com/read/26L08152000168/nutrifarm-setop-sementara-penjualan-stevia-cair-usai-disorot-dokter-detektif",
+      "image": "https://asset.kompas.com/crops/t2q_Kp9FrqjcPZE1Cr3Ys4uYg8g=/0x0:1000x667/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2023/12/31/65913d670e7dd.jpg",
+      "summary": "Nutrifarm menghentikan sementara penjualan Stevia Cair setelah disorot Dokter Detektif terkait dugaan kandungan sukralosa dan legalitas produk.",
+      "publishedAt": "Tue, 08 Dec 2026 08:20:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b",
+      "trending": true,
+      "trendRank": 2
+    },
+    {
+      "title": "RS Tak Lagi Kerja Sama dengan BPJS, Dirut: Peserta Dialihkan ke Faskes Lain",
+      "url": "https://kesehatan.liputan6.com/info-sehat/read/8350598/rs-tak-lagi-kerja-sama-dengan-bpjs-dirut-peserta-dialihkan-ke-faskes-lain",
+      "image": "https://cdn0-production-images-kly.akamaized.net/0o_ku_JdSD5R5wLUnAY0EBhyseg=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/3167349/original/049156100_1593592165-20200701-Iuran-BPJS-Kesehatan-Resmi-Naik--ANGGA-4.jpg",
+      "summary": "BPJS Kesehatan memastikan peserta JKN tetap mendapat pelayanan kesehatan meski rumah sakit menghentikan kerja sama.",
+      "publishedAt": "Tue, 08 Dec 2026 08:19:48 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
+    },
+    {
+      "title": "14 Pelaut Kapal Induk AS Bunuh Diri, Kesehatan Mental Jadi Sorotan",
+      "url": "https://www.liputan6.com/global/read/8350408/14-pelaut-kapal-induk-as-bunuh-diri-kesehatan-mental-jadi-sorotan",
+      "image": "https://cdn1-production-images-kly.akamaized.net/R2O_2K3BnXFdtnNSKmAeooym1hY=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9402258/original/039983300_1795177197-Untitled.jpg",
+      "summary": "Sebanyak 14 pelaut Amerika Serikat bunuh diri sepanjang tahun 2026 di tengah meningkatnya sorotan terhadap kesehatan mental personel.",
+      "publishedAt": "Tue, 08 Dec 2026 08:00:06 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 3
+    },
+    {
+      "title": "Stevia Cair Nutrifarm Disorot Dokter Detektif, Apa Itu Sukralosa?",
+      "url": "https://health.kompas.com/read/26L08144647468/stevia-cair-nutrifarm-disorot-dokter-detektif-apa-itu-sukralosa",
+      "image": "https://asset.kompas.com/crops/7OAH-jNdE2rWWQDgbRFavKJSygc=/0x0:1200x800/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/10/29/6ae3598f5ef4d.jpg",
+      "summary": "Produk Stevia Cair Nutrifarm disorot setelah Dokter Detektif mengungkap temuan sukralosa dalam produk tersebut. Apa itu sukralosa?",
+      "publishedAt": "Tue, 08 Dec 2026 07:46:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b",
+      "trending": true,
+      "trendRank": 7
+    },
+    {
+      "title": "Dirut BPJS Kesehatan Bantah Tak Mampu Bayar Klaim RS",
+      "url": "https://kesehatan.liputan6.com/info-sehat/read/8350543/dirut-bpjs-kesehatan-bantah-tak-mampu-bayar-klaim-rs",
+      "image": "https://cdn1-production-images-kly.akamaized.net/1kJEdv2WJSx-TcuCwh5z9nmAJcE=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9414913/original/028994300_1796715023-WhatsApp_Image_2026-12-08_at_2.28.57_PM.jpeg",
+      "summary": "Pujo mengatakan kondisi keuangan BPJS Kesehatan sehat dan memiliki dana yang cukup untuk membayar klaim kepada fasilitas kesehatan.",
+      "publishedAt": "Tue, 08 Dec 2026 07:30:17 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 8
+    },
+    {
+      "title": "Bukan Cuma Garam, Ini Sebab Ikan Asin Dikaitkan dengan Kanker",
+      "url": "https://health.kompas.com/read/26L08134000768/bukan-cuma-garam-ini-sebab-ikan-asin-dikaitkan-dengan-kanker?source=terkini_artikel",
+      "image": "https://asset.kompas.com/crops/V1SpSEPeWo_DjtXFZIOuCFM3Og8=/0x0:0x0/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/07/30/6a6b3a894d090.jpg",
+      "summary": "Nitrosamin dalam ikan asin dan makanan yang diawetkan diduga berperan dalam meningkatkan risiko kanker nasofaring.",
+      "publishedAt": "Tue, 08 Dec 2026 06:40:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b"
+    },
+    {
+      "title": "Cara Mengatasi Nyeri Haid Tanpa Obat, Coba 7 Tips Sederhana Ini",
+      "url": "https://jogja.tribunnews.com/kesehatan/1230056/cara-mengatasi-nyeri-haid-tanpa-obat-coba-7-tips-sederhana-ini",
+      "image": "https://asset.tribunnews.com/KrWwQ5XmXBnBIYadiFwr3LPUxEM=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/Gambaran-saat-sedang-nyeri-haid.jpg",
+      "summary": "Cara mengatasi nyeri haid tanpa obat menjadi informasi yang banyak dicari perempuan, terutama ketika kram perut.",
+      "publishedAt": "Tue, 08 Dec 2026 05:23:46 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400"
+    },
+    {
+      "title": "Mudah Tersinggung Perkataan Orang Lain? Kenali Rejection Sensitivity",
+      "url": "https://jogja.tribunnews.com/kesehatan/1230052/mudah-tersinggung-perkataan-orang-lain-kenali-rejection-sensitivity",
+      "image": "https://asset.tribunnews.com/pH6WAu8qudXbpP8H8xGhVc9Y_pc=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/sensitif.jpg",
+      "summary": "Pernahkah merasa kepikiran setelah seseorang memberikan komentar sederhana?",
+      "publishedAt": "Tue, 08 Dec 2026 05:01:34 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
+    },
+    {
+      "title": "Benarkah Varises Rahim Memengaruhi Kehamilan dan Kesuburan? Ini Kata Dokter",
+      "url": "https://health.kompas.com/read/26L08113900168/benarkah-varises-rahim-memengaruhi-kehamilan-dan-kesuburan-ini-kata-dokter",
+      "image": "https://asset.kompas.com/crops/HpVxswB0nDCUTBBQmcwew5dmxfE=/0x0:867x578/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/02/10/698ac7900067a.jpg",
+      "summary": "Benarkah varises rahim memengaruhi kesuburan dan kehamilan? Simak penjelasan dokter kandungan serta pilihan penanganannya di sini.",
+      "publishedAt": "Tue, 08 Dec 2026 04:39:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b"
+    },
+    {
+      "title": "Ini Dokter Spesialis Kulit di Jakarta Selatan Bergelar Sp.DVE",
+      "url": "https://www.tempo.co/gaya-hidup/ini-dokter-spesialis-kulit-di-jakarta-selatan-bergelar-sp-dve-2308640",
+      "image": null,
+      "summary": "Ini Dokter Spesialis Kulit di Jakarta Selatan Bergelar Sp.DVE Tempo.co",
+      "publishedAt": "Tue, 08 Dec 2026 03:33:00 GMT",
+      "source": "Tempo.co",
+      "color": "#2c3e50",
+      "trending": true,
+      "trendRank": 5
+    },
+    {
+      "title": "Dokter Onkologi Ungkap Buah Favoritnya yang Bisa Bantu Cegah Kanker",
+      "url": "https://health.detik.com/berita-detikhealth/d-8788061/dokter-onkologi-ungkap-buah-favoritnya-yang-bisa-bantu-cegah-kanker",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2021/07/01/ilustrasi-buah-buahan_169.jpeg?w=360&amp;q=90",
+      "summary": "Pola makan sehat penting untuk mencegah kanker. Ahli onkologi mengonsumsi buah kaya serat dan antioksidan, seperti mangga, untuk mendukung kesehatan.",
+      "publishedAt": "Tue, 08 Dec 2026 03:08:48 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
+      "title": "BMKG Prediksi Hujan Lebat dan Angin Kencang di Sejumlah Wilayah Pekan Ini",
+      "url": "https://health.detik.com/berita-detikhealth/d-8788013/bmkg-prediksi-hujan-lebat-dan-angin-kencang-di-sejumlah-wilayah-pekan-ini",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2025/11/04/ilustrasi-hujan-1762235553812_169.jpeg?w=360&amp;q=90",
+      "summary": "BMKG mengingatkan potensi hujan lebat di berbagai wilayah Indonesia dari 8-14 Desember 2026. Masyarakat diminta waspada terhadap potensi cuaca ekstrem.",
+      "publishedAt": "Tue, 08 Dec 2026 02:13:44 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
+      "title": "Pelayanan Kesehatan RSUD Muda Sedia Aceh Tamiang Pulih 90 Persen Pasca Banjir Bandang",
+      "url": "https://www.liputan6.com/photo/read/8349859/pelayanan-kesehatan-rsud-muda-sedia-aceh-tamiang-pulih-90-persen-pasca-banjir-bandang?page=1",
+      "image": "https://cdn1-production-images-kly.akamaized.net/XfPX8tQUcGwnWnymxM9U3jSTBWY=/0x0:6000x4000/1200x675/filters:quality(75):strip_icc():format(jpeg):watermark(kly-media-production/assets/images/watermarks/liputan6/watermark-color-landscape-new.png,1100,20,0)/kly-media-production/medias/9414139/original/072856900_1796629614-001_RSUD_Muda_Sedia_Tamiang_0469.jpg",
+      "summary": "RSUD Muda Sedia di Kabupaten Aceh Tamiang, Aceh, mengalami kerusakan parah akibat banjir bandang yang melanda pada tahun lalu. Air bercampur lumpur dengan ketinggian mencapai sekitar tiga meter merendam hampir seluruh area rumah sakit. Sejumlah fasilitas pelayanan medis, peralatan kesehatan, obat-ob",
+      "publishedAt": "Mon, 07 Dec 2026 23:30:01 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
+    },
+    {
+      "title": "Heboh Varian 'Perijove', Perlukah Vaksin COVID saat Mau Liburan? Dokter Bilang Gini",
+      "url": "https://health.detik.com/berita-detikhealth/d-8787424/heboh-varian-perijove-perlukah-vaksin-covid-saat-mau-liburan-dokter-bilang-gini",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2024/07/19/ilustrasi-virus-nile_169.jpeg?w=360&amp;q=90",
+      "summary": "Varian 'Perijove' muncul menjelang liburan. Dokter menyarankan vaksin influenza dan disiplin protokol kesehatan, bukan vaksin COVID-19 ulang.",
+      "publishedAt": "Mon, 07 Dec 2026 23:05:01 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
     },
     {
       "title": "Mengenal Raynaud’s Phenomenon, Kondisi Jari Berubah Warna saat Dingin",
@@ -30,6 +175,17 @@
       "color": "#2c3e50"
     },
     {
+      "title": "Wamenkes Minta Puskesmas Kurangi Rujukan ke RS untuk Hemat Biaya",
+      "url": "https://health.detik.com/berita-detikhealth/d-8787459/wamenkes-minta-puskesmas-kurangi-rujukan-ke-rs-untuk-hemat-biaya",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/10/07/seorang-tenaga-medis-yang-mengenakan-alat-pelindung-diri-apd-memasuki-unit-perawatan-intensif-icu-di-rumah-sakit-klinik-kota-m-1791342959539_169.webp?w=360&amp;q=90",
+      "summary": "Wamenkes Dante Harbuwono mendorong puskesmas untuk mengurangi rujukan pasien ke rumah sakit, fokus pada penanganan penyakit ringan di faskes primer.",
+      "publishedAt": "Mon, 07 Dec 2026 12:05:09 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e",
+      "trending": true,
+      "trendRank": 1
+    },
+    {
       "title": "Kejati NTT Tahan 3 Anggota DPRD Tersangka Kasus Dokter Icha",
       "url": "https://www.liputan6.com/regional/read/8350124/kejati-ntt-tahan-3-anggota-dprd-tersangka-kasus-dokter-icha",
       "image": "https://cdn1-production-images-kly.akamaized.net/UyuGOADOJJP5xN6423bcjlws7eU=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9414463/original/027654700_1796644963-811009.jpg",
@@ -39,20 +195,11 @@
       "color": "#e67e22"
     },
     {
-      "title": "Stigma (Masih) Jadi Efek Samping Terapi HIV",
-      "url": "https://health.kompas.com/read/26L07183000668/stigma-masih-jadi-efek-samping-terapi-hiv?source=kolom",
-      "image": "https://asset.kompas.com/crops/gLwf8rd9i759nl6izClnN8Nvh3s=/312x108:1608x972/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2025/12/03/692fd3d586cd3.jpg",
-      "summary": "Bahkan di tempat yang seharusnya menjadi ruang paling aman, ketakutan dan prasangka masih dapat ikut mengenakan jas putih. Opini oleh Dr. Ray Wagiu Basrowi",
-      "publishedAt": "Mon, 07 Dec 2026 11:30:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
-    },
-    {
-      "title": "Mengenal Remisi Diabetes Tipe 2, Bisakah Dicapai dengan Diet?",
-      "url": "https://health.detik.com/berita-detikhealth/d-8787012/mengenal-remisi-diabetes-tipe-2-bisakah-dicapai-dengan-diet",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2022/08/16/tips-diet-untuk-diabetes-2_169.jpeg?w=360&amp;q=90",
-      "summary": "Diabetes tipe 2 dapat mengalami remisi melalui penurunan berat badan dan perubahan gaya hidup. Pelajari cara mencapai remisi dan manfaatnya bagi kesehatan.",
-      "publishedAt": "Mon, 07 Dec 2026 10:00:39 GMT",
+      "title": "Gaduh Warga Taiwan Positif COVID 'Perijove' Sepulang dari RI, Pakar Soroti Ini",
+      "url": "https://health.detik.com/berita-detikhealth/d-8787456/gaduh-warga-taiwan-positif-covid-perijove-sepulang-dari-ri-pakar-soroti-ini",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2025/11/26/ilustrasi-virus-influenza-1764130986484_169.jpeg?w=360&amp;q=90",
+      "summary": "Warga Taiwan terinfeksi varian COVID-19 PJ.2.1 setelah pulang dari Indonesia. Kemenkes RI memastikan varian ini belum ada di Tanah Air.",
+      "publishedAt": "Mon, 07 Dec 2026 11:02:04 GMT",
       "source": "Detik Health",
       "color": "#e63a2e"
     },
@@ -66,6 +213,15 @@
       "color": "#e67e22"
     },
     {
+      "title": "Mengenal Potensi Habbatussauda sebagai Terapi Pendamping bagi Diabetesi",
+      "url": "https://health.detik.com/berita-detikhealth/d-8786988/mengenal-potensi-habbatussauda-sebagai-terapi-pendamping-bagi-diabetesi",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2023/01/16/1353988466_169.jpeg?w=360&amp;q=90",
+      "summary": "Artikel ini bahas manfaat Habbatussauda sebagai terapi pendamping untuk diabetesi, serta perkenalkan Tropicana Slim Diabtx Milk & Multigrain Cereal.",
+      "publishedAt": "Mon, 07 Dec 2026 08:46:20 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
       "title": "BPJS Kesehatan Rilis Ratusan Juta Data Sampel",
       "url": "https://www.tempo.co/ekonomi/bpjs-kesehatan-rilis-ratusan-juta-data-sampel-2308475",
       "image": null,
@@ -74,27 +230,7 @@
       "source": "Tempo.co",
       "color": "#2c3e50",
       "trending": true,
-      "trendRank": 5
-    },
-    {
-      "title": "Prabowo Tambah Anggaran Beasiswa Kedokteran hingga Farmasi",
-      "url": "https://berita.liputan6.com/regional/read/8349914/prabowo-tambah-anggaran-beasiswa-kedokteran-hingga-farmasi",
-      "image": "https://cdn1-production-images-kly.akamaized.net/jvhKhqGtihRDI-OKjzssr6PimlA=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9414220/original/030637200_1796632244-Screenshot_20261207_141043_YouTube.jpg",
-      "summary": "Saat ini Indonesia kekurangan 140.000 dokter.",
-      "publishedAt": "Mon, 07 Dec 2026 08:30:44 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22",
-      "trending": true,
-      "trendRank": 8
-    },
-    {
-      "title": "4 Pilihan Buah Sehari-hari untuk Membantu Mencegah Anemia",
-      "url": "https://jogja.tribunnews.com/kesehatan/1229972/4-pilihan-buah-sehari-hari-untuk-membantu-mencegah-anemia",
-      "image": "https://asset.tribunnews.com/dQefu01tLeO4AcU3A1B9y42oXwM=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/buah-buahan-11082025.jpg",
-      "summary": "Anemia sering muncul tanpa disadari dan membuat tubuh terasa mudah lelah, lesu, pucat, hingga kurang bertenaga saat beraktivitas.",
-      "publishedAt": "Mon, 07 Dec 2026 08:00:10 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
+      "trendRank": 10
     },
     {
       "title": "Dokter Ungkap Bahaya Terlalu Lama Tidur, Bisa Picu Diabetes hingga Gangguan Jantung",
@@ -114,9 +250,7 @@
       "summary": "Perubahan warna kuku CEO Nvidia, Jensen Huang, memicu spekulasi kesehatan. Ahli kulit menjelaskan kemungkinan penyebabnya, termasuk infeksi dan melanoma.",
       "publishedAt": "Mon, 07 Dec 2026 07:05:13 GMT",
       "source": "Detik Health",
-      "color": "#e63a2e",
-      "trending": true,
-      "trendRank": 1
+      "color": "#e63a2e"
     },
     {
       "title": "HIV Tidak Menular Lewat Bersalaman, Kemenkes Ingatkan Diskriminasi ODHIV di Tempat Kerja - Halaman 3",
@@ -126,35 +260,6 @@
       "publishedAt": "Mon, 07 Dec 2026 06:19:40 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400"
-    },
-    {
-      "title": "Dokter Ungkap Kebiasaan Tidur Siang yang Bisa Jadi Tanda Penyakit Jantung",
-      "url": "https://health.detik.com/berita-detikhealth/d-8786797/dokter-ungkap-kebiasaan-tidur-siang-yang-bisa-jadi-tanda-penyakit-jantung",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2024/01/26/ilustrasi-tidur-siang_169.jpeg?w=360&amp;q=90",
-      "summary": "Tidur siang singkat bermanfaat untuk energi dan suasana hati, namun tidur siang panjang bisa jadi tanda penyakit jantung. Batasi durasi tidur siang!",
-      "publishedAt": "Mon, 07 Dec 2026 06:09:47 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e",
-      "trending": true,
-      "trendRank": 6
-    },
-    {
-      "title": "Dewan Pengawas Evaluasi Viral RS Putus Kerja Sama Bikin Pasien BPJS Kesulitan Berobat",
-      "url": "https://health.detik.com/berita-detikhealth/d-8786689/dewan-pengawas-evaluasi-viral-rs-putus-kerja-sama-bikin-pasien-bpjs-kesulitan-berobat",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2022/07/03/ilustrasi-bpjs-kesehatan_169.jpeg?w=360&amp;q=90",
-      "summary": "Keluhan pasien JKN akibat pemutusan kerja sama faskes dengan BPJS Kesehatan disorot Dewas BPJS. Perlu ada evaluasi dampak terhadap akses layanan kesehatan.",
-      "publishedAt": "Mon, 07 Dec 2026 05:02:29 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
-      "title": "Gaduh Thom Haye Dipukul Pemain Persebaya, Berisiko Trauma?",
-      "url": "https://health.detik.com/kebugaran/d-8786571/gaduh-thom-haye-dipukul-pemain-persebaya-berisiko-trauma",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/10/11/persib-bandung-1791721637380_169.jpeg?w=360&amp;q=90",
-      "summary": "Gelandang Timnas Indonesia, Thom Haye mengalami insiden pemukulan oleh pemain Persebaya Surabaya. Apakah berisiko memunculkan trauma untuk Haye?",
-      "publishedAt": "Mon, 07 Dec 2026 04:05:00 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
     },
     {
       "title": "Bukan Sekadar Dingin, Ini Penyebab Tubuh Bisa Merinding",
@@ -172,51 +277,20 @@
       "summary": "Peneliti FKUI Ray Wagiu Basrowi menjelaskan kaitan kesehatan mental dengan perilaku perundungan serta pentingnya membangun empati dan perilaku prososial di sekolah.",
       "publishedAt": "Mon, 07 Dec 2026 03:16:18 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22",
-      "trending": true,
-      "trendRank": 3
+      "color": "#e67e22"
     },
     {
       "title": "Keunggulan Minimally Invasive Cardiac Surgery, Bedah Jantung dengan Pemulihan Lebih Cepat",
-      "url": "https://health.kompas.com/read/26L07101500968/keunggulan-minimally-invasive-cardiac-surgery-bedah-jantung-dengan-pemulihan-lebih?source=wp_terkini",
+      "url": "https://health.kompas.com/read/26L07101500968/keunggulan-minimally-invasive-cardiac-surgery-bedah-jantung-dengan-pemulihan-lebih",
       "image": "https://asset.kompas.com/crops/SBUasnF9e3T2Fs-yYmS2Zqm5l4Q=/33x174:1122x900/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/11/14/6af86340044f9.jpg",
       "summary": "Operasi jantung minimal invasif tawarkan pemulihan lebih cepat lewat sayatan kecil. Namun, apakah teknik ini bisa dilakukan pada anak?",
       "publishedAt": "Mon, 07 Dec 2026 03:15:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b",
-      "trending": true,
-      "trendRank": 7
-    },
-    {
-      "title": "Tampak Sepele, Dua Perubahan Tubuh Ini Bisa Jadi Tanda Masalah Ginjal",
-      "url": "https://health.detik.com/berita-detikhealth/d-8786424/tampak-sepele-dua-perubahan-tubuh-ini-bisa-jadi-tanda-masalah-ginjal",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/08/21/ilustrasi-ginjal-1787298236314_169.jpeg?w=360&amp;q=90",
-      "summary": "Gangguan ginjal sering tidak menunjukkan gejala awal. Perhatikan urine berbusa dan mata bengkak sebagai tanda peringatan. Kenali gejala lainnya.",
-      "publishedAt": "Mon, 07 Dec 2026 02:05:16 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
-      "title": "Beda Nyeri Haid Biasa dengan Varises Rahim Menurut Dokter Kandungan, Kenali Tandanya",
-      "url": "https://health.kompas.com/read/26L07083500368/beda-nyeri-haid-biasa-dengan-varises-rahim-menurut-dokter-kandungan-kenali-tandanya",
-      "image": "https://asset.kompas.com/crops/4fd9NeJsVj5JHn6tiSSVuelMZso=/0x0:1500x1000/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/07/17/6a59aa72b620e.jpg",
-      "summary": "Nyeri varises rahim terasa pegal tumpul dan tak kunjung hilang meski haid usai. Simak ciri lengkap dan dampaknya menurut dokter.",
-      "publishedAt": "Mon, 07 Dec 2026 01:35:00 GMT",
-      "source": "Kompas.com",
       "color": "#c0392b"
     },
     {
-      "title": "Warga Taiwan Positif COVID 'Perijove' Sepulang dari RI, Kemenkes Bilang Gini",
-      "url": "https://health.detik.com/berita-detikhealth/d-8786371/warga-taiwan-positif-covid-perijove-sepulang-dari-ri-kemenkes-bilang-gini",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2024/07/19/ilustrasi-virus-nile_169.jpeg?w=360&amp;q=90",
-      "summary": "Kemenkes RI menjelaskan varian baru COVID-19 PJ.2.1 di Taiwan. Situasi COVID-19 di Indonesia terkendali, masyarakat diimbau tetap waspada dan menjaga kesehatan.",
-      "publishedAt": "Mon, 07 Dec 2026 01:03:02 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
       "title": "Mengapa Kepala Pusing Saat Berdiri?",
-      "url": "https://health.kompas.com/read/26L07073300468/mengapa-kepala-pusing-saat-berdiri-?source=terkini_artikel",
+      "url": "https://health.kompas.com/read/26L07073300468/mengapa-kepala-pusing-saat-berdiri-",
       "image": "https://asset.kompas.com/crops/35KBHYyV0_WHyCAPBP8GcDNbJXI=/24x4:612x396/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2023/12/27/658bf0dd746b1.jpeg",
       "summary": "Rasa pusing dan pandangan berkunang-kunang saat beranjak berdiri kerap menandakan hipotensi ortostatik. Apa itu?",
       "publishedAt": "Mon, 07 Dec 2026 00:33:00 GMT",
@@ -253,69 +327,13 @@
       "color": "#d35400"
     },
     {
-      "title": "Obat HIV Gratis, tapi Mengapa Banyak Orang dengan HIV Belum Berobat?",
-      "url": "https://health.kompas.com/read/26L06210000268/obat-hiv-gratis-tapi-mengapa-banyak-orang-dengan-hiv-belum-berobat-?source=terkini_artikel",
-      "image": "https://asset.kompas.com/crops/SyHFJ7-k6Mj3E95Xv3w4uG_aDrs=/487x169:2513x1519/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/11/13/6af6d8d6f1e6c.jpeg",
-      "summary": "Estimasi orang dengan HIV di Indonesia 570.000 hingga 575.000, yang berobat kurang dari 200.000. ",
-      "publishedAt": "Sun, 06 Dec 2026 14:00:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
-    },
-    {
-      "title": "Kolaborasi Akademisi, Industri, dan Pemerintah Dorong Inovasi Kesehatan Berbasis Sains",
-      "url": "https://kesehatan.liputan6.com/info-sehat/read/8349242/kolaborasi-akademisi-industri-dan-pemerintah-dorong-inovasi-kesehatan-berbasis-sains",
-      "image": "https://cdn1-production-images-kly.akamaized.net/dZhns-7ROzHimLfkIofbMyFMmyI=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9413456/original/097873900_1796526511-WhatsApp_Image_2026-12-03_at_21.23.15.jpeg",
-      "summary": "Kolaborasi akademisi, industri, dan pemerintah dorong inovasi kesehatan berbasis sains yang aman.",
-      "publishedAt": "Sun, 06 Dec 2026 13:00:00 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
-    },
-    {
-      "title": "Bukan Soal Layanan Tersedia, Mengapa Orang dengan HIV Takut Berobat?",
-      "url": "https://health.kompas.com/read/26L06190000668/bukan-soal-layanan-tersedia-mengapa-orang-dengan-hiv-takut-berobat-?source=wp_terkini",
-      "image": "https://asset.kompas.com/crops/UGcELpVWUfsCvjUHlXi14fe6mBs=/0x0:6720x4480/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2024/06/12/6669535597c2b.jpg",
-      "summary": "Stigma dan kekhawatiran status HIV terbuka masih membuat sebagian orang takut mengakses layanan kesehatan.",
-      "publishedAt": "Sun, 06 Dec 2026 12:00:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
-    },
-    {
-      "title": "Indonesia Kekurangan 140 Ribu Dokter, Prabowo Siapkan Gebrakan Ini",
-      "url": "https://www.liputan6.com/news/read/8349453/indonesia-kekurangan-140-ribu-dokter-prabowo-siapkan-gebrakan-ini",
-      "image": "https://cdn0-production-images-kly.akamaized.net/TThGJn5RZLotj3VXksSi3OuSAhY=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9413560/original/087337900_1796537603-Screenshot__1298_.jpg",
-      "summary": "Prabowo mengatakan Indonesia juga masih kekurangan 55.000 dokter spesialis, khususnya di daerah-daerah.",
-      "publishedAt": "Sun, 06 Dec 2026 11:26:09 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
-    },
-    {
-      "title": "7 Kebiasaan Sehari-hari yang Diam-Diam Merusak Kesehatan Mental",
-      "url": "https://www.liputan6.com/lifestyle/read/8341259/7-kebiasaan-sehari-hari-yang-diam-diam-merusak-kesehatan-mental",
-      "image": "https://cdn0-production-images-kly.akamaized.net/X6NPn15CxnD_4i1837AAQMhdafY=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/5102443/original/035305800_1737442402-anthony-tran-i-ePv9Dxg7U-unsplash.jpg",
-      "summary": "Kesehatan mental tidak hanya dipengaruhi peristiwa besar, tetapi juga kebiasaan sehari-hari yang kerap dianggap sepele dan tanpa sadar memicu stres.",
-      "publishedAt": "Sun, 06 Dec 2026 10:30:00 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
-    },
-    {
-      "title": "Viral Load Tidak Terdeteksi, Apakah HIV Masih Bisa Menular?",
-      "url": "https://health.kompas.com/read/26L06170800868/viral-load-tidak-terdeteksi-apakah-hiv-masih-bisa-menular-?source=wp_terkini",
-      "image": "https://asset.kompas.com/crops/Iep5wfXK-1qDzeb1Y58jwDZk7vY=/0x3:478x321/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2023/03/30/642522ba3ba3f.jpg",
-      "summary": "Orang dengan HIV yang rutin mengonsumsi obat antiretroviral (ARV) dapat mencapai kondisi viral load tidak terdeteksi.",
-      "publishedAt": "Sun, 06 Dec 2026 10:08:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
-    },
-    {
       "title": "Obat HIV ARV Bisa Pengaruhi Ginjal, Begini Cara Pemantauannya",
       "url": "https://health.kompas.com/read/26L06130700968/obat-hiv-arv-bisa-pengaruhi-ginjal-begini-cara-pemantauannya",
       "image": "https://asset.kompas.com/crops/E47-5_GVaHIR3qVfpD0ETf4O9jg=/180x70:1020x630/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/12/04/6b12d6fbf1cc9.png",
       "summary": "Tenofovir bagus untuk HIV dan hepatitis B, tapi berefek samping ke ginjal. Prof. Zubairi menjelaskan pemantauan yang perlu dijalani pasien.",
       "publishedAt": "Sun, 06 Dec 2026 06:07:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b",
-      "trending": true,
-      "trendRank": 2
+      "color": "#c0392b"
     },
     {
       "title": "Bali Declaration 2026 : Kolaborasi Produk Kesehatan",
@@ -324,9 +342,7 @@
       "summary": "Bali Declaration 2026 : Kolaborasi Produk Kesehatan Tempo.co",
       "publishedAt": "Sat, 05 Dec 2026 06:30:00 GMT",
       "source": "Tempo.co",
-      "color": "#2c3e50",
-      "trending": true,
-      "trendRank": 10
+      "color": "#2c3e50"
     },
     {
       "title": "Ahli Kuak Misteri 'Toxic Lady' Berbau Amonia yang Bikin 23 Nakes Tumbang",
@@ -335,7 +351,9 @@
       "summary": "Insiden 'Toxic Lady' di RS California 1994, di mana puluhan tenaga kesehatan tumbang setelah merawat pasien kanker serviks. Ahli pun menguak alasan di baliknya.",
       "publishedAt": "Fri, 04 Dec 2026 12:13:56 GMT",
       "source": "Detik Health",
-      "color": "#e63a2e"
+      "color": "#e63a2e",
+      "trending": true,
+      "trendRank": 6
     },
     {
       "title": "Sejauh Mana AI Medis Membantu tanpa Menggantikan Dokter",
@@ -361,24 +379,6 @@
       "image": null,
       "summary": "Apa Saja Tujuh Pembaruan soal Imunisasi Anak dari IDAI Tempo.co",
       "publishedAt": "Thu, 03 Dec 2026 08:00:00 GMT",
-      "source": "Tempo.co",
-      "color": "#2c3e50"
-    },
-    {
-      "title": "Vaksin Dengue Imunisasi 2027",
-      "url": "https://www.tempo.co/sains/vaksin-dengue-imunisasi-2027-2307757",
-      "image": null,
-      "summary": "Vaksin Dengue Imunisasi 2027 Tempo.co",
-      "publishedAt": "Thu, 03 Dec 2026 08:00:00 GMT",
-      "source": "Tempo.co",
-      "color": "#2c3e50"
-    },
-    {
-      "title": "Kisah Satu Keluarga di Jawa Barat Berobat Jantung dengan JKN",
-      "url": "https://www.tempo.co/info-tempo/kisah-satu-keluarga-di-jawa-barat-berobat-jantung-dengan-jkn-2307740",
-      "image": null,
-      "summary": "Kisah Satu Keluarga di Jawa Barat Berobat Jantung dengan JKN Tempo.co",
-      "publishedAt": "Thu, 03 Dec 2026 04:28:00 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50"
     }
