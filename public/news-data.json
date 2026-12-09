@@ -1,7 +1,16 @@
 {
-  "crawledAt": "2026-12-09T17:42:57.551Z",
+  "crawledAt": "2026-12-09T23:13:57.125Z",
   "count": 40,
   "articles": [
+    {
+      "title": "Ingin Bawa Nenek dan Anak-anak Liburan? Jangan Langsung Dipaksa Banyak Jalan",
+      "url": "https://www.tribunnews.com/kesehatan/7922948/ingin-bawa-nenek-dan-anak-anak-liburan-jangan-langsung-dipaksa-banyak-jalan",
+      "image": "https://asset.tribunnews.com/zFHHY9HDNJ3JtXotPqjSyGDmWmI=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/ilustrasi-liburan-anak-sekolah.jpg",
+      "summary": "Untuk menghindari kelelahan saat liburan, dokter menyarankan olahraga sebagai persiapan fisik wajib bagi lansia dan anak-anak",
+      "publishedAt": "Wed, 09 Dec 2026 21:37:15 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
+    },
     {
       "title": "Dikira Efek Stres karena “Deadline”, Nyeri Dada Ternyata Bisa Jadi Tanda Serangan Jantung",
       "url": "https://health.kompas.com/read/26L09212730968/dikira-efek-stres-karena-deadline-nyeri-dada-ternyata-bisa-jadi-tanda-serangan?source=terkini_artikel",
@@ -12,33 +21,33 @@
       "color": "#c0392b"
     },
     {
+      "title": "Wamendagri Minta Pemkot Tasikmalaya Perluas Cek Kesehatan Gratis",
+      "url": "https://berita.liputan6.com/regional/read/8351557/wamendagri-minta-pemkot-tasikmalaya-perluas-cek-kesehatan-gratis",
+      "image": "https://cdn1-production-images-kly.akamaized.net/dPwhyx27ZseiL3AdvH6cDT7ih4I=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9416149/original/005384300_1796825668-6d126cea-3c55-42b2-81a5-cc95ced6d890.jpg",
+      "summary": "Wamendagri meminta Pemkot Tasikmalaya memperluas program cek kesehatan gratis serta memperkuat penanganan tuberkulosis untuk tingkatkan kesadaran masyarakat.",
+      "publishedAt": "Wed, 09 Dec 2026 14:16:00 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 3
+    },
+    {
       "title": "Khawatir Operasi Ginekologi Ganggu Organ Lain? Bedah Robotik Bisa Jadi Pilihan",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQR29JZVl5cWNIQVBWTDY1a01qMklBVG1NLVNQTzVRbFZiMGlFMVZrN1Z2bEZUNFpRZDVQU3kzMzNhWExDU1hyZUY2UUtiSzJuVUI4VElWSm9yd1duX3N4Q2NNZzBOMHlaNlNBSUgzbk1nUmczOEJSYWdWTzJxaTRad00yNXBWZ2lIVDZBR1JCclZRcmVHQmZxWFJMYTcybUFlQXhVWnF4N1Nkc2hnVk1DMktoNldPR1ppQU1WVWtZOEFTZlFpcXJIU3BfYUVzQXozZ1YxRUNYRkY?oc=5",
-      "image": null,
-      "summary": "Khawatir Operasi Ginekologi Ganggu Organ Lain? Bedah Robotik Bisa Jadi Pilihan Kompas.com",
+      "url": "https://health.kompas.com/read/26L09211155768/khawatir-operasi-ginekologi-ganggu-organ-lain-bedah-robotik-bisa-jadi-pilihan?source=wp_terkini",
+      "image": "https://asset.kompas.com/crops/KmqrHW285kzDpyBujj7IMYO-TwY=/0x0:1536x1024/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/12/09/6b195f6866166.png",
+      "summary": "Bedah robotik menjadi salah satu pilihan yang dapat dipertimbangkan untuk menangani kanker ginekologi pada pasien dengan indikasi tertentu.",
       "publishedAt": "Wed, 09 Dec 2026 14:11:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b"
     },
     {
-      "title": "Mengenal Social Reciprocity, Kebiasaan Saling Membalas Kebaikan",
-      "url": "https://jogja.tribunnews.com/kesehatan/1230221/mengenal-social-reciprocity-kebiasaan-saling-membalas-kebaikan",
-      "image": "https://asset.tribunnews.com/Zdfg_Kbxq4CJR0k8IIGKzKkCm5U=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/Social-Reciprocity.jpg",
-      "summary": "Hubungan antarmanusia tidak hanya dibangun melalui komunikasi, tetapi juga melalui kebiasaan saling memberikan kebaikan.",
-      "publishedAt": "Wed, 09 Dec 2026 13:00:25 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
-    },
-    {
       "title": "Gangguan Pernapasan Jadi Salah Satu Penyebab Kematian Bayi, Ini Penjelasan IDAI",
-      "url": "https://health.kompas.com/read/26L09200000168/gangguan-pernapasan-jadi-salah-satu-penyebab-kematian-bayi-ini-penjelasan-idai",
+      "url": "https://health.kompas.com/read/26L09200000168/gangguan-pernapasan-jadi-salah-satu-penyebab-kematian-bayi-ini-penjelasan-idai?source=wp_terkini",
       "image": "https://asset.kompas.com/crops/4wpkAsdlhdmiewLNO-1omrVd1sA=/0x0:5172x3448/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/11/24/6b0582f8e3d9c.jpg",
       "summary": "IDAI mengungkap gangguan pernapasan menjadi salah satu penyebab utama kematian bayi di Indonesia. Kenali faktor risiko dan tanda bahayanya.",
       "publishedAt": "Wed, 09 Dec 2026 13:00:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b",
-      "trending": true,
-      "trendRank": 6
+      "color": "#c0392b"
     },
     {
       "title": "Sembuh dari Kanker Nasofaring Tetap Perlu Kontrol Berkala, Ini Alasannya",
@@ -47,7 +56,9 @@
       "summary": "Pasien kanker nasofaring tetap perlu menjalani pemantauan meski sudah dinyatakan sembuh.",
       "publishedAt": "Wed, 09 Dec 2026 12:49:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b"
+      "color": "#c0392b",
+      "trending": true,
+      "trendRank": 7
     },
     {
       "title": "Kenali Perbedaan Demam DBD dan Infeksi Virus Lain",
@@ -57,6 +68,26 @@
       "publishedAt": "Wed, 09 Dec 2026 11:47:17 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400"
+    },
+    {
+      "title": "Dian Sastrowardoyo Dukung 6 Inovasi AI Karya Perempuan Muda, Ada Teknologi Kesehatan hingga Pangan",
+      "url": "https://www.liputan6.com/lifestyle/read/8350889/dian-sastrowardoyo-dukung-6-inovasi-ai-karya-perempuan-muda-ada-teknologi-kesehatan-hingga-pangan",
+      "image": "https://cdn0-production-images-kly.akamaized.net/dE3tMDFwjH4BljACAEJwjQfx6i0=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9415292/original/030703200_1796739864-Perempuan_Inovasi_Demo_Day_2026__1_.JPG",
+      "summary": "Dian Sastrowardoyo mendukung inovasi AI perempuan muda, termasuk platform yang membantu orangtua memilih tempat penitipan anak terverifikasi.",
+      "publishedAt": "Wed, 09 Dec 2026 11:00:58 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
+    },
+    {
+      "title": "Hasil Cek Kesehatan Gratis: Risiko Depresi Anak 4 Kali Lebih Tinggi",
+      "url": "https://www.liputan6.com/news/read/8351426/hasil-cek-kesehatan-gratis-risiko-depresi-anak-4-kali-lebih-tinggi",
+      "image": "https://cdn1-production-images-kly.akamaized.net/aGahWx_7Q8YBRF699641_xPaPpE=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4593515/original/048209700_1696052757-WhatsApp_Image_2023-09-29_at_15.45.52.jpeg",
+      "summary": "Saat ini, pedoman pelaksanaan kebijakan kesehatan mental anak tersebut masih disiapkan.",
+      "publishedAt": "Wed, 09 Dec 2026 10:17:42 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 8
     },
     {
       "title": "Persija Kalah 0-1 dari Isenmulang, Netizen Singgung Recovery Pemain",
@@ -75,15 +106,6 @@
       "publishedAt": "Wed, 09 Dec 2026 09:01:10 GMT",
       "source": "Detik Health",
       "color": "#e63a2e"
-    },
-    {
-      "title": "Memiliki Bentuk yang Hampir Serupa, Ini Perbedaan Zucchini dan Mentimun",
-      "url": "https://jogja.tribunnews.com/kesehatan/1230187/memiliki-bentuk-yang-hampir-serupa-ini-perbedaan-zucchini-dan-mentimun",
-      "image": "https://asset.tribunnews.com/KdvuILd1RxDWNB0dY27PUZb25mw=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/ILUSTRASI-Zucchini-dan-Mentimun.jpg",
-      "summary": "Kedua buah ini terlihat mirip karena sama-sama berbentuk lonjong memanjang dengan kulit berwarna hijau",
-      "publishedAt": "Wed, 09 Dec 2026 08:30:09 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
     },
     {
       "title": "Wamenkes Tegaskan Rujukan Pasien dari Puskesmas ke RS Tak Dibatasi",
@@ -121,7 +143,7 @@
       "source": "Tempo.co",
       "color": "#2c3e50",
       "trending": true,
-      "trendRank": 4
+      "trendRank": 5
     },
     {
       "title": "Bengkak Saat Hamil Wajar, tapi Waspadai Jika Muncul Mendadak",
@@ -133,6 +155,15 @@
       "color": "#c0392b"
     },
     {
+      "title": "Perkuat Performa Atlet, Timnas Esports Libatkan Dokter hingga Psikolog",
+      "url": "https://kesehatan.liputan6.com/info-sehat/read/8350861/perkuat-performa-atlet-timnas-esports-libatkan-dokter-hingga-psikolog",
+      "image": "https://cdn0-production-images-kly.akamaized.net/RI6et8hFfEtZNjum2-ZHGacIciA=/0x0:0x0/1200x675/filters:quality(75):strip_icc():format(jpeg):watermark(kly-media-production/assets/images/watermarks/liputan6/watermark-color-landscape-new.png,1100,20,0)/kly-media-production/medias/9415278/original/010623700_1796736604-20261208_141022.jpg",
+      "summary": "Tim sport science Timnas Esports Indonesia menerapkan pemantauan kondisi atlet menyeluruh jelang kompetisi internasional.",
+      "publishedAt": "Wed, 09 Dec 2026 06:00:10 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
+    },
+    {
       "title": "Rajin Pakai Mobile JKN Bisa Dapat Pulsa hingga Saldo E-Wallet, Begini Cara Mengumpulkan Poinnya",
       "url": "https://www.tribunnews.com/kesehatan/7922589/rajin-pakai-mobile-jkn-bisa-dapat-pulsa-hingga-saldo-e-wallet-begini-cara-mengumpulkan-poinnya",
       "image": "https://asset.tribunnews.com/FUjqExk2kJJnJKKKSkdfc3pEALA=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/poin-mobuile-jkn.jpg",
@@ -141,7 +172,7 @@
       "source": "Tribunnews.com",
       "color": "#d35400",
       "trending": true,
-      "trendRank": 3
+      "trendRank": 4
     },
     {
       "title": "Ahli Ungkap Kebiasaan yang Perlu Dihindari untuk Turunkan Risiko Kanker Usus Besar",
@@ -153,6 +184,24 @@
       "color": "#e63a2e"
     },
     {
+      "title": "Biaya Hidup Meningkat Bikin Stres, Ini 6 Cara Jaga Kesehatan Mental",
+      "url": "https://kesehatan.liputan6.com/psikologi/read/8350865/biaya-hidup-meningkat-bikin-stres-ini-6-cara-jaga-kesehatan-mental",
+      "image": "https://cdn1-production-images-kly.akamaized.net/XKpBauIvYhhMp479FOsclJsuC6c=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9415280/original/097911400_1796737478-WhatsApp_Image_2026-12-08_at_8.39.24_PM.jpeg",
+      "summary": "Mengenali sinyal stres, menjaga kualitas tidur, dan melakukan jeda singkat dapat membantu seseorang dalam menjaga kesehatan mental.",
+      "publishedAt": "Wed, 09 Dec 2026 04:00:46 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
+    },
+    {
+      "title": "DPLK BRI di BHCF 2026 Lombok, dari Bahas Kesehatan Mental Karyawan hingga Tanam Mangrove",
+      "url": "https://www.liputan6.com/bisnis/read/8351045/dplk-bri-di-bhcf-2026-lombok-dari-bahas-kesehatan-mental-karyawan-hingga-tanam-mangrove",
+      "image": "https://cdn0-production-images-kly.akamaized.net/kAw-UnUoWQrEJFSqMRBqADuv09A=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9415459/original/063881600_1796785781-BRI.jpg",
+      "summary": "Di BHCF 2026, BRI berbagi cara menekan lembur Mantri. Di forum yang sama, DPLK BRI mengajak lebih dari 50 perwakilan perusahaan menanam mangrove.",
+      "publishedAt": "Wed, 09 Dec 2026 03:15:05 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
+    },
+    {
       "title": "Keloid Diangkat Bisa Tumbuh Lagi, Ini Peran Radioterapi",
       "url": "https://health.kompas.com/read/26L09101300968/keloid-diangkat-bisa-tumbuh-lagi-ini-peran-radioterapi?source=wp_terkini",
       "image": "https://asset.kompas.com/crops/sYYXznCwMjTSo3t2VVY9VBE9Xtg=/0x41:800x574/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2020/08/29/5f4a1fa3e1361.jpg",
@@ -160,15 +209,6 @@
       "publishedAt": "Wed, 09 Dec 2026 03:13:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b"
-    },
-    {
-      "title": "Kerupuk Singkong Asal Indonesia Ditolak Masuk Taiwan, Terdeteksi Asam Siklamat",
-      "url": "https://health.detik.com/diet/d-8789702/kerupuk-singkong-asal-indonesia-ditolak-masuk-taiwan-terdeteksi-asam-siklamat",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2022/04/20/kerupuk-udang_169.jpeg?w=360&amp;q=90",
-      "summary": "Produk kerupuk singkong pedas asal RI ditolak masuk Taiwan setelah otoritas setempat menemukan kandungan pemanis buatan yang tidak sesuai dengan ketentuan.",
-      "publishedAt": "Wed, 09 Dec 2026 03:06:36 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
     },
     {
       "title": "Viral Pembatasan Rujukan Puskesmas ke RS, Kemenkes Beri Penjelasan",
@@ -200,6 +240,15 @@
       "color": "#e63a2e"
     },
     {
+      "title": "Anak Sudah 9 Tahun, Masih Perlu Minum Susu? Ini Kata Dokter Meta",
+      "url": "https://kesehatan.liputan6.com/ibu-dan-anak/read/8350785/anak-sudah-9-tahun-masih-perlu-minum-susu-ini-kata-dokter-meta",
+      "image": "https://cdn1-production-images-kly.akamaized.net/KVZ-mk8bT4FIjW01gVE4afG5k4M=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9415211/original/011608500_1796727916-WhatsApp_Image_2026-12-08_at_5.43.29_PM.jpeg",
+      "summary": "Susu mengandung kalsium dan fosfor yang mendukung pertumbuhan tulang. Lalu, apa anak di atas 5 tahun masih butuh?",
+      "publishedAt": "Wed, 09 Dec 2026 00:00:24 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
+    },
+    {
       "title": "Perluas Opsi Pengendalian Gula Darah Tanpa Suntik, FDA Setujui Tablet Semaglutide 25 Mg",
       "url": "https://www.tribunnews.com/kesehatan/7922397/perluas-opsi-pengendalian-gula-darah-tanpa-suntik-fda-setujui-tablet-semaglutide-25-mg",
       "image": "https://asset.tribunnews.com/vOSgeYYU5RDEKavzlTpBNeLl6Vg=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/ilustrasi-diabetes-8122020.jpg",
@@ -226,16 +275,7 @@
       "source": "Tempo.co",
       "color": "#2c3e50",
       "trending": true,
-      "trendRank": 8
-    },
-    {
-      "title": "Tiduran Setelah Makan, Benarkah Bisa Menyebabkan Kanker Tenggorokan?",
-      "url": "https://health.kompas.com/read/26L08194300968/tiduran-setelah-makan-benarkah-bisa-menyebabkan-kanker-tenggorokan-?source=wp_terkini",
-      "image": "https://asset.kompas.com/crops/hfvwjcpVGlSiz78CffInOojPZKg=/36x3:1957x1284/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2025/03/24/67e136d333957.jpeg",
-      "summary": "Langsung berbaring setelah makan dapat memicu refluks asam lambung. Tapi apakah meningkatkan risiko kanker tenggorokan? ",
-      "publishedAt": "Tue, 08 Dec 2026 12:43:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
+      "trendRank": 10
     },
     {
       "title": "Jelang Libur Akhir Tahun, Kenali Karakteristik Varian Covid-19 PJ.2.1 dan Cara Pencegahannya",
@@ -246,7 +286,7 @@
       "source": "Tribunnews.com",
       "color": "#d35400",
       "trending": true,
-      "trendRank": 7
+      "trendRank": 9
     },
     {
       "title": "Warga Taiwan Positif Varian COVID-19 Usai dari Indonesia, Epidemiolog Ingatkan Satu Hal Penting",
@@ -256,15 +296,6 @@
       "publishedAt": "Tue, 08 Dec 2026 09:01:44 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400"
-    },
-    {
-      "title": "3 Pilihan Terapi Kanker Nasofaring, Tergantung Luas Penyebaran",
-      "url": "https://health.kompas.com/read/26L08154800868/3-pilihan-terapi-kanker-nasofaring-tergantung-luas-penyebaran?source=wp_terkini",
-      "image": "https://asset.kompas.com/crops/U0rsHlPG6BCyzAYG4Urshopwvo4=/0x91:2768x1936/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2022/01/30/61f66e9f4ca17.png",
-      "summary": "Tidak semua pasien harus kemoterapi. Kapan radioterapi saja sudah cukup untuk pengobatan kanker nasofaring? Ini penjelasan dokter.",
-      "publishedAt": "Tue, 08 Dec 2026 08:48:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
     },
     {
       "title": "Menkes RI Apresiasi Program Mantap Nak Badung Sehat",
@@ -296,15 +327,6 @@
       "color": "#d35400"
     },
     {
-      "title": "Viral Lansia Ikut Hyrox Singapura, Awal Ngegym karena Kesulitan Sholat",
-      "url": "https://health.detik.com/kebugaran/d-8788163/viral-lansia-ikut-hyrox-singapura-awal-ngegym-karena-kesulitan-sholat",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/08/instagram-gymbaddiesg-atas-izin-yang-bersangkutan-1796699672891_169.jpeg?w=360&amp;q=90",
-      "summary": "Rosemina (73) viral setelah mengikuti kompetisi Hyrox di Singapura. Berkat latihan dari anaknya, ia berhasil mengatasi keterbatasan fisiknya dan tetap aktif.",
-      "publishedAt": "Tue, 08 Dec 2026 04:09:18 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
       "title": "Ini Dokter Spesialis Kulit di Jakarta Selatan Bergelar Sp.DVE",
       "url": "https://www.tempo.co/gaya-hidup/ini-dokter-spesialis-kulit-di-jakarta-selatan-bergelar-sp-dve-2308640",
       "image": null,
@@ -331,7 +353,7 @@
       "source": "Detik Health",
       "color": "#e63a2e",
       "trending": true,
-      "trendRank": 5
+      "trendRank": 6
     },
     {
       "title": "BPJS Kesehatan Rilis Ratusan Juta Data Sampel",
@@ -343,13 +365,13 @@
       "color": "#2c3e50"
     },
     {
-      "title": "Dokter Ungkap Bahaya Terlalu Lama Tidur, Bisa Picu Diabetes hingga Gangguan Jantung",
-      "url": "https://www.tribunnews.com/kesehatan/7921685/dokter-ungkap-bahaya-terlalu-lama-tidur-bisa-picu-diabetes-hingga-gangguan-jantung",
-      "image": "https://asset.tribunnews.com/3dUSspJtaeLO3djxfzQ_eNJWpKg=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/Bahaya-Terlalu-Lama-Tidur.jpg",
-      "summary": "dr. Tan Shot Yen mengatakan bahwa kebiasaan terlalu banyak tidur dan minim bergerak dapat menyebabkan sejumlah gangguan kesehatan.",
-      "publishedAt": "Mon, 07 Dec 2026 07:31:00 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
+      "title": "Prabowo Tambah Anggaran Beasiswa Kedokteran hingga Farmasi",
+      "url": "https://berita.liputan6.com/regional/read/8349914/prabowo-tambah-anggaran-beasiswa-kedokteran-hingga-farmasi",
+      "image": "https://cdn1-production-images-kly.akamaized.net/jvhKhqGtihRDI-OKjzssr6PimlA=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9414220/original/030637200_1796632244-Screenshot_20261207_141043_YouTube.jpg",
+      "summary": "Saat ini Indonesia kekurangan 140.000 dokter.",
+      "publishedAt": "Mon, 07 Dec 2026 08:30:44 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
     },
     {
       "title": "HIV Tidak Menular Lewat Bersalaman, Kemenkes Ingatkan Diskriminasi ODHIV di Tempat Kerja - Halaman 3",
@@ -359,24 +381,6 @@
       "publishedAt": "Mon, 07 Dec 2026 06:19:40 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400"
-    },
-    {
-      "title": "Bali Declaration 2026 : Kolaborasi Produk Kesehatan",
-      "url": "https://www.tempo.co/info-tempo/bali-declaration-2026-kolaborasi-produk-kesehatan-2308079",
-      "image": null,
-      "summary": "Bali Declaration 2026 : Kolaborasi Produk Kesehatan Tempo.co",
-      "publishedAt": "Sat, 05 Dec 2026 06:30:00 GMT",
-      "source": "Tempo.co",
-      "color": "#2c3e50"
-    },
-    {
-      "title": "Menyesatkan: Klaim Air Kelapa Mampu Mengobati Segala Penyakit Tanpa Obat",
-      "url": "https://www.tempo.co/cekfakta/benarkah-air-kelapa-mampu-mengobati-segala-penyakit-tanpa-obat-2307944",
-      "image": null,
-      "summary": "Menyesatkan: Klaim Air Kelapa Mampu Mengobati Segala Penyakit Tanpa Obat Tempo.co",
-      "publishedAt": "Fri, 04 Dec 2026 08:05:00 GMT",
-      "source": "Tempo.co",
-      "color": "#2c3e50"
     }
   ]
 }
