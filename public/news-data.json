@@ -1,15 +1,17 @@
 {
-  "crawledAt": "2026-12-10T13:16:21.191Z",
+  "crawledAt": "2026-12-10T19:19:25.406Z",
   "count": 40,
   "articles": [
     {
       "title": "Punya Riwayat Jantung di Keluarga? Jangan Abaikan Sinyal Nyeri Dada Sejak Dini",
-      "url": "https://health.kompas.com/read/26L10200559468/punya-riwayat-jantung-di-keluarga-jangan-abaikan-sinyal-nyeri-dada-sejak-dini",
+      "url": "https://health.kompas.com/read/26L10200559468/punya-riwayat-jantung-di-keluarga-jangan-abaikan-sinyal-nyeri-dada-sejak-dini?source=terkini_artikel",
       "image": "https://asset.kompas.com/crops/ZdXxxlQ7FnsNLTR2XIepMFzeMP8=/137x0:1549x941/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/12/10/6b1a90391731f.png",
       "summary": "Simak penjelasan dokter spesialis jantung Mayapada Hospital terkait deteksi dini untuk penyakit turunan hingga layanan Chest Pain Unit 24/7.",
       "publishedAt": "Thu, 10 Dec 2026 13:05:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b"
+      "color": "#c0392b",
+      "trending": true,
+      "trendRank": 2
     },
     {
       "title": "Sering Mengalami Cegukan Berkepanjangan? Kenali Persistent Hiccups",
@@ -22,14 +24,14 @@
     },
     {
       "title": "Kemenkes Pastikan Belum Ada Subvarian Baru Covid-19 Terdeteksi di Indonesia",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQREh3SXFLRUtaM1Vjdk1LYnd2aHRCX01zNWpPa1BpQzNQd3B6QnMyT21JbnhFdHJqZTMteEJIQ3lyOElaWkVKdmpVbm80WHk4TlRmMGdwNURZVVZFUWFUcjhlYXhqazNzZWhpdkVvWFpvOUxGTEgxcWZvOHFtUFZVNDNUWDlPdGJpT0RpRHhrNk9WQkhQVWVoV2k2TEw4bWcwSzZGdFVybHdWMFZEeklFa095R1ZwUnNMeVZ4UVNB?oc=5",
-      "image": null,
-      "summary": "Kemenkes Pastikan Belum Ada Subvarian Baru Covid-19 Terdeteksi di Indonesia Kompas.com",
+      "url": "https://health.kompas.com/read/26L10190000768/kemenkes-pastikan-belum-ada-subvarian-baru-covid-19-terdeteksi-di-indonesia",
+      "image": "https://asset.kompas.com/crops/qHw--cwIiMjjDQS8WnfFNeT33Yw=/3x3:1000x667/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2021/06/29/60da9353ec5a5.jpg",
+      "summary": "Kemenkes memastikan belum ada subvarian baru Covid-19 terdeteksi di Indonesia. Situasi Covid-19 dan influenza masih terkendali.",
       "publishedAt": "Thu, 10 Dec 2026 12:00:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b",
       "trending": true,
-      "trendRank": 2
+      "trendRank": 7
     },
     {
       "title": "Subvarian Covid-19 Perijove Terdeteksi di Malaysia, WHO Masukkan dalam Pemantauan",
@@ -38,9 +40,7 @@
       "summary": "Subvarian Covid-19 Perijove terdeteksi di Malaysia, WHO masukkan dalam pemantauan. Indonesia disebut masih terkendali.",
       "publishedAt": "Thu, 10 Dec 2026 11:00:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b",
-      "trending": true,
-      "trendRank": 7
+      "color": "#c0392b"
     },
     {
       "title": "Tinjau RSUD Yowari dan Pasar Sentani, Wamendagri Pastikan Situasi Aman",
@@ -52,6 +52,17 @@
       "color": "#e67e22"
     },
     {
+      "title": "Real Madrid 'Hajar' Arsenal 4-2, Fisik Los Blancos Mode UCL Disorot",
+      "url": "https://health.detik.com/berita-detikhealth/d-8792147/real-madrid-hajar-arsenal-4-2-fisik-los-blancos-mode-ucl-disorot",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/10/arsenal-vs-real-madridkylian-mbappereal-madridliga-championsmbappe-1796853145631_169.jpeg?w=360&amp;q=90",
+      "summary": "Arsenal kalah 2-4 dari Real Madrid di Liga Champions. Madrid tetap di puncak klasemen. Warganet menyoroti fisik pemain Madrid di mode UCL.",
+      "publishedAt": "Thu, 10 Dec 2026 10:05:00 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e",
+      "trending": true,
+      "trendRank": 6
+    },
+    {
       "title": "Kanker Nasofaring Kambuh, Kapan Pasien Perlu Menjalani Operasi?",
       "url": "https://health.kompas.com/read/26L10162200168/kanker-nasofaring-kambuh-kapan-pasien-perlu-menjalani-operasi-",
       "image": "https://asset.kompas.com/crops/LxmK0I1WfdyZSYWW5SyhxXNqPiQ=/0x0:780x520/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2023/08/15/64db26256f0c1.jpg",
@@ -59,6 +70,15 @@
       "publishedAt": "Thu, 10 Dec 2026 09:22:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b"
+    },
+    {
+      "title": "Melipir Sejenak di Ruang Sela MRT Dukuh Atas, Bilik Tenang Pengusir Penat Keramaian",
+      "url": "https://health.detik.com/berita-detikhealth/d-8792017/melipir-sejenak-di-ruang-sela-mrt-dukuh-atas-bilik-tenang-pengusir-penat-keramaian",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/09/ruang-sela-tempat-penumpang-menepi-sejenak-dari-hiruk-pikuk-1796809250287_169.jpeg?w=360&amp;q=90",
+      "summary": "Ruang Sela di Stasiun MRT Dukuh Atas BNI menawarkan ketenangan di tengah keramaian. Fasilitas ini prioritas bagi penyandang disabilitas mental-neurodivergen.",
+      "publishedAt": "Thu, 10 Dec 2026 08:35:20 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
     },
     {
       "title": "Saat Kaum Tengah Downgrade Gila-Gilaan, Kesehatan Justru Ikut Jadi Korban",
@@ -81,7 +101,7 @@
     {
       "title": "BPOM Temukan Produk Ilegal Asal China Masuk RI Lewat Jalur Tak Resmi",
       "url": "https://health.detik.com/berita-detikhealth/d-8791628/bpom-temukan-produk-ilegal-asal-china-masuk-ri-lewat-jalur-tak-resmi",
-      "image": "https://awsimages.detik.net.id/api/wm/2026/12/10/bpom-temukan-produk-ilegal-1796882981867_169.jpeg?w=1200",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/10/bpom-temukan-produk-ilegal-1796882981867_169.jpeg?w=360&amp;q=90",
       "summary": "BPOM temukan produk ilegal menjelang Nataru, termasuk obat dan pangan palsu. Distribusi dihentikan, dan penyelidikan lebih lanjut sedang dilakukan.",
       "publishedAt": "Thu, 10 Dec 2026 06:02:13 GMT",
       "source": "Detik Health",
@@ -90,7 +110,7 @@
     {
       "title": "BPOM Sidak 4 Gudang di Sunter, Temukan Produk Ilegal Senilai Rp 44 M",
       "url": "https://health.detik.com/berita-detikhealth/d-8791503/bpom-sidak-4-gudang-di-sunter-temukan-produk-ilegal-senilai-rp-44-m",
-      "image": "https://awsimages.detik.net.id/api/wm/2026/12/10/bpom-sidak-4-sediaan-farmasi-dan-pangan-olahan-ilegal-di-kawasan-sunter-jakarta-utara-1796879125334_169.jpeg?w=1200",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/10/bpom-sidak-4-sediaan-farmasi-dan-pangan-olahan-ilegal-di-kawasan-sunter-jakarta-utara-1796879125334_169.jpeg?w=360&amp;q=90",
       "summary": "BPOM dan BAIS TNI mengungkap empat gudang penyimpanan produk farmasi dan pangan ilegal di Jakarta, menemukan 664 item senilai Rp 44,19 miliar.",
       "publishedAt": "Thu, 10 Dec 2026 05:06:03 GMT",
       "source": "Detik Health",
@@ -108,11 +128,29 @@
     {
       "title": "Ramai Warganet Keluhkan Gerah-Panas usai Hujan, Sampai Kapan Terjadi?",
       "url": "https://health.detik.com/berita-detikhealth/d-8791418/ramai-warganet-keluhkan-gerah-panas-usai-hujan-sampai-kapan-terjadi",
-      "image": "https://awsimages.detik.net.id/api/wm/2021/02/15/waspada-musim-hujan-masih-berlanjut-di-jakarta-8_169.jpeg?w=1200",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2021/02/15/waspada-musim-hujan-masih-berlanjut-di-jakarta-8_169.jpeg?w=360&amp;q=90",
       "summary": "Ramai warganet mengeluhkan panas hingga gerah setelah hujan. BMKG mengungkapkan pemicunya.",
       "publishedAt": "Thu, 10 Dec 2026 04:09:09 GMT",
       "source": "Detik Health",
       "color": "#e63a2e"
+    },
+    {
+      "title": "Tidak Merokok Bukan Jaminan Bebas Kanker Nasofaring, Ini Kata Dokter",
+      "url": "https://health.kompas.com/read/26L10104511468/tidak-merokok-bukan-jaminan-bebas-kanker-nasofaring-ini-kata-dokter",
+      "image": "https://asset.kompas.com/crops/1TIxwSCMTR-KRGzyQvbXxBwOmAI=/0x0:1000x667/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2022/01/29/61f4fbe621bb4.jpg",
+      "summary": "Infeksi virus EBV, faktor keturunan, dan lingkungan juga dapat berperan dalam perkembangan kanker yang tumbuh di belakang hidung. ",
+      "publishedAt": "Thu, 10 Dec 2026 03:45:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b"
+    },
+    {
+      "title": "Jambu Biji Kaya Vitamin C, Ini 6 Manfaatnya bagi Kesehatan",
+      "url": "https://kesehatan.liputan6.com/info-sehat/read/8351405/jambu-biji-kaya-vitamin-c-ini-6-manfaatnya-bagi-kesehatan",
+      "image": "https://cdn0-production-images-kly.akamaized.net/cTMBgfWHuWjqWRi2XSfcpGex5j8=/0x532:5158x3439/1200x675/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/3933781/original/090530700_1644840549-vd-photography-oPiT4nceNdw-unsplash.jpg",
+      "summary": "Jambu biji kaya vitamin C dan serat. Kenali enam manfaatnya untuk jantung, imunitas, dan pencernaan.",
+      "publishedAt": "Thu, 10 Dec 2026 03:00:00 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
     },
     {
       "title": "Penyebab Kista Ovarium Bukan karena Salah Makan tetapi Faktor Genetik",
@@ -155,15 +193,6 @@
       "trendRank": 3
     },
     {
-      "title": "Khawatir Operasi Ginekologi Ganggu Organ Lain? Bedah Robotik Bisa Jadi Pilihan",
-      "url": "https://health.kompas.com/read/26L09211155768/khawatir-operasi-ginekologi-ganggu-organ-lain-bedah-robotik-bisa-jadi-pilihan?source=wp_terkini",
-      "image": "https://asset.kompas.com/crops/KmqrHW285kzDpyBujj7IMYO-TwY=/0x0:1536x1024/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/12/09/6b195f6866166.png",
-      "summary": "Bedah robotik menjadi salah satu pilihan yang dapat dipertimbangkan untuk menangani kanker ginekologi pada pasien dengan indikasi tertentu.",
-      "publishedAt": "Wed, 09 Dec 2026 14:11:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
-    },
-    {
       "title": "Gangguan Pernapasan Jadi Salah Satu Penyebab Kematian Bayi, Ini Penjelasan IDAI",
       "url": "https://health.kompas.com/read/26L09200000168/gangguan-pernapasan-jadi-salah-satu-penyebab-kematian-bayi-ini-penjelasan-idai?source=terkini_artikel",
       "image": "https://asset.kompas.com/crops/4wpkAsdlhdmiewLNO-1omrVd1sA=/0x0:5172x3448/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/11/24/6b0582f8e3d9c.jpg",
@@ -184,7 +213,7 @@
     {
       "title": "Sudah Masuk Musim Hujan, Kenapa Malam Hari Masih Terasa Panas-Gerah? Ini Kata BMKG",
       "url": "https://health.detik.com/berita-detikhealth/d-8790757/sudah-masuk-musim-hujan-kenapa-malam-hari-masih-terasa-panas-gerah-ini-kata-bmkg",
-      "image": "https://awsimages.detik.net.id/api/wm/2021/02/15/waspada-musim-hujan-masih-berlanjut-di-jakarta-5_169.jpeg?w=1200",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2021/02/15/waspada-musim-hujan-masih-berlanjut-di-jakarta-5_169.jpeg?w=360&amp;q=90",
       "summary": "Tak sedikit masyarakat yang mengeluhkan cuaca justru terasa semakin panas dan gerah setelah hujan turun. Ini kata BMKG soal pemicunya.",
       "publishedAt": "Wed, 09 Dec 2026 12:03:00 GMT",
       "source": "Detik Health",
@@ -222,29 +251,9 @@
     {
       "title": "Persija Kalah 0-1 dari Isenmulang, Netizen Singgung Recovery Pemain",
       "url": "https://health.detik.com/kebugaran/d-8790545/persija-kalah-0-1-dari-isenmulang-netizen-singgung-recovery-pemain",
-      "image": "https://awsimages.detik.net.id/api/wm/2025/08/30/logo-bri-superleague-1756516350602_169.jpeg?w=1200",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2025/08/30/logo-bri-superleague-1756516350602_169.jpeg?w=360&amp;q=90",
       "summary": "Persija Jakarta kalah 0-1 dari Isenmulang Kalteng di Super League. Netizen menyoroti kondisi pemain dan recovery karena jadwal yang dinilai mepet.",
       "publishedAt": "Wed, 09 Dec 2026 10:00:52 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
-      "title": "Pasien Kanker di Jatim Meninggal usai PBI Nonaktif Masuk Desil 8, BPJS Bilang Gini",
-      "url": "https://health.detik.com/berita-detikhealth/d-8790412/pasien-kanker-di-jatim-meninggal-usai-pbi-nonaktif-masuk-desil-8-bpjs-bilang-gini",
-      "image": "https://awsimages.detik.net.id/api/wm/2025/04/11/ilustrasi-pasien-1744358351515_169.jpeg?w=1200",
-      "summary": "Pasien kanker di Pamekasan, Matus, meninggal setelah BPJS Kesehatan non-aktif. BPJS menyarankan reaktivasi untuk pasien yang membutuhkan pelayanan kesehatan.",
-      "publishedAt": "Wed, 09 Dec 2026 09:01:10 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e",
-      "trending": true,
-      "trendRank": 6
-    },
-    {
-      "title": "Wamenkes Tegaskan Rujukan Pasien dari Puskesmas ke RS Tak Dibatasi",
-      "url": "https://health.detik.com/berita-detikhealth/d-8790280/wamenkes-tegaskan-rujukan-pasien-dari-puskesmas-ke-rs-tak-dibatasi",
-      "image": "https://awsimages.detik.net.id/api/wm/2025/09/19/wakil-menteri-kesehatan-dante-saksono-harbuwono-meninjau-pelayanan-di-puskesmas-teras-kabupaten-boyolali-jumat-1992025-1758277933339_169.jpeg?w=1200",
-      "summary": "Wamenkes Dante Saksono menegaskan Kemenkes tidak membatasi rujukan pasien dari Puskesmas ke rumah sakit. Keselamatan pasien tetap prioritas utama.",
-      "publishedAt": "Wed, 09 Dec 2026 08:00:41 GMT",
       "source": "Detik Health",
       "color": "#e63a2e"
     },
@@ -261,23 +270,14 @@
     },
     {
       "title": "Rajin Pakai Mobile JKN Bisa Dapat Pulsa hingga Saldo E-Wallet, Begini Cara Mengumpulkan Poinnya",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORWR6Mzg4TFppd2MtMzF1aWpGNkZpd1lMbTNtd2J0RTl4dGkyUW1KdUJIMWE5MWNBcnBoMG1aOVVORGRtUlZTclBhckxXdkhUdGZvUkdLekNrWUhLUUd1a0VtTklrMFNjR1BZX1hNV1ozM1NyMTgtTi00OEVETnNzNUcxMnI2RXoyU2M5aHhGc3M5UTNDZjZsN0V4UDFyTE1XVGZ6X2pFSk5WWnRJSGdzRWMtRG0xMlhMd3FhelQ4YmJnbTVjUTdRRkdnR1o0TGM4NXNtNmln?oc=5",
-      "image": null,
-      "summary": "Rajin Pakai Mobile JKN Bisa Dapat Pulsa hingga Saldo E-Wallet, Begini Cara Mengumpulkan Poinnya Tribunnews.com",
+      "url": "https://www.tribunnews.com/kesehatan/7922589/rajin-pakai-mobile-jkn-bisa-dapat-pulsa-hingga-saldo-e-wallet-begini-cara-mengumpulkan-poinnya",
+      "image": "https://asset.tribunnews.com/FUjqExk2kJJnJKKKSkdfc3pEALA=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/poin-mobuile-jkn.jpg",
+      "summary": "Mobile JKN memberikan keuntungan bagi pengguna yang rajin memakai aplikasi ini. Poin yang terkumpul bisa ditukarkan dengan pulsa, paket data.",
       "publishedAt": "Wed, 09 Dec 2026 05:35:32 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400",
       "trending": true,
       "trendRank": 4
-    },
-    {
-      "title": "Biaya Hidup Meningkat Bikin Stres, Ini 6 Cara Jaga Kesehatan Mental",
-      "url": "https://kesehatan.liputan6.com/psikologi/read/8350865/biaya-hidup-meningkat-bikin-stres-ini-6-cara-jaga-kesehatan-mental",
-      "image": "https://cdn1-production-images-kly.akamaized.net/XKpBauIvYhhMp479FOsclJsuC6c=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9415280/original/097911400_1796737478-WhatsApp_Image_2026-12-08_at_8.39.24_PM.jpeg",
-      "summary": "Mengenali sinyal stres, menjaga kualitas tidur, dan melakukan jeda singkat dapat membantu seseorang dalam menjaga kesehatan mental.",
-      "publishedAt": "Wed, 09 Dec 2026 04:00:46 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
     },
     {
       "title": "ChatGPT dituding terkait kematian manusia, para dokter peringatkan bahaya penggunaan AI",
@@ -286,7 +286,9 @@
       "summary": "ChatGPT dituding terkait kematian manusia, para dokter peringatkan bahaya penggunaan AI Tempo.co",
       "publishedAt": "Wed, 09 Dec 2026 01:21:00 GMT",
       "source": "Tempo.co",
-      "color": "#2c3e50"
+      "color": "#2c3e50",
+      "trending": true,
+      "trendRank": 10
     },
     {
       "title": "Perluas Opsi Pengendalian Gula Darah Tanpa Suntik, FDA Setujui Tablet Semaglutide 25 Mg",
@@ -313,9 +315,7 @@
       "summary": "HKN ke-62, Zenal Abidin Dukung Peningkatan Pelayanan Kesehatan Tempo.co",
       "publishedAt": "Tue, 08 Dec 2026 13:10:00 GMT",
       "source": "Tempo.co",
-      "color": "#2c3e50",
-      "trending": true,
-      "trendRank": 10
+      "color": "#2c3e50"
     },
     {
       "title": "Jelang Libur Akhir Tahun, Kenali Karakteristik Varian Covid-19 PJ.2.1 dan Cara Pencegahannya",
@@ -354,9 +354,18 @@
       "color": "#2c3e50"
     },
     {
+      "title": "Prabowo Resmikan Pusat Kanker: Semoga Tak Berobat di Sini",
+      "url": "https://www.tempo.co/politik/prabowo-resmikan-pusat-kanker-semoga-tak-berobat-di-sini-2308543",
+      "image": null,
+      "summary": "Prabowo Resmikan Pusat Kanker: Semoga Tak Berobat di Sini Tempo.co",
+      "publishedAt": "Mon, 07 Dec 2026 13:02:00 GMT",
+      "source": "Tempo.co",
+      "color": "#2c3e50"
+    },
+    {
       "title": "Wamenkes Minta Puskesmas Kurangi Rujukan ke RS untuk Hemat Biaya",
       "url": "https://health.detik.com/berita-detikhealth/d-8787459/wamenkes-minta-puskesmas-kurangi-rujukan-ke-rs-untuk-hemat-biaya",
-      "image": "https://awsimages.detik.net.id/api/wm/2026/10/07/seorang-tenaga-medis-yang-mengenakan-alat-pelindung-diri-apd-memasuki-unit-perawatan-intensif-icu-di-rumah-sakit-klinik-kota-m-1791342959539_169.webp?w=1200",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/10/07/seorang-tenaga-medis-yang-mengenakan-alat-pelindung-diri-apd-memasuki-unit-perawatan-intensif-icu-di-rumah-sakit-klinik-kota-m-1791342959539_169.webp?w=360&amp;q=90",
       "summary": "Wamenkes Dante Harbuwono mendorong puskesmas untuk mengurangi rujukan pasien ke rumah sakit, fokus pada penanganan penyakit ringan di faskes primer.",
       "publishedAt": "Mon, 07 Dec 2026 12:05:09 GMT",
       "source": "Detik Health",
@@ -370,15 +379,6 @@
       "image": null,
       "summary": "BPJS Kesehatan Rilis Ratusan Juta Data Sampel Tempo.co",
       "publishedAt": "Mon, 07 Dec 2026 08:45:00 GMT",
-      "source": "Tempo.co",
-      "color": "#2c3e50"
-    },
-    {
-      "title": "Bali Declaration 2026 : Kolaborasi Produk Kesehatan",
-      "url": "https://www.tempo.co/info-tempo/bali-declaration-2026-kolaborasi-produk-kesehatan-2308079",
-      "image": null,
-      "summary": "Bali Declaration 2026 : Kolaborasi Produk Kesehatan Tempo.co",
-      "publishedAt": "Sat, 05 Dec 2026 06:30:00 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50"
     }
