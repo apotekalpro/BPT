@@ -1,21 +1,32 @@
 {
-  "crawledAt": "2026-12-11T13:54:26.403Z",
+  "crawledAt": "2026-12-11T20:32:17.950Z",
   "count": 40,
   "articles": [
     {
       "title": "Jantung Berdetak Tidak Teratur Bisa Tingkatkan Risiko Stroke, Ini Penjelasan Dokter",
-      "url": "https://health.kompas.com/read/26L11173000568/jantung-berdetak-tidak-teratur-bisa-tingkatkan-risiko-stroke-ini-penjelasan-dokter?source=wp_terkini",
+      "url": "https://health.kompas.com/read/26L11173000568/jantung-berdetak-tidak-teratur-bisa-tingkatkan-risiko-stroke-ini-penjelasan-dokter",
       "image": "https://asset.kompas.com/crops/MAA1r7ZJUsuwaamlnBky7gwgKmw=/0x0:993x662/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2022/04/16/625a89913c890.jpg",
       "summary": "Gangguan irama jantung bukan sekadar membuat detak terasa tidak teratur, tetapi juga bisa meningkatkan risiko stroke pada kondisi tertentu.",
       "publishedAt": "Fri, 11 Dec 2026 10:30:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b"
+      "color": "#c0392b",
+      "trending": true,
+      "trendRank": 2
+    },
+    {
+      "title": "Dokter Jelaskan Makanan Sehat untuk Menjaga Tubuh Tetap Bugar - Halaman 3",
+      "url": "https://m.tribunnews.com/kesehatan/7923789/dokter-jelaskan-makanan-sehat-untuk-menjaga-tubuh-tetap-bugar?page=3",
+      "image": "https://asset.tribunnews.com/arvWEcCbDF5AJPldAK_ECms-dgg=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/pelatihan-budidaya-tanaman-sayuran.jpg",
+      "summary": "Dokter Filsuf Ahli Gizi Komunitas, dr. Tan Shot Yen, menjelaskan makanan sehat dan segar untuk menjaga tubuh tetap bugar. - Halaman 3",
+      "publishedAt": "Fri, 11 Dec 2026 10:00:00 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
     },
     {
       "title": "Subvarian Covid-19 PJ.2.1 Belum Ada di Indonesia, Ini Kata Kemenkes",
-      "url": "https://health.kompas.com/read/26L11170000068/subvarian-covid-19-pj.2.1-belum-ada-di-indonesia-ini-kata-kemenkes",
-      "image": "https://asset.kompas.com/crops/Jjos2NJoOj3SQNeY3Jw1ZuMTAAc=/0x0:0x0/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2021/05/21/60a749feb0c9b.jpg",
-      "summary": "Kemenkes memastikan subvarian Covid-19 PJ.2.1 atau Perijove belum terdeteksi di Indonesia. Masyarakat diimbau tetap waspada.",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWEV5ODZkRGc5dkEtOWxSSml6RXJjbk5NUkZFX2xmSU5oNm9OY3pWWkM5Z3cyaHN6cW8zNV9qaUFkNF9jZ0k2Qno1bUZvSjkteUF6NHVkckVZVER1WmczemJWZ0tmYXVjSEpsamFsMlJraWI0a0o4YmZfRzNxamZYWWd0b2pCTXhMZ0ZYN0ZpMkxZb2N2OGF0SDJLNmgyb01qTmExLUY5b01MMG9QNWhzRGVR?oc=5",
+      "image": null,
+      "summary": "Subvarian Covid-19 PJ.2.1 Belum Ada di Indonesia, Ini Kata Kemenkes Kompas.com",
       "publishedAt": "Fri, 11 Dec 2026 10:00:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b"
@@ -39,6 +50,15 @@
       "color": "#e67e22"
     },
     {
+      "title": "Patah Tulang Tanpa Terasa, Begini Bahaya Kelainan Genetik Langka CIPA",
+      "url": "https://health.kompas.com/read/26L11141328868/patah-tulang-tanpa-terasa-begini-bahaya-kelainan-genetik-langka-cipa",
+      "image": "https://asset.kompas.com/crops/xPLaFHhhF_xzZGlG54WROAqBob8=/0x0:612x408/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2023/07/27/64c248640ea67.jpeg",
+      "summary": "Penderita CIPA tidak bisa merasakan sakit dan sulit berkeringat. Akibatnya, luka bakar hingga patah tulang bisa terjadi tanpa disadari.",
+      "publishedAt": "Fri, 11 Dec 2026 07:13:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b"
+    },
+    {
       "title": "Curhat Wanita di Bogor Diabetes di Usia 30, Awalnya Tak Rasakan Gejala",
       "url": "https://health.detik.com/berita-detikhealth/d-8793351/curhat-wanita-di-bogor-diabetes-di-usia-30-awalnya-tak-rasakan-gejala",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/11/wanita-di-bogor-didiagnosis-diabetes-di-usia-30-1796955934030_169.jpeg?w=360&amp;q=90",
@@ -47,7 +67,7 @@
       "source": "Detik Health",
       "color": "#e63a2e",
       "trending": true,
-      "trendRank": 6
+      "trendRank": 5
     },
     {
       "title": "Cawapres Sugiono Pamer Capaian Pemerintah soal Kesehatan sampai MBG",
@@ -59,37 +79,6 @@
       "color": "#e67e22",
       "trending": true,
       "trendRank": 3
-    },
-    {
-      "title": "Pembatasan Rujukan, Kapasitas Separuh Puskesmas Tak Memadai",
-      "url": "https://www.tempo.co/politik/pambatasan-rujukan-bpjs-kesehatan-kapasitas-puskesmas-2309323",
-      "image": null,
-      "summary": "Pembatasan Rujukan, Kapasitas Separuh Puskesmas Tak Memadai Tempo.co",
-      "publishedAt": "Fri, 11 Dec 2026 00:30:00 GMT",
-      "source": "Tempo.co",
-      "color": "#2c3e50"
-    },
-    {
-      "title": "Cerita Pasien BPJS Kesehatan Sulit Dapat Rujukan Puskesmas",
-      "url": "https://www.tempo.co/politik/pasien-bpjs-kesehatan-sulit-dapat-rujukan-puskesmas-2309322",
-      "image": null,
-      "summary": "Cerita Pasien BPJS Kesehatan Sulit Dapat Rujukan Puskesmas Tempo.co",
-      "publishedAt": "Thu, 10 Dec 2026 23:45:00 GMT",
-      "source": "Tempo.co",
-      "color": "#2c3e50",
-      "trending": true,
-      "trendRank": 5
-    },
-    {
-      "title": "Cerita Pasien BPJS Sulit Mendapat Rujukan Puskesmas",
-      "url": "https://www.tempo.co/politik/rujukan-puskesmas-pasien-bpjs-kesehatan-2309322",
-      "image": null,
-      "summary": "Cerita Pasien BPJS Sulit Mendapat Rujukan Puskesmas Tempo.co",
-      "publishedAt": "Thu, 10 Dec 2026 23:45:00 GMT",
-      "source": "Tempo.co",
-      "color": "#2c3e50",
-      "trending": true,
-      "trendRank": 10
     },
     {
       "title": "Eka Hospital Permata Hijau Buka Lowongan Kerja, dari Sales hingga Dokter",
@@ -107,9 +96,7 @@
       "summary": "Penyakit kronis meningkatkan biaya kesehatan karyawan. Skrining dini penting untuk mengenali risiko penyakit.",
       "publishedAt": "Thu, 10 Dec 2026 23:00:00 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22",
-      "trending": true,
-      "trendRank": 8
+      "color": "#e67e22"
     },
     {
       "title": "Susu Sapi vs Susu Kambing, Mana yang Lebih Baik untuk Kesehatan Tubuh?",
@@ -129,45 +116,52 @@
       "source": "Kompas.com",
       "color": "#c0392b",
       "trending": true,
-      "trendRank": 2
+      "trendRank": 6
     },
     {
-      "title": "Sering Mengalami Cegukan Berkepanjangan? Kenali Persistent Hiccups",
-      "url": "https://jogja.tribunnews.com/kesehatan/1230311/sering-mengalami-cegukan-berkepanjangan-kenali-persistent-hiccups",
+      "title": "Sering Mengalami Cegukan Berkepanjangan? Kenali Persistent Hiccups - Halaman 2",
+      "url": "https://jogja.tribunnews.com/kesehatan/1230311/sering-mengalami-cegukan-berkepanjangan-kenali-persistent-hiccups?page=2",
       "image": "https://asset.tribunnews.com/z1D3V2pUtRtqRED6k9D44GNnNrQ=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/gangguan.jpg",
-      "summary": "pernahkah mengalami cegukan yang tidak kunjung berhenti selama berjam-jam bahkan berhari-hari?",
+      "summary": "pernahkah mengalami cegukan yang tidak kunjung berhenti selama berjam-jam bahkan berhari-hari? - Halaman 2",
       "publishedAt": "Thu, 10 Dec 2026 12:36:58 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400"
     },
     {
       "title": "Penyakit Jantung Kian Mengintai Usia Muda, Jangan Abaikan Nyeri Dada",
-      "url": "https://health.kompas.com/read/26L10192500668/penyakit-jantung-kian-mengintai-usia-muda-jangan-abaikan-nyeri-dada?source=wp_terkini",
-      "image": "https://asset.kompas.com/crops/wpGLpvWChf_3HjlzhOggLupOKbU=/0x0:1500x1000/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2025/09/22/68d0e188b6a76.jpg",
-      "summary": "Dokter mengingatkan gejala penyakit jantung yang perlu diwaspadai, termasuk nyeri dada, sesak napas, dan kelelahan ekstrem.",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNS1LaUV0RmRJakNpUjVKOWdQbDZDQXNGMUgxemxCejAzcVMtcE10amhscEVuWjJUSmRjLWt2cHFGd2RqVm5wcFVOSzVidE5UREFZd0FJZ3lpUDdzYUJRU0xVTlAwUHZ0WXdDdmFFejdudGVlNFBiMWNPOHlaWjN6bjEzbjBZMWRad3ljZFBlaWV5b1VqeW5lLUtMc1BBQUpnYjBxZE1OSjVQcGk5Y1lWNHRrUHNfZ1dDeW1MaWs2cWs2ZUdvZl92c1RrNA?oc=5",
+      "image": null,
+      "summary": "Penyakit Jantung Kian Mengintai Usia Muda, Jangan Abaikan Nyeri Dada Kompas.com",
       "publishedAt": "Thu, 10 Dec 2026 12:25:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b"
     },
     {
       "title": "Kemenkes Pastikan Belum Ada Subvarian Baru Covid-19 Terdeteksi di Indonesia",
-      "url": "https://health.kompas.com/read/26L10190000768/kemenkes-pastikan-belum-ada-subvarian-baru-covid-19-terdeteksi-di-indonesia?source=terkini_artikel",
-      "image": "https://asset.kompas.com/crops/qHw--cwIiMjjDQS8WnfFNeT33Yw=/3x3:1000x667/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2021/06/29/60da9353ec5a5.jpg",
-      "summary": "Kemenkes memastikan belum ada subvarian baru Covid-19 terdeteksi di Indonesia. Situasi Covid-19 dan influenza masih terkendali.",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQREh3SXFLRUtaM1Vjdk1LYnd2aHRCX01zNWpPa1BpQzNQd3B6QnMyT21JbnhFdHJqZTMteEJIQ3lyOElaWkVKdmpVbm80WHk4TlRmMGdwNURZVVZFUWFUcjhlYXhqazNzZWhpdkVvWFpvOUxGTEgxcWZvOHFtUFZVNDNUWDlPdGJpT0RpRHhrNk9WQkhQVWVoV2k2TEw4bWcwSzZGdFVybHdWMFZEeklFa095R1ZwUnNMeVZ4UVNB?oc=5",
+      "image": null,
+      "summary": "Kemenkes Pastikan Belum Ada Subvarian Baru Covid-19 Terdeteksi di Indonesia Kompas.com",
       "publishedAt": "Thu, 10 Dec 2026 12:00:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b",
-      "trending": true,
-      "trendRank": 7
+      "color": "#c0392b"
     },
     {
       "title": "Subvarian Covid-19 Perijove Terdeteksi di Malaysia, WHO Masukkan dalam Pemantauan",
-      "url": "https://health.kompas.com/read/26L10180000368/subvarian-covid-19-perijove-terdeteksi-di-malaysia-who-masukkan-dalam-pemantauan?source=wp_terkini",
+      "url": "https://health.kompas.com/read/26L10180000368/subvarian-covid-19-perijove-terdeteksi-di-malaysia-who-masukkan-dalam-pemantauan",
       "image": "https://asset.kompas.com/crops/eysYMqktjEt7uIrEQNDiZQSBwJ8=/159x699:1428x1546/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2025/05/26/6834345f6107d.png",
       "summary": "Subvarian Covid-19 Perijove terdeteksi di Malaysia, WHO masukkan dalam pemantauan. Indonesia disebut masih terkendali.",
       "publishedAt": "Thu, 10 Dec 2026 11:00:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b"
+    },
+    {
+      "title": "Tinjau RSUD Yowari dan Pasar Sentani, Wamendagri Pastikan Situasi Aman",
+      "url": "https://berita.liputan6.com/peristiwa/read/8352141/tinjau-rsud-yowari-dan-pasar-sentani-wamendagri-pastikan-situasi-aman",
+      "image": "https://cdn1-production-images-kly.akamaized.net/tZzJrhyMfTBwFRBEilXnvmKULvM=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9417000/original/077586400_1796900216-c887e4a2-685f-48dd-bc01-819b9dffe85d.jpg",
+      "summary": "Wamendagri memantau operasional RSUD Yowari dan Pasar Sentani guna memastikan situasi tetap aman serta pelayanan kesehatan bagi warga berjalan optimal.",
+      "publishedAt": "Thu, 10 Dec 2026 10:56:49 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
     },
     {
       "title": "Real Madrid 'Hajar' Arsenal 4-2, Fisik Los Blancos Mode UCL Disorot",
@@ -177,6 +171,15 @@
       "publishedAt": "Thu, 10 Dec 2026 10:05:00 GMT",
       "source": "Detik Health",
       "color": "#e63a2e"
+    },
+    {
+      "title": "Dokter Ungkap Cara Jaga Kesehatan Sesuai Usia, Kebutuhan Bayi hingga Lansia Berbeda - Halaman 3",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUGoyRVBYMjhIcWxiVzFpSmdSVEQ0UDRNQnE2RFlVYzFtZFktUm9xUS05TGRFQUFjVkFzQzRQS2RBNE9FenJhbXdCYzRNRHRYazRhaHBTdWpQeVB3clZwMW95Z2lERE9WS1VoaERKNFoyWldmMm5YSEhjUVo4d3ZNNGxNdi1nOVRWa3NTbGc0X1BTdFRUTkxLYVZFVW5DTndLazhfUEh1eGdoZHVZb2pNb0sxWkNLYnJYMXdDZzg1MGJWSXFMZ3FVVXBvZUo?oc=5",
+      "image": null,
+      "summary": "Dokter Ungkap Cara Jaga Kesehatan Sesuai Usia, Kebutuhan Bayi hingga Lansia Berbeda - Halaman 3 Tribunnews.com",
+      "publishedAt": "Thu, 10 Dec 2026 09:37:00 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
     },
     {
       "title": "Kanker Nasofaring Kambuh, Kapan Pasien Perlu Menjalani Operasi?",
@@ -189,12 +192,14 @@
     },
     {
       "title": "Dari Aritmia hingga Sindrom Brugada, Pakar Jantung Bahas Penanganan Lewat Ablasi Kateter - Halaman 2",
-      "url": "https://m.tribunnews.com/kesehatan/7923238/dari-aritmia-hingga-sindrom-brugada-pakar-jantung-bahas-penanganan-lewat-ablasi-kateter?page=2",
-      "image": "https://asset.tribunnews.com/XQ-ca9TQU43yWBUodylY4LKamoU=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/dr-Muhammad-Yamin-1-10122026.jpg",
-      "summary": "Aritmia terjadi saat listrik jantung terganggu sehingga detak terlalu cepat, lambat, atau tak teratur dan berisiko henti jantung. - Halaman 2",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYl9ReE5UTDRfVHV5LUtJYW04bmRYTDBicWNQYzlKdWhzMWwtTHRBUHZJNEEteFR0ZGRPamFvSTBZdGlsMDRQb1h2TllsRmxNZ2ZhbzVjbWM3aTJnS3YyejBtLUhjZVFZekNRMXVsNlo3a0dxOXNqdm5zbHpfLW1JYUNVUlRUS2JJTmc3dzlmWkxGS1BMQmRmTjFjb0U4X0YzTmF1cUZlaHBtdW52M1BHQ2s3RGxMZHpZOHB1V2czSjZSQWNQcWF5ZmtpMGw5b2xXRnhJ?oc=5",
+      "image": null,
+      "summary": "Dari Aritmia hingga Sindrom Brugada, Pakar Jantung Bahas Penanganan Lewat Ablasi Kateter - Halaman 2 Tribunnews.com",
       "publishedAt": "Thu, 10 Dec 2026 09:15:24 GMT",
       "source": "Tribunnews.com",
-      "color": "#d35400"
+      "color": "#d35400",
+      "trending": true,
+      "trendRank": 8
     },
     {
       "title": "Melipir Sejenak di Ruang Sela MRT Dukuh Atas, Bilik Tenang Pengusir Penat Keramaian",
@@ -260,13 +265,13 @@
       "color": "#e63a2e"
     },
     {
-      "title": "Jambu Biji Kaya Vitamin C, Ini 6 Manfaatnya bagi Kesehatan",
-      "url": "https://kesehatan.liputan6.com/info-sehat/read/8351405/jambu-biji-kaya-vitamin-c-ini-6-manfaatnya-bagi-kesehatan",
-      "image": "https://cdn0-production-images-kly.akamaized.net/cTMBgfWHuWjqWRi2XSfcpGex5j8=/0x532:5158x3439/1200x675/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/3933781/original/090530700_1644840549-vd-photography-oPiT4nceNdw-unsplash.jpg",
-      "summary": "Jambu biji kaya vitamin C dan serat. Kenali enam manfaatnya untuk jantung, imunitas, dan pencernaan.",
-      "publishedAt": "Thu, 10 Dec 2026 03:00:00 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
+      "title": "Tidak Merokok Bukan Jaminan Bebas Kanker Nasofaring, Ini Kata Dokter",
+      "url": "https://health.kompas.com/read/26L10104511468/tidak-merokok-bukan-jaminan-bebas-kanker-nasofaring-ini-kata-dokter",
+      "image": "https://asset.kompas.com/crops/1TIxwSCMTR-KRGzyQvbXxBwOmAI=/0x0:1000x667/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2022/01/29/61f4fbe621bb4.jpg",
+      "summary": "Infeksi virus EBV, faktor keturunan, dan lingkungan juga dapat berperan dalam perkembangan kanker yang tumbuh di belakang hidung. ",
+      "publishedAt": "Thu, 10 Dec 2026 03:45:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b"
     },
     {
       "title": "Penyebab Kista Ovarium Bukan karena Salah Makan tetapi Faktor Genetik",
@@ -289,22 +294,60 @@
       "color": "#d35400"
     },
     {
-      "title": "Kenali Gejala Penyakit Jantung Sejak Dini, Jangan Abaikan Mudah Lelah hingga Jantung Berdebar",
-      "url": "https://www.tribunnews.com/kesehatan/7922917/kenali-gejala-penyakit-jantung-sejak-dini-jangan-abaikan-mudah-lelah-hingga-jantung-berdebar",
-      "image": "https://asset.tribunnews.com/5R-283tZ6mfTgNZRCd_NOGXoHhE=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/Penyakit-Janting.jpg",
-      "summary": "Penyakit jantung menyumbang 41,1% kematian di Indonesia. Dokter jelaskan gejala awal, pemeriksaan, dan penanganan aritmia",
-      "publishedAt": "Wed, 09 Dec 2026 15:14:00 GMT",
+      "title": "Wamendagri Minta Pemkot Tasikmalaya Perluas Cek Kesehatan Gratis",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbmVQLUNLM00zdmwzSzhKanFwV1RBd1hKR2FaWExMTnoxUXpMdHhtc0dKWUg0N01OMnRBMU5Gc1lEbzRUZUk4eUVVamRiU1IxUkF6S3ZLTHZTOWZ2SkM5ekkzYWc5dE9CT1hoTm5KWU5VdXpha3R4TEtSaElqNTFmVldSMTZuNVg3Rkk3bjZsXzd5ODdnb1Bvbjdya0F0OHY5RExBNnpTS3IzLWludG9jTUJ2TEnSAacBQVVfeXFMT0Uzb19WNUFZZEFfVURVNmtiRmQwTjRBaW1jc3MybUM1NGN0UnI2QXRqSURSY1FIeFIwMFlreDl6MXFZU0ZzSVpXQXMzRUNyZnBxQktWdkVUMDBtUVlOY3daZGNyZGc3a3F1LWFwQjVmQjUtbWR6azJaa3BpeHZROTNHNS1GUERUdWFQcjJBQUZILWVMb05VR19wbU5KUU9mTjdhYkctNkU?oc=5",
+      "image": null,
+      "summary": "Wamendagri Minta Pemkot Tasikmalaya Perluas Cek Kesehatan Gratis Liputan6.com",
+      "publishedAt": "Wed, 09 Dec 2026 14:16:00 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 7
+    },
+    {
+      "title": "Mengenal Social Reciprocity, Kebiasaan Saling Membalas Kebaikan",
+      "url": "https://jogja.tribunnews.com/kesehatan/1230221/mengenal-social-reciprocity-kebiasaan-saling-membalas-kebaikan",
+      "image": "https://asset.tribunnews.com/Zdfg_Kbxq4CJR0k8IIGKzKkCm5U=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/Social-Reciprocity.jpg",
+      "summary": "Hubungan antarmanusia tidak hanya dibangun melalui komunikasi, tetapi juga melalui kebiasaan saling memberikan kebaikan.",
+      "publishedAt": "Wed, 09 Dec 2026 13:00:25 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400"
     },
     {
+      "title": "Sudah Masuk Musim Hujan, Kenapa Malam Hari Masih Terasa Panas-Gerah? Ini Kata BMKG",
+      "url": "https://health.detik.com/berita-detikhealth/d-8790757/sudah-masuk-musim-hujan-kenapa-malam-hari-masih-terasa-panas-gerah-ini-kata-bmkg",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2021/02/15/waspada-musim-hujan-masih-berlanjut-di-jakarta-5_169.jpeg?w=360&amp;q=90",
+      "summary": "Tak sedikit masyarakat yang mengeluhkan cuaca justru terasa semakin panas dan gerah setelah hujan turun. Ini kata BMKG soal pemicunya.",
+      "publishedAt": "Wed, 09 Dec 2026 12:03:00 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
       "title": "Kenali Perbedaan Demam DBD dan Infeksi Virus Lain",
-      "url": "https://www.tribunnews.com/kesehatan/7922834/kenali-perbedaan-demam-dbd-dan-infeksi-virus-lain",
-      "image": "https://asset.tribunnews.com/aFBNkZvXax7B4Pb-4lnPD00--kY=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/kasus-dbd-di-jakarta-terus-meningkat_20240417_183433.jpg",
-      "summary": "Kemenkes RI catat 98.946 kasus DBD di Indonesia; waspadai tanda bahaya seperti perdarahan dan lesu pada fase kritis.",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPandiR2paZ09mUGl0U1VOLUtyY0lRMGhhM0xGMGFqYnpuQk50TzFZdUFWRFBXeUxFa0Y5U1U0MnJ0ZUJqUmtiR01ta1U1R0p1dUkyeE93dzJicDNnQ2w0YmdtbHdtNGdoaEJvaWlXb25lWENnWU8yVUtJemdXd205X00wejVjRzJIV0ZKaVA1SFFrNHlJSVlLMU1n?oc=5",
+      "image": null,
+      "summary": "Kenali Perbedaan Demam DBD dan Infeksi Virus Lain Tribunnews.com",
       "publishedAt": "Wed, 09 Dec 2026 11:47:17 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400"
+    },
+    {
+      "title": "Hasil Cek Kesehatan Gratis: Risiko Depresi Anak 4 Kali Lebih Tinggi",
+      "url": "https://www.liputan6.com/news/read/8351426/hasil-cek-kesehatan-gratis-risiko-depresi-anak-4-kali-lebih-tinggi",
+      "image": "https://cdn1-production-images-kly.akamaized.net/aGahWx_7Q8YBRF699641_xPaPpE=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4593515/original/048209700_1696052757-WhatsApp_Image_2023-09-29_at_15.45.52.jpeg",
+      "summary": "Saat ini, pedoman pelaksanaan kebijakan kesehatan mental anak tersebut masih disiapkan.",
+      "publishedAt": "Wed, 09 Dec 2026 10:17:42 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
+    },
+    {
+      "title": "Persija Kalah 0-1 dari Isenmulang, Netizen Singgung Recovery Pemain",
+      "url": "https://health.detik.com/kebugaran/d-8790545/persija-kalah-0-1-dari-isenmulang-netizen-singgung-recovery-pemain",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2025/08/30/logo-bri-superleague-1756516350602_169.jpeg?w=360&amp;q=90",
+      "summary": "Persija Jakarta kalah 0-1 dari Isenmulang Kalteng di Super League. Netizen menyoroti kondisi pemain dan recovery karena jadwal yang dinilai mepet.",
+      "publishedAt": "Wed, 09 Dec 2026 10:00:52 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
     },
     {
       "title": "Pasien Kanker di Jatim Meninggal usai PBI Nonaktif Masuk Desil 8, BPJS Bilang Gini",
@@ -316,60 +359,13 @@
       "color": "#e63a2e"
     },
     {
-      "title": "Bisakah Fakultas Kedokteran Baru Menutup Kekurangan Dokter",
-      "url": "https://www.tempo.co/politik/fakultas-kedokteran-baru-kekurangan-dokter-2308855",
-      "image": null,
-      "summary": "Bisakah Fakultas Kedokteran Baru Menutup Kekurangan Dokter Tempo.co",
-      "publishedAt": "Wed, 09 Dec 2026 07:00:00 GMT",
-      "source": "Tempo.co",
-      "color": "#2c3e50"
-    },
-    {
       "title": "Rajin Pakai Mobile JKN Bisa Dapat Pulsa hingga Saldo E-Wallet, Begini Cara Mengumpulkan Poinnya",
       "url": "https://www.tribunnews.com/kesehatan/7922589/rajin-pakai-mobile-jkn-bisa-dapat-pulsa-hingga-saldo-e-wallet-begini-cara-mengumpulkan-poinnya",
       "image": "https://asset.tribunnews.com/FUjqExk2kJJnJKKKSkdfc3pEALA=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/poin-mobuile-jkn.jpg",
       "summary": "Mobile JKN memberikan keuntungan bagi pengguna yang rajin memakai aplikasi ini. Poin yang terkumpul bisa ditukarkan dengan pulsa, paket data.",
       "publishedAt": "Wed, 09 Dec 2026 05:35:32 GMT",
       "source": "Tribunnews.com",
-      "color": "#d35400",
-      "trending": true,
-      "trendRank": 9
-    },
-    {
-      "title": "ChatGPT dituding terkait kematian manusia, para dokter peringatkan bahaya penggunaan AI",
-      "url": "https://www.tempo.co/internasional/bbc/chatgpt-dituding-terkait-kematian-manusia-para-dokter-peringatkan-bahaya-penggunaan-ai-12600",
-      "image": null,
-      "summary": "ChatGPT dituding terkait kematian manusia, para dokter peringatkan bahaya penggunaan AI Tempo.co",
-      "publishedAt": "Wed, 09 Dec 2026 01:21:00 GMT",
-      "source": "Tempo.co",
-      "color": "#2c3e50"
-    },
-    {
-      "title": "Pemkab Klungkung Wajibkan Calon Pengantin Periksa Kesehatan Sebelum Menikah",
-      "url": "https://www.tempo.co/politik/pemkab-klungkung-wajibkan-calon-pengantin-periksa-kesehatan-sebelum-menikah-2308810",
-      "image": null,
-      "summary": "Pemkab Klungkung Wajibkan Calon Pengantin Periksa Kesehatan Sebelum Menikah Tempo.co",
-      "publishedAt": "Tue, 08 Dec 2026 14:40:00 GMT",
-      "source": "Tempo.co",
-      "color": "#2c3e50"
-    },
-    {
-      "title": "HKN ke-62, Zenal Abidin Dukung Peningkatan Pelayanan Kesehatan",
-      "url": "https://www.tempo.co/politik/-hkn-ke-62-zenal-abidin-dukung-peningkatan-pelayanan-kesehatan-2308777",
-      "image": null,
-      "summary": "HKN ke-62, Zenal Abidin Dukung Peningkatan Pelayanan Kesehatan Tempo.co",
-      "publishedAt": "Tue, 08 Dec 2026 13:10:00 GMT",
-      "source": "Tempo.co",
-      "color": "#2c3e50"
-    },
-    {
-      "title": "Menkes RI Apresiasi Program Mantap Nak Badung Sehat",
-      "url": "https://www.tempo.co/politik/menkes-ri-apresiasi-program-mantap-nak-badung-sehat-2308717",
-      "image": null,
-      "summary": "Menkes RI Apresiasi Program Mantap Nak Badung Sehat Tempo.co",
-      "publishedAt": "Tue, 08 Dec 2026 08:43:00 GMT",
-      "source": "Tempo.co",
-      "color": "#2c3e50"
+      "color": "#d35400"
     },
     {
       "title": "Wamenkes Minta Puskesmas Kurangi Rujukan ke RS untuk Hemat Biaya",
