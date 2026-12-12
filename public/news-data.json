@@ -1,15 +1,37 @@
 {
-  "crawledAt": "2026-12-12T19:21:46.171Z",
+  "crawledAt": "2026-12-12T23:51:43.546Z",
   "count": 40,
   "articles": [
     {
+      "title": "Sering Lupa? Ini 8 Cara Menjaga Kesehatan Otak",
+      "url": "https://kesehatan.liputan6.com/info-sehat/read/8353161/sering-lupa-ini-8-cara-menjaga-kesehatan-otak",
+      "image": "https://cdn0-production-images-kly.akamaized.net/ifE05_UdvlccYDqANRsN4tu7oF4=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9303839/original/087307500_1784695413-centre-for-ageing-better-REIecbS8XQY-unsplash.jpg",
+      "summary": "Menjaga kesehatan otak dapat dilakukan melalui kebiasaan sehari-hari seperti rutin berolahraga, tidur cukup, serta mengonsumsi makanan bergizi seimbang.",
+      "publishedAt": "Sat, 12 Dec 2026 23:00:00 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 3
+    },
+    {
       "title": "CKG Buka Jalan Gen Z Hidup Lebih Sehat dan Peduli",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQanF2ekF6eWNXbDhReFRQTXNRMnRGUjNXTzAyNGxHeW1PWlU2Z09kM29Td0dqMVFKT3l5VS1RbV82VWVKMk1CZkJiUDVnUGx1b3lpWGc5eHI2enRzdUdWQ2Vyb2hXa0V3Tjd1cHhWUGdybWFFTEJqdHpIWFU3VHdsWWlxN3Fld1JpX0tmRk5KRlVhMkJiUTYyTC0xMHNyTExDeFRJVmRTUdIBlwFBVV95cUxPX2JfLTZYem90N0ZDWFg0VEdKT2JwcFRMaXoyN2hOMzZ5RzdUSnJFTURNMF9YaEpwYkJXa1E5Snd3dlc4U0RhM3FQNXF4ZUhhY3NObW13Sm5zbzZoSlgybFFHc1VmWUtoNmNuZkllQUVTUTgzaXJVU0NfdHN2V0JBbmg1LUtfMlZOZndma2NwVkU1S1huYXdn?oc=5",
-      "image": null,
-      "summary": "CKG Buka Jalan Gen Z Hidup Lebih Sehat dan Peduli Liputan6.com",
+      "url": "https://kesehatan.liputan6.com/info-sehat/read/8352963/ckg-buka-jalan-gen-z-hidup-lebih-sehat-dan-peduli",
+      "image": "https://cdn1-production-images-kly.akamaized.net/FVByvlqSAanEyJTq4lNDlnhi_xA=/0x0:1531x1188/1200x675/filters:quality(75):strip_icc():format(jpeg):watermark(kly-media-production/assets/images/watermarks/liputan6/watermark-color-landscape-new.png,1100,20,0)/kly-media-production/medias/9417902/original/091689200_1797028359-WhatsApp_Image_2026-12-11_at_15.07.34.jpeg",
+      "summary": "CKG membantu Gen Z mengenali kondisi kesehatan fisik dan mental sejak dini melalui pemeriksaan gratis.",
       "publishedAt": "Sat, 12 Dec 2026 17:00:00 GMT",
       "source": "Liputan6.com",
       "color": "#e67e22"
+    },
+    {
+      "title": "Pembiayaan JKN Terancam Defisit, INAHEA Sampaikan 5 Usul - Halaman 3",
+      "url": "https://m.tribunnews.com/kesehatan/7924242/inahea-usul-perkuat-pembiayaan-jkn-hadapi-tekanan-klaim-klaim?page=3",
+      "image": "https://asset.tribunnews.com/7swDuzttNbBQzAG8Ir_wRUBeGRU=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/Ketua-INAHEA-Teguh-Dartanto.jpg",
+      "summary": "Ketua INAHEA Teguh Dartanto paparkan langkah perkuat pembiayaan JKN saat Health Economics Outlook - Halaman 3",
+      "publishedAt": "Sat, 12 Dec 2026 15:48:58 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400",
+      "trending": true,
+      "trendRank": 9
     },
     {
       "title": "Downgrade Gaya Hidup, 56,7 Persen Warga Tunda Berobat demi Hemat",
@@ -27,9 +49,7 @@
       "summary": "Mengajak anak berlibur ke alam terbuka, menjadi pengalaman menyenangkan sekaligus sarana belajar bagi tumbuh kembangnya. - Halaman 4",
       "publishedAt": "Sat, 12 Dec 2026 12:17:00 GMT",
       "source": "Tribunnews.com",
-      "color": "#d35400",
-      "trending": true,
-      "trendRank": 9
+      "color": "#d35400"
     },
     {
       "title": "BPJS Kesehatan Bantah Isu Gagal Bayar di Balik Putusnya Kerja Sama 17 RS",
@@ -55,7 +75,7 @@
     },
     {
       "title": "Efek Downgrade Gaya Hidup, Pasien Kronis Nekat Potong Dosis Obat",
-      "url": "https://health.kompas.com/read/26L12143600268/efek-downgrade-gaya-hidup-pasien-kronis-nekat-potong-dosis-obat",
+      "url": "https://health.kompas.com/read/26L12143600268/efek-downgrade-gaya-hidup-pasien-kronis-nekat-potong-dosis-obat?source=wp_terkini",
       "image": "https://asset.kompas.com/crops/lIg96euqtNP7YB14liJzuO9a9qI=/0x0:5610x3740/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/07/13/6a54bd44eda0b.jpg",
       "summary": "Survei HCC mengungkap tren berhemat membuat sebagian masyarakat perkotaan menghentikan dosis obat secara mandiri.",
       "publishedAt": "Sat, 12 Dec 2026 07:36:00 GMT",
@@ -96,9 +116,7 @@
       "summary": "BGN mengapresiasi digitalisasi perizinan di Makassar demi mempercepat standarisasi laboratorium kesehatan dan kualitas makan bergizi.",
       "publishedAt": "Sat, 12 Dec 2026 05:00:00 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22",
-      "trending": true,
-      "trendRank": 8
+      "color": "#e67e22"
     },
     {
       "title": "3 Alasan Kelopak Mata Sering Berkedut, Bisa karena Kebanyakan Kopi",
@@ -138,7 +156,9 @@
       "summary": "RS EMC Sentul hadirkan layanan limfoma terpadu dengan kolaborasi dokter spesialis dan dukungan psikologis.",
       "publishedAt": "Fri, 11 Dec 2026 23:00:00 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22"
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 8
     },
     {
       "title": "Hemat Ekstrem, Warga Jabodetabek-Jabar Pilih Tunda Berobat",
@@ -195,15 +215,6 @@
       "color": "#c0392b"
     },
     {
-      "title": "5 Buah Kaya Nutrisi yang Bisa Mendukung Kesehatan Ginjal",
-      "url": "https://kesehatan.liputan6.com/diet-dan-kebugaran/read/8352376/5-buah-kaya-nutrisi-yang-bisa-mendukung-kesehatan-ginjal",
-      "image": "https://cdn1-production-images-kly.akamaized.net/dJAsDhbkVB8RWAPPX12UxyjQ3gU=/0x0:1280x720/1200x675/filters:quality(75):strip_icc():format(jpeg):watermark(kly-media-production/assets/images/watermarks/liputan6/watermark-color-landscape-new.png,1100,20,0)/kly-media-production/medias/9417381/original/001511600_1796963981-WhatsApp_Image_2026-12-11_at_11.37.03.jpeg",
-      "summary": "Ketahui 5 buah kaya nutrisi yang dapat membantu menjaga kesehatan ginjal, dari nangka hingga lemon.",
-      "publishedAt": "Fri, 11 Dec 2026 08:00:00 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
-    },
-    {
       "title": "Curhat Wanita di Bogor Diabetes di Usia 30, Awalnya Tak Rasakan Gejala",
       "url": "https://health.detik.com/berita-detikhealth/d-8793351/curhat-wanita-di-bogor-diabetes-di-usia-30-awalnya-tak-rasakan-gejala",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/11/wanita-di-bogor-didiagnosis-diabetes-di-usia-30-1796955934030_169.jpeg?w=360&amp;q=90",
@@ -221,9 +232,7 @@
       "summary": "Pada akhirnya, Sugiono menginginkan berbagai capaian pemerintah tersebut menghadirkan manfaat nyata yang dapat dirasakan langsung oleh masyarakat.",
       "publishedAt": "Fri, 11 Dec 2026 05:12:00 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22",
-      "trending": true,
-      "trendRank": 3
+      "color": "#e67e22"
     },
     {
       "title": "Kapasitas Separuh Puskesmas Terbatas Melayani Pasien BPJS",
@@ -234,7 +243,7 @@
       "source": "Tempo.co",
       "color": "#2c3e50",
       "trending": true,
-      "trendRank": 5
+      "trendRank": 10
     },
     {
       "title": "Cerita Pasien BPJS Sulit Mendapat Rujukan Puskesmas",
@@ -245,16 +254,25 @@
       "source": "Tempo.co",
       "color": "#2c3e50",
       "trending": true,
-      "trendRank": 10
+      "trendRank": 5
     },
     {
-      "title": "Susu Sapi vs Susu Kambing, Mana yang Lebih Baik untuk Kesehatan Tubuh?",
-      "url": "https://jogja.tribunnews.com/kesehatan/1230315/susu-sapi-vs-susu-kambing-mana-yang-lebih-baik-untuk-kesehatan-tubuh",
-      "image": "https://asset.tribunnews.com/kC1S8sYF21Q6rFUECiUDvOkIB7w=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/IKUSTRASI-Susu.jpg",
-      "summary": "Susu mengandung berbagai nutrisi penting yang dibutuhkan tubuh, mulai dari protein, kalsium, lemak, hingga vitamin dan mineral",
-      "publishedAt": "Thu, 10 Dec 2026 13:28:28 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
+      "title": "Eka Hospital Permata Hijau Buka Lowongan Kerja, dari Sales hingga Dokter",
+      "url": "https://www.liputan6.com/bisnis/read/8352058/eka-hospital-permata-hijau-buka-lowongan-kerja-dari-sales-hingga-dokter",
+      "image": "https://cdn0-production-images-kly.akamaized.net/eWV4fW3PkqCwHdnHNWvbQfvcXHc=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9417038/original/067663400_1796903401-1706003956-WhatsApp-Image-2024-01-23-at-13.19.05.jpeg",
+      "summary": "Eka Hospital Permata Hijau membuka lowongan kerja di bidang medis, keperawatan, farmasi, hingga sales. Simak posisi, syarat, dan cara mendaftarnya.",
+      "publishedAt": "Thu, 10 Dec 2026 23:02:38 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
+    },
+    {
+      "title": "Penyakit Kronis Ikut Mendorong Kenaikan Biaya Kesehatan Karyawan",
+      "url": "https://kesehatan.liputan6.com/info-sehat/read/8352087/penyakit-kronis-ikut-mendorong-kenaikan-biaya-kesehatan-karyawan",
+      "image": "https://cdn0-production-images-kly.akamaized.net/IHOqckFT4DQJJdhl3u9ev-JmNUs=/0x86:1600x987/1200x675/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4665617/original/086927100_1701140014-Ilustrasi_karyawan__bekerja__suasana_kantor.jpg",
+      "summary": "Penyakit kronis meningkatkan biaya kesehatan karyawan. Skrining dini penting untuk mengenali risiko penyakit.",
+      "publishedAt": "Thu, 10 Dec 2026 23:00:00 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
     },
     {
       "title": "Sering Mengalami Cegukan Berkepanjangan? Kenali Persistent Hiccups",
@@ -284,15 +302,6 @@
       "color": "#d35400"
     },
     {
-      "title": "Melipir Sejenak di Ruang Sela MRT Dukuh Atas, Bilik Tenang Pengusir Penat Keramaian",
-      "url": "https://health.detik.com/berita-detikhealth/d-8792017/melipir-sejenak-di-ruang-sela-mrt-dukuh-atas-bilik-tenang-pengusir-penat-keramaian",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/09/ruang-sela-tempat-penumpang-menepi-sejenak-dari-hiruk-pikuk-1796809250287_169.jpeg?w=360&amp;q=90",
-      "summary": "Ruang Sela di Stasiun MRT Dukuh Atas BNI menawarkan ketenangan di tengah keramaian. Fasilitas ini prioritas bagi penyandang disabilitas mental-neurodivergen.",
-      "publishedAt": "Thu, 10 Dec 2026 08:35:20 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
       "title": "BPOM Temukan Produk Ilegal Asal China Masuk RI Lewat Jalur Tak Resmi",
       "url": "https://health.detik.com/berita-detikhealth/d-8791628/bpom-temukan-produk-ilegal-asal-china-masuk-ri-lewat-jalur-tak-resmi",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/10/bpom-temukan-produk-ilegal-1796882981867_169.jpeg?w=360&amp;q=90",
@@ -311,6 +320,15 @@
       "color": "#e63a2e"
     },
     {
+      "title": "Ramai Warganet Keluhkan Gerah-Panas usai Hujan, Sampai Kapan Terjadi?",
+      "url": "https://health.detik.com/berita-detikhealth/d-8791418/ramai-warganet-keluhkan-gerah-panas-usai-hujan-sampai-kapan-terjadi",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2021/02/15/waspada-musim-hujan-masih-berlanjut-di-jakarta-8_169.jpeg?w=360&amp;q=90",
+      "summary": "Ramai warganet mengeluhkan panas hingga gerah setelah hujan. BMKG mengungkapkan pemicunya.",
+      "publishedAt": "Thu, 10 Dec 2026 04:09:09 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
       "title": "Penyebab Kista Ovarium Bukan karena Salah Makan tetapi Faktor Genetik",
       "url": "https://www.tribunnews.com/kesehatan/7923011/penyebab-kista-ovarium-bukan-karena-salah-makan-tetapi-faktor-genetik",
       "image": "https://asset.tribunnews.com/-Q0SDwCxw2AV1orSpfx3rKrf47M=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/Kista-1-08122026.jpg",
@@ -318,24 +336,6 @@
       "publishedAt": "Thu, 10 Dec 2026 02:13:24 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400"
-    },
-    {
-      "title": "Wamendagri Minta Pemkot Tasikmalaya Perluas Cek Kesehatan Gratis",
-      "url": "https://berita.liputan6.com/regional/read/8351557/wamendagri-minta-pemkot-tasikmalaya-perluas-cek-kesehatan-gratis",
-      "image": "https://cdn1-production-images-kly.akamaized.net/dPwhyx27ZseiL3AdvH6cDT7ih4I=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9416149/original/005384300_1796825668-6d126cea-3c55-42b2-81a5-cc95ced6d890.jpg",
-      "summary": "Wamendagri meminta Pemkot Tasikmalaya memperluas program cek kesehatan gratis serta memperkuat penanganan tuberkulosis untuk tingkatkan kesadaran masyarakat.",
-      "publishedAt": "Wed, 09 Dec 2026 14:16:00 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
-    },
-    {
-      "title": "Hasil Cek Kesehatan Gratis: Risiko Depresi Anak 4 Kali Lebih Tinggi",
-      "url": "https://www.liputan6.com/news/read/8351426/hasil-cek-kesehatan-gratis-risiko-depresi-anak-4-kali-lebih-tinggi",
-      "image": "https://cdn1-production-images-kly.akamaized.net/aGahWx_7Q8YBRF699641_xPaPpE=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4593515/original/048209700_1696052757-WhatsApp_Image_2023-09-29_at_15.45.52.jpeg",
-      "summary": "Saat ini, pedoman pelaksanaan kebijakan kesehatan mental anak tersebut masih disiapkan.",
-      "publishedAt": "Wed, 09 Dec 2026 10:17:42 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
     },
     {
       "title": "Bisakah Fakultas Kedokteran Baru Menutup Kekurangan Dokter",
@@ -357,7 +357,7 @@
     },
     {
       "title": "HKN ke-62, Zenal Abidin Dukung Peningkatan Pelayanan Kesehatan",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUUJQNmltVFRzcEU4TVhXTS16SVlhZ1MtajNHRno5Z2Utc1BDLWx2bHNUN3RiVHR3anFpYXM1VGd4Q0ktYWJZZWplR1Y5cWs4cThDOHZ2U0Yybnh6SDV6Uzh3RkJQOWVkOEF1QV9MMjA5b1k4bFpsam1BREkyVjQxNE1HUDN2LS1aZ2VCYWxzVW9nT19mS0FuN09kUEhVZVZJ?oc=5",
+      "url": "https://www.tempo.co/politik/-hkn-ke-62-zenal-abidin-dukung-peningkatan-pelayanan-kesehatan-2308777",
       "image": null,
       "summary": "HKN ke-62, Zenal Abidin Dukung Peningkatan Pelayanan Kesehatan Tempo.co",
       "publishedAt": "Tue, 08 Dec 2026 13:10:00 GMT",
