@@ -1,7 +1,29 @@
 {
-  "crawledAt": "2026-12-13T11:55:33.269Z",
+  "crawledAt": "2026-12-13T18:53:34.035Z",
   "count": 40,
   "articles": [
+    {
+      "title": "Risiko Filler Bawah Mata Menurut Dokter, Bisa Menyebabkan Benjolan",
+      "url": "https://health.kompas.com/read/26L13221715968/risiko-filler-bawah-mata-menurut-dokter-bisa-menyebabkan-benjolan",
+      "image": "https://asset.kompas.com/crops/3SfKu1pqw7b6PCvXTcSFXSG4Zkc=/48x30:1000x664/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2020/12/13/5fd5b30286f9e.jpg",
+      "summary": "Filler bawah mata bisa bertahan lebih lama dari perkiraan dan berisiko menyebabkan pembengkakan hingga benjolan.",
+      "publishedAt": "Sun, 13 Dec 2026 15:17:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b",
+      "trending": true,
+      "trendRank": 2
+    },
+    {
+      "title": "Pekerja Shift Malam Perlu Waspada, WHO Temukan Kaitan dengan Kanker Usus hingga Prostat",
+      "url": "https://www.tribunnews.com/kesehatan/7924489/pekerja-shift-malam-perlu-waspada-who-temukan-kaitan-dengan-kanker-usus-hingga-prostat",
+      "image": "https://asset.tribunnews.com/dOkyF5V1hIoEswWejekd5rMc-ic=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/DETEKSI-KANKER-PAYUDARA-Foto-ilustrasi-pita-pink-pink-ribbon.jpg",
+      "summary": "IARC juga menemukan bukti yang konsisten bahwa kerja malam dapat menurunkan kadar melatonin pada manusia. Melatonin yakni hormon pengatur siklus",
+      "publishedAt": "Sun, 13 Dec 2026 12:05:00 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400",
+      "trending": true,
+      "trendRank": 4
+    },
     {
       "title": "Infografis: Cek Kesehatan Gratis Cegah Penyakit Lebih Berat",
       "url": "https://www.liputan6.com/news/read/8353512/infografis-cek-kesehatan-gratis-cegah-penyakit-lebih-berat",
@@ -10,6 +32,15 @@
       "publishedAt": "Sun, 13 Dec 2026 08:14:18 GMT",
       "source": "Liputan6.com",
       "color": "#e67e22"
+    },
+    {
+      "title": "Tips Menyimpan ASI untuk Ibu yang Bekerja, Dokter Ungkap Batas Waktunya",
+      "url": "https://www.tribunnews.com/kesehatan/7924394/tips-menyimpan-asi-untuk-ibu-yang-bekerja-dokter-ungkap-batas-waktunya",
+      "image": "https://asset.tribunnews.com/Xjaf77i0TpPZD-rvWS9d6NA7nwM=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/uung-victoria-finky-sosok-pendamping-ibu-menyusui_20211231_072613.jpg",
+      "summary": "dr Tan Shot Yen, membagikan tips menyimpan ASI perah (ASIP) bagi ibu pekerja yaitu 4 jam di suhu ruang, 4 hari di chiller, dan 4 bulan di freezer.",
+      "publishedAt": "Sun, 13 Dec 2026 07:21:00 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
     },
     {
       "title": "CKG Deteksi Penyakit Dini, Tekan Beban JKN",
@@ -56,9 +87,7 @@
       "summary": "Ketua INAHEA Teguh Dartanto paparkan langkah perkuat pembiayaan JKN saat Health Economics Outlook - Halaman 3",
       "publishedAt": "Sat, 12 Dec 2026 15:48:58 GMT",
       "source": "Tribunnews.com",
-      "color": "#d35400",
-      "trending": true,
-      "trendRank": 9
+      "color": "#d35400"
     },
     {
       "title": "Downgrade Gaya Hidup, 56,7 Persen Warga Tunda Berobat demi Hemat",
@@ -100,7 +129,7 @@
       "source": "Tribunnews.com",
       "color": "#d35400",
       "trending": true,
-      "trendRank": 4
+      "trendRank": 9
     },
     {
       "title": "Efek Downgrade Gaya Hidup, Pasien Kronis Nekat Potong Dosis Obat",
@@ -110,6 +139,15 @@
       "publishedAt": "Sat, 12 Dec 2026 07:36:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b"
+    },
+    {
+      "title": "Prabowo: Klinik Gigi Keliling Bakal Layani Masyarakat Desa",
+      "url": "https://kesehatan.liputan6.com/info-sehat/read/8353041/prabowo-klinik-gigi-keliling-bakal-layani-masyarakat-desa",
+      "image": "https://cdn1-production-images-kly.akamaized.net/smLRsdPEoIcLz4UFDsiS6WblEoU=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9417973/original/052162800_1797046549-WhatsApp_Image_2026-12-12_at_9.51.13_AM.jpeg",
+      "summary": "Berdasarkan Cek Kesehatan Gratis (CKG) kesehatan gigi jadi masalah terbanyak.",
+      "publishedAt": "Sat, 12 Dec 2026 06:22:48 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
     },
     {
       "title": "WHO Menetapkan Kerja Shift Malam Berkaitan dengan Risiko Kanker",
@@ -145,9 +183,7 @@
       "summary": "Stres, kurang tidur, kafein, hingga mata kering dikaitkan dengan kedutan kelopak mata. Dokter mata menjelaskan cara meredakannya.",
       "publishedAt": "Sat, 12 Dec 2026 04:33:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b",
-      "trending": true,
-      "trendRank": 2
+      "color": "#c0392b"
     },
     {
       "title": "Ablasi Jantung, Cara Dokter Memutus Sumber Gangguan Aritmia",
@@ -204,29 +240,11 @@
       "color": "#c0392b"
     },
     {
-      "title": "Dokter Jelaskan Makanan Sehat untuk Menjaga Tubuh Tetap Bugar - Halaman 3",
-      "url": "https://m.tribunnews.com/kesehatan/7923789/dokter-jelaskan-makanan-sehat-untuk-menjaga-tubuh-tetap-bugar?page=3",
-      "image": "https://asset.tribunnews.com/arvWEcCbDF5AJPldAK_ECms-dgg=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/pelatihan-budidaya-tanaman-sayuran.jpg",
-      "summary": "Dokter Filsuf Ahli Gizi Komunitas, dr. Tan Shot Yen, menjelaskan makanan sehat dan segar untuk menjaga tubuh tetap bugar. - Halaman 3",
-      "publishedAt": "Fri, 11 Dec 2026 10:00:00 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
-    },
-    {
       "title": "Subvarian Covid-19 PJ.2.1 Belum Ada di Indonesia, Ini Kata Kemenkes",
       "url": "https://health.kompas.com/read/26L11170000068/subvarian-covid-19-pj.2.1-belum-ada-di-indonesia-ini-kata-kemenkes",
       "image": "https://asset.kompas.com/crops/Jjos2NJoOj3SQNeY3Jw1ZuMTAAc=/0x0:0x0/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2021/05/21/60a749feb0c9b.jpg",
       "summary": "Kemenkes memastikan subvarian Covid-19 PJ.2.1 atau Perijove belum terdeteksi di Indonesia. Masyarakat diimbau tetap waspada.",
       "publishedAt": "Fri, 11 Dec 2026 10:00:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
-    },
-    {
-      "title": "Infeksi HPV Bisa Meningkatkan Risiko Kanker Tenggorokan",
-      "url": "https://health.kompas.com/read/26L11161400168/infeksi-hpv-bisa-meningkatkan-risiko-kanker-tenggorokan",
-      "image": "https://asset.kompas.com/crops/EkU_bTX78SBlKqBezEh77NQf7bU=/121x0:1000x586/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2021/05/24/60ab099402dd6.jpg",
-      "summary": "Infeksi HPV tidak hanya berkaitan dengan kanker serviks, tetapi juga dapat meningkatkan risiko kanker tenggorokan. \n\n",
-      "publishedAt": "Fri, 11 Dec 2026 09:14:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b"
     },
@@ -255,13 +273,13 @@
     {
       "title": "Kapasitas Separuh Puskesmas Terbatas Melayani Pasien BPJS",
       "url": "https://www.tempo.co/politik/pambatasan-rujukan-bpjs-kesehatan-kapasitas-puskesmas-2309323",
-      "image": null,
-      "summary": "Kapasitas Separuh Puskesmas Terbatas Melayani Pasien BPJS Tempo.co",
+      "image": "https://images-tm.tempo.co/all/2026/12/10/926332/926332_1200.jpg",
+      "summary": "Banyak puskesmas belum memenuhi standar minimum tenaga kesehatan. Apakah perlu membatasi rujukan pasien BPJS Kesehatan di puskesmas?",
       "publishedAt": "Fri, 11 Dec 2026 00:30:00 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50",
       "trending": true,
-      "trendRank": 10
+      "trendRank": 5
     },
     {
       "title": "Cerita Pasien BPJS Sulit Mendapat Rujukan Puskesmas",
@@ -272,16 +290,7 @@
       "source": "Tempo.co",
       "color": "#2c3e50",
       "trending": true,
-      "trendRank": 5
-    },
-    {
-      "title": "Sering Mengalami Cegukan Berkepanjangan? Kenali Persistent Hiccups - Halaman 2",
-      "url": "https://jogja.tribunnews.com/kesehatan/1230311/sering-mengalami-cegukan-berkepanjangan-kenali-persistent-hiccups?page=2",
-      "image": "https://asset.tribunnews.com/z1D3V2pUtRtqRED6k9D44GNnNrQ=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/gangguan.jpg",
-      "summary": "pernahkah mengalami cegukan yang tidak kunjung berhenti selama berjam-jam bahkan berhari-hari? - Halaman 2",
-      "publishedAt": "Thu, 10 Dec 2026 12:36:58 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
+      "trendRank": 10
     },
     {
       "title": "Real Madrid 'Hajar' Arsenal 4-2, Fisik Los Blancos Mode UCL Disorot",
@@ -327,15 +336,6 @@
       "publishedAt": "Thu, 10 Dec 2026 05:06:03 GMT",
       "source": "Detik Health",
       "color": "#e63a2e"
-    },
-    {
-      "title": "Wamendagri Minta Pemkot Tasikmalaya Perluas Cek Kesehatan Gratis",
-      "url": "https://berita.liputan6.com/regional/read/8351557/wamendagri-minta-pemkot-tasikmalaya-perluas-cek-kesehatan-gratis",
-      "image": "https://cdn1-production-images-kly.akamaized.net/dPwhyx27ZseiL3AdvH6cDT7ih4I=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9416149/original/005384300_1796825668-6d126cea-3c55-42b2-81a5-cc95ced6d890.jpg",
-      "summary": "Wamendagri meminta Pemkot Tasikmalaya memperluas program cek kesehatan gratis serta memperkuat penanganan tuberkulosis untuk tingkatkan kesadaran masyarakat.",
-      "publishedAt": "Wed, 09 Dec 2026 14:16:00 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
     },
     {
       "title": "Bisakah Fakultas Kedokteran Baru Menutup Kekurangan Dokter",
