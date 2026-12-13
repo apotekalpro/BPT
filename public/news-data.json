@@ -1,7 +1,34 @@
 {
-  "crawledAt": "2026-12-12T23:51:43.546Z",
+  "crawledAt": "2026-12-13T11:55:33.269Z",
   "count": 40,
   "articles": [
+    {
+      "title": "Infografis: Cek Kesehatan Gratis Cegah Penyakit Lebih Berat",
+      "url": "https://www.liputan6.com/news/read/8353512/infografis-cek-kesehatan-gratis-cegah-penyakit-lebih-berat",
+      "image": "https://cdn0-production-images-kly.akamaized.net/nsePrerxqOIgxeJOiPpg5a3ImOc=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9418476/original/025314900_1797149570-Community_Health_Checkup_Tent.jpg",
+      "summary": "CKG membantu mendeteksi masalah kesehatan sejak dini sekaligus membuka akses penanganan bagi masyarakat yang membutuhkan.",
+      "publishedAt": "Sun, 13 Dec 2026 08:14:18 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
+    },
+    {
+      "title": "CKG Deteksi Penyakit Dini, Tekan Beban JKN",
+      "url": "https://kesehatan.liputan6.com/info-sehat/read/8353386/ckg-deteksi-penyakit-dini-tekan-beban-jkn",
+      "image": "https://cdn0-production-images-kly.akamaized.net/AxoLwddWyODd1iSYYDBDurosJJ8=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9336916/original/066990400_1788218618-IMG_20260831_141943_691.jpg",
+      "summary": "Merasa sehat belum tentu bebas dari penyakit. Lewat Cek Kesehatan Gratis (CKG) penyakit bisa terdeteksi lebih dini.",
+      "publishedAt": "Sun, 13 Dec 2026 05:00:31 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
+    },
+    {
+      "title": "Penyebab Telinga Sering Tiba-tiba Berdengung, Lengkap dengan Cara Penanganannya",
+      "url": "https://www.tribunnews.com/kesehatan/7924350/penyebab-telinga-sering-tiba-tiba-berdengung-lengkap-dengan-cara-penanganannya",
+      "image": "https://asset.tribunnews.com/wR8jlJHRO5IUqQCs6RC68mjoOQE=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/Cek-Kesehatan-Gratis-di-SMPN-5-Bandung_20250805_092543.jpg",
+      "summary": "Telinga tiba-tiba berdengung, bisa jadi disebabkan berbagai faktor, mulai dari paparan suara keras hingga gangguan kesehatan, ini penjelasan dokter.",
+      "publishedAt": "Sun, 13 Dec 2026 04:29:00 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
+    },
     {
       "title": "Sering Lupa? Ini 8 Cara Menjaga Kesehatan Otak",
       "url": "https://kesehatan.liputan6.com/info-sehat/read/8353161/sering-lupa-ini-8-cara-menjaga-kesehatan-otak",
@@ -11,7 +38,7 @@
       "source": "Liputan6.com",
       "color": "#e67e22",
       "trending": true,
-      "trendRank": 3
+      "trendRank": 8
     },
     {
       "title": "CKG Buka Jalan Gen Z Hidup Lebih Sehat dan Peduli",
@@ -35,12 +62,14 @@
     },
     {
       "title": "Downgrade Gaya Hidup, 56,7 Persen Warga Tunda Berobat demi Hemat",
-      "url": "https://health.kompas.com/read/26L12194100468/downgrade-gaya-hidup-56-7-persen-warga-tunda-berobat-demi-hemat?source=wp_terkini",
+      "url": "https://health.kompas.com/read/26L12194100468/downgrade-gaya-hidup-56-7-persen-warga-tunda-berobat-demi-hemat",
       "image": "https://asset.kompas.com/crops/goJ4xmSTt5xuIKvQstJs_UtWjD8=/0x0:7269x4846/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/12/12/6b1c954a7b563.jpg",
       "summary": "Penghematan kelas menengah perkotaan kini menggerus pos medis, memicu risiko kesehatan akibat menunda pemeriksaan dan obat.",
       "publishedAt": "Sat, 12 Dec 2026 12:41:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b"
+      "color": "#c0392b",
+      "trending": true,
+      "trendRank": 7
     },
     {
       "title": "Mengajak Anak Liburan ke Alam Bebas, Dokter Jelaskan Cara Mengawasinya agar Tetap Aman - Halaman 4",
@@ -75,21 +104,12 @@
     },
     {
       "title": "Efek Downgrade Gaya Hidup, Pasien Kronis Nekat Potong Dosis Obat",
-      "url": "https://health.kompas.com/read/26L12143600268/efek-downgrade-gaya-hidup-pasien-kronis-nekat-potong-dosis-obat?source=wp_terkini",
+      "url": "https://health.kompas.com/read/26L12143600268/efek-downgrade-gaya-hidup-pasien-kronis-nekat-potong-dosis-obat",
       "image": "https://asset.kompas.com/crops/lIg96euqtNP7YB14liJzuO9a9qI=/0x0:5610x3740/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/07/13/6a54bd44eda0b.jpg",
       "summary": "Survei HCC mengungkap tren berhemat membuat sebagian masyarakat perkotaan menghentikan dosis obat secara mandiri.",
       "publishedAt": "Sat, 12 Dec 2026 07:36:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b"
-    },
-    {
-      "title": "Prabowo: Klinik Gigi Keliling Bakal Layani Masyarakat Desa",
-      "url": "https://kesehatan.liputan6.com/info-sehat/read/8353041/prabowo-klinik-gigi-keliling-bakal-layani-masyarakat-desa",
-      "image": "https://cdn1-production-images-kly.akamaized.net/smLRsdPEoIcLz4UFDsiS6WblEoU=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9417973/original/052162800_1797046549-WhatsApp_Image_2026-12-12_at_9.51.13_AM.jpeg",
-      "summary": "Berdasarkan Cek Kesehatan Gratis (CKG) kesehatan gigi jadi masalah terbanyak.",
-      "publishedAt": "Sat, 12 Dec 2026 06:22:48 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
     },
     {
       "title": "WHO Menetapkan Kerja Shift Malam Berkaitan dengan Risiko Kanker",
@@ -136,9 +156,7 @@
       "summary": "Kenali cara kerja ablasi jantung dalam mengatasi gangguan irama jantung, mulai dari pemeriksaan hingga teknologi yang digunakan",
       "publishedAt": "Sat, 12 Dec 2026 01:29:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b",
-      "trending": true,
-      "trendRank": 7
+      "color": "#c0392b"
     },
     {
       "title": "Bagaimana Layanan Medis Bertahan Setelah Kerusuhan Papua",
@@ -156,9 +174,7 @@
       "summary": "RS EMC Sentul hadirkan layanan limfoma terpadu dengan kolaborasi dokter spesialis dan dukungan psikologis.",
       "publishedAt": "Fri, 11 Dec 2026 23:00:00 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22",
-      "trending": true,
-      "trendRank": 8
+      "color": "#e67e22"
     },
     {
       "title": "Hemat Ekstrem, Warga Jabodetabek-Jabar Pilih Tunda Berobat",
@@ -188,15 +204,6 @@
       "color": "#c0392b"
     },
     {
-      "title": "Subvarian Covid-19 PJ.2.1 Belum Ada di Indonesia, Ini Kata Kemenkes",
-      "url": "https://health.kompas.com/read/26L11170000068/subvarian-covid-19-pj.2.1-belum-ada-di-indonesia-ini-kata-kemenkes",
-      "image": "https://asset.kompas.com/crops/Jjos2NJoOj3SQNeY3Jw1ZuMTAAc=/0x0:0x0/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2021/05/21/60a749feb0c9b.jpg",
-      "summary": "Kemenkes memastikan subvarian Covid-19 PJ.2.1 atau Perijove belum terdeteksi di Indonesia. Masyarakat diimbau tetap waspada.",
-      "publishedAt": "Fri, 11 Dec 2026 10:00:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
-    },
-    {
       "title": "Dokter Jelaskan Makanan Sehat untuk Menjaga Tubuh Tetap Bugar - Halaman 3",
       "url": "https://m.tribunnews.com/kesehatan/7923789/dokter-jelaskan-makanan-sehat-untuk-menjaga-tubuh-tetap-bugar?page=3",
       "image": "https://asset.tribunnews.com/arvWEcCbDF5AJPldAK_ECms-dgg=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/pelatihan-budidaya-tanaman-sayuran.jpg",
@@ -204,6 +211,15 @@
       "publishedAt": "Fri, 11 Dec 2026 10:00:00 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400"
+    },
+    {
+      "title": "Subvarian Covid-19 PJ.2.1 Belum Ada di Indonesia, Ini Kata Kemenkes",
+      "url": "https://health.kompas.com/read/26L11170000068/subvarian-covid-19-pj.2.1-belum-ada-di-indonesia-ini-kata-kemenkes",
+      "image": "https://asset.kompas.com/crops/Jjos2NJoOj3SQNeY3Jw1ZuMTAAc=/0x0:0x0/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2021/05/21/60a749feb0c9b.jpg",
+      "summary": "Kemenkes memastikan subvarian Covid-19 PJ.2.1 atau Perijove belum terdeteksi di Indonesia. Masyarakat diimbau tetap waspada.",
+      "publishedAt": "Fri, 11 Dec 2026 10:00:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b"
     },
     {
       "title": "Infeksi HPV Bisa Meningkatkan Risiko Kanker Tenggorokan",
@@ -232,7 +248,9 @@
       "summary": "Pada akhirnya, Sugiono menginginkan berbagai capaian pemerintah tersebut menghadirkan manfaat nyata yang dapat dirasakan langsung oleh masyarakat.",
       "publishedAt": "Fri, 11 Dec 2026 05:12:00 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22"
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 3
     },
     {
       "title": "Kapasitas Separuh Puskesmas Terbatas Melayani Pasien BPJS",
@@ -257,28 +275,10 @@
       "trendRank": 5
     },
     {
-      "title": "Eka Hospital Permata Hijau Buka Lowongan Kerja, dari Sales hingga Dokter",
-      "url": "https://www.liputan6.com/bisnis/read/8352058/eka-hospital-permata-hijau-buka-lowongan-kerja-dari-sales-hingga-dokter",
-      "image": "https://cdn0-production-images-kly.akamaized.net/eWV4fW3PkqCwHdnHNWvbQfvcXHc=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9417038/original/067663400_1796903401-1706003956-WhatsApp-Image-2024-01-23-at-13.19.05.jpeg",
-      "summary": "Eka Hospital Permata Hijau membuka lowongan kerja di bidang medis, keperawatan, farmasi, hingga sales. Simak posisi, syarat, dan cara mendaftarnya.",
-      "publishedAt": "Thu, 10 Dec 2026 23:02:38 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
-    },
-    {
-      "title": "Penyakit Kronis Ikut Mendorong Kenaikan Biaya Kesehatan Karyawan",
-      "url": "https://kesehatan.liputan6.com/info-sehat/read/8352087/penyakit-kronis-ikut-mendorong-kenaikan-biaya-kesehatan-karyawan",
-      "image": "https://cdn0-production-images-kly.akamaized.net/IHOqckFT4DQJJdhl3u9ev-JmNUs=/0x86:1600x987/1200x675/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4665617/original/086927100_1701140014-Ilustrasi_karyawan__bekerja__suasana_kantor.jpg",
-      "summary": "Penyakit kronis meningkatkan biaya kesehatan karyawan. Skrining dini penting untuk mengenali risiko penyakit.",
-      "publishedAt": "Thu, 10 Dec 2026 23:00:00 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
-    },
-    {
-      "title": "Sering Mengalami Cegukan Berkepanjangan? Kenali Persistent Hiccups",
-      "url": "https://jogja.tribunnews.com/kesehatan/1230311/sering-mengalami-cegukan-berkepanjangan-kenali-persistent-hiccups",
+      "title": "Sering Mengalami Cegukan Berkepanjangan? Kenali Persistent Hiccups - Halaman 2",
+      "url": "https://jogja.tribunnews.com/kesehatan/1230311/sering-mengalami-cegukan-berkepanjangan-kenali-persistent-hiccups?page=2",
       "image": "https://asset.tribunnews.com/z1D3V2pUtRtqRED6k9D44GNnNrQ=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/gangguan.jpg",
-      "summary": "pernahkah mengalami cegukan yang tidak kunjung berhenti selama berjam-jam bahkan berhari-hari?",
+      "summary": "pernahkah mengalami cegukan yang tidak kunjung berhenti selama berjam-jam bahkan berhari-hari? - Halaman 2",
       "publishedAt": "Thu, 10 Dec 2026 12:36:58 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400"
@@ -302,6 +302,15 @@
       "color": "#d35400"
     },
     {
+      "title": "Melipir Sejenak di Ruang Sela MRT Dukuh Atas, Bilik Tenang Pengusir Penat Keramaian",
+      "url": "https://health.detik.com/berita-detikhealth/d-8792017/melipir-sejenak-di-ruang-sela-mrt-dukuh-atas-bilik-tenang-pengusir-penat-keramaian",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/09/ruang-sela-tempat-penumpang-menepi-sejenak-dari-hiruk-pikuk-1796809250287_169.jpeg?w=360&amp;q=90",
+      "summary": "Ruang Sela di Stasiun MRT Dukuh Atas BNI menawarkan ketenangan di tengah keramaian. Fasilitas ini prioritas bagi penyandang disabilitas mental-neurodivergen.",
+      "publishedAt": "Thu, 10 Dec 2026 08:35:20 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
       "title": "BPOM Temukan Produk Ilegal Asal China Masuk RI Lewat Jalur Tak Resmi",
       "url": "https://health.detik.com/berita-detikhealth/d-8791628/bpom-temukan-produk-ilegal-asal-china-masuk-ri-lewat-jalur-tak-resmi",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/10/bpom-temukan-produk-ilegal-1796882981867_169.jpeg?w=360&amp;q=90",
@@ -320,22 +329,13 @@
       "color": "#e63a2e"
     },
     {
-      "title": "Ramai Warganet Keluhkan Gerah-Panas usai Hujan, Sampai Kapan Terjadi?",
-      "url": "https://health.detik.com/berita-detikhealth/d-8791418/ramai-warganet-keluhkan-gerah-panas-usai-hujan-sampai-kapan-terjadi",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2021/02/15/waspada-musim-hujan-masih-berlanjut-di-jakarta-8_169.jpeg?w=360&amp;q=90",
-      "summary": "Ramai warganet mengeluhkan panas hingga gerah setelah hujan. BMKG mengungkapkan pemicunya.",
-      "publishedAt": "Thu, 10 Dec 2026 04:09:09 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
-      "title": "Penyebab Kista Ovarium Bukan karena Salah Makan tetapi Faktor Genetik",
-      "url": "https://www.tribunnews.com/kesehatan/7923011/penyebab-kista-ovarium-bukan-karena-salah-makan-tetapi-faktor-genetik",
-      "image": "https://asset.tribunnews.com/-Q0SDwCxw2AV1orSpfx3rKrf47M=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/Kista-1-08122026.jpg",
-      "summary": "Selama ini, sebagian perempuan menganggap kista ovarium dapat muncul akibat mengonsumsi makanan tertentu.",
-      "publishedAt": "Thu, 10 Dec 2026 02:13:24 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
+      "title": "Wamendagri Minta Pemkot Tasikmalaya Perluas Cek Kesehatan Gratis",
+      "url": "https://berita.liputan6.com/regional/read/8351557/wamendagri-minta-pemkot-tasikmalaya-perluas-cek-kesehatan-gratis",
+      "image": "https://cdn1-production-images-kly.akamaized.net/dPwhyx27ZseiL3AdvH6cDT7ih4I=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9416149/original/005384300_1796825668-6d126cea-3c55-42b2-81a5-cc95ced6d890.jpg",
+      "summary": "Wamendagri meminta Pemkot Tasikmalaya memperluas program cek kesehatan gratis serta memperkuat penanganan tuberkulosis untuk tingkatkan kesadaran masyarakat.",
+      "publishedAt": "Wed, 09 Dec 2026 14:16:00 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
     },
     {
       "title": "Bisakah Fakultas Kedokteran Baru Menutup Kekurangan Dokter",
