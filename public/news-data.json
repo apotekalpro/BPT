@@ -1,10 +1,30 @@
 {
-  "crawledAt": "2026-12-13T18:53:34.035Z",
+  "crawledAt": "2026-12-13T23:37:02.258Z",
   "count": 40,
   "articles": [
     {
+      "title": "5 Rahasia Panjang Umur Orang Jepang, Ada 107 Ribu Penduduknya Berusia 100 Tahun",
+      "url": "https://health.detik.com/berita-detikhealth/d-8796775/5-rahasia-panjang-umur-orang-jepang-ada-107-ribu-penduduknya-berusia-100-tahun",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2023/02/13/1373791722_169.jpeg?w=360&amp;q=90",
+      "summary": "Jepang mencatat lebih dari 107 ribu centenarian. Rahasia umur panjang mereka terletak pada pola makan sehat, aktivitas fisik, dan tujuan hidup yang jelas.",
+      "publishedAt": "Mon, 14 Dec 2026 05:08:29 +0700",
+      "source": "Detik Health",
+      "color": "#e63a2e",
+      "trending": true,
+      "trendRank": 1
+    },
+    {
+      "title": "Bayi Tiba-Tiba Menolak Menyusu? Jangan Langsung Menganggapnya Bingung Puting - Halaman 2",
+      "url": "https://m.tribunnews.com/kesehatan/7924526/bayi-tiba-tiba-menolak-menyusu-jangan-langsung-menganggapnya-bingung-puting?page=2",
+      "image": "https://asset.tribunnews.com/PLf7Y6ZEMRWQwzRiQchvZF_43DU=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/Ilustrasi-Bayi-121.jpg",
+      "summary": "Konselor Laktasi Khusnul Khotimah S.TP. M.Gz. jelaskan penyebab bayi menolak menyusu, bukan bingung - Halaman 2",
+      "publishedAt": "Sun, 13 Dec 2026 20:15:27 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
+    },
+    {
       "title": "Risiko Filler Bawah Mata Menurut Dokter, Bisa Menyebabkan Benjolan",
-      "url": "https://health.kompas.com/read/26L13221715968/risiko-filler-bawah-mata-menurut-dokter-bisa-menyebabkan-benjolan",
+      "url": "https://health.kompas.com/read/26L13221715968/risiko-filler-bawah-mata-menurut-dokter-bisa-menyebabkan-benjolan?source=wp_terkini",
       "image": "https://asset.kompas.com/crops/3SfKu1pqw7b6PCvXTcSFXSG4Zkc=/48x30:1000x664/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2020/12/13/5fd5b30286f9e.jpg",
       "summary": "Filler bawah mata bisa bertahan lebih lama dari perkiraan dan berisiko menyebabkan pembengkakan hingga benjolan.",
       "publishedAt": "Sun, 13 Dec 2026 15:17:00 GMT",
@@ -12,6 +32,26 @@
       "color": "#c0392b",
       "trending": true,
       "trendRank": 2
+    },
+    {
+      "title": "Makin Banyak yang Suka Olahraga, Perlukah CFD Digelar Sabtu-Minggu?",
+      "url": "https://health.detik.com/kebugaran/d-8796121/makin-banyak-yang-suka-olahraga-perlukah-cfd-digelar-sabtu-minggu",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/09/06/abu-gunung-anak-krakatau-sampai-jakarta-warga-cfd-bundaran-hi-bermasker-1788665538801_169.jpeg?w=360&amp;q=90",
+      "summary": "Meningkatnya minat berolahraga tergambar dari makin seringnya Car Free Day (CFD) digelar. Melihat tren yang ada, perlukah CFD diadakan 2 hari, Sabtu-Minggu?",
+      "publishedAt": "Sun, 13 Dec 2026 20:09:22 +0700",
+      "source": "Detik Health",
+      "color": "#e63a2e",
+      "trending": true,
+      "trendRank": 6
+    },
+    {
+      "title": "Kantung Mata & Cekungan Muncul Bersamaan? Kenali Pendekatan Eye Longevity",
+      "url": "https://health.detik.com/berita-detikhealth/d-8796528/kantung-mata-cekungan-muncul-bersamaan-kenali-pendekatan-eye-longevity",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/13/dl-beauty-1797166960344_169.jpeg?w=360&amp;q=90",
+      "summary": "Wajah lelah tak selalu karena kurang tidur. Artikel ini membahas penyebab dan solusi untuk masalah area mata, termasuk pendekatan Eye Longevity dari DL Beauty.",
+      "publishedAt": "Sun, 13 Dec 2026 20:04:08 +0700",
+      "source": "Detik Health",
+      "color": "#e63a2e"
     },
     {
       "title": "Pekerja Shift Malam Perlu Waspada, WHO Temukan Kaitan dengan Kanker Usus hingga Prostat",
@@ -25,22 +65,51 @@
       "trendRank": 4
     },
     {
+      "title": "Kasus Mpox 'Cacar Monyet' Mendadak Melonjak Lagi di Singapura, Ada Apa?",
+      "url": "https://health.detik.com/berita-detikhealth/d-8796315/kasus-mpox-cacar-monyet-mendadak-melonjak-lagi-di-singapura-ada-apa",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2024/08/29/1414027823_169.jpeg?w=360&amp;q=90",
+      "summary": "Kasus cacar monyet di Singapura mencapai rekor tertinggi 76 kasus pada 2026. Otoritas menyebut penularan masih sporadis dan risiko rendah bagi masyarakat.",
+      "publishedAt": "Sun, 13 Dec 2026 16:23:37 +0700",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
       "title": "Infografis: Cek Kesehatan Gratis Cegah Penyakit Lebih Berat",
       "url": "https://www.liputan6.com/news/read/8353512/infografis-cek-kesehatan-gratis-cegah-penyakit-lebih-berat",
       "image": "https://cdn0-production-images-kly.akamaized.net/nsePrerxqOIgxeJOiPpg5a3ImOc=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9418476/original/025314900_1797149570-Community_Health_Checkup_Tent.jpg",
       "summary": "CKG membantu mendeteksi masalah kesehatan sejak dini sekaligus membuka akses penanganan bagi masyarakat yang membutuhkan.",
       "publishedAt": "Sun, 13 Dec 2026 08:14:18 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22"
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 3
     },
     {
-      "title": "Tips Menyimpan ASI untuk Ibu yang Bekerja, Dokter Ungkap Batas Waktunya",
-      "url": "https://www.tribunnews.com/kesehatan/7924394/tips-menyimpan-asi-untuk-ibu-yang-bekerja-dokter-ungkap-batas-waktunya",
-      "image": "https://asset.tribunnews.com/Xjaf77i0TpPZD-rvWS9d6NA7nwM=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/uung-victoria-finky-sosok-pendamping-ibu-menyusui_20211231_072613.jpg",
-      "summary": "dr Tan Shot Yen, membagikan tips menyimpan ASI perah (ASIP) bagi ibu pekerja yaitu 4 jam di suhu ruang, 4 hari di chiller, dan 4 bulan di freezer.",
-      "publishedAt": "Sun, 13 Dec 2026 07:21:00 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
+      "title": "Dibayangi Popularitas Hyrox-Padel, Lari Masih Akan Jadi Tren di 2027?",
+      "url": "https://health.detik.com/kebugaran/d-8796073/dibayangi-popularitas-hyrox-padel-lari-masih-akan-jadi-tren-di-2027",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2024/05/06/538877880_169.jpeg?w=360&amp;q=90",
+      "summary": "Olahraga lari semakin populer dan menjadi bagian dari gaya hidup di Indonesia. Fenomena ini terlihat dari semakin banyaknya komunitas lari maupun event terkait.",
+      "publishedAt": "Sun, 13 Dec 2026 14:34:02 +0700",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
+      "title": "Diungkap BPOM, 33 'Obat Herbal' Ilegal Ini Bisa Picu Stroke hingga Kerusakan Ginjal",
+      "url": "https://health.detik.com/berita-detikhealth/d-8796081/diungkap-bpom-33-obat-herbal-ilegal-ini-bisa-picu-stroke-hingga-kerusakan-ginjal",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2025/04/11/ilustrasi-pasien-1744358351515_169.jpeg?w=360&amp;q=90",
+      "summary": "Tampak menjanjikan, iklan-iklan obat herbal pelangsing maupun penambah stamina pria ini bisa berujung fatal. Merek apa saja?",
+      "publishedAt": "Sun, 13 Dec 2026 13:31:49 +0700",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
+      "title": "Paradoks Olahraga: Kurang Jadi Penyakit, Berlebihan Pun Nggak Sehat",
+      "url": "https://health.detik.com/kebugaran/d-8795955/paradoks-olahraga-kurang-jadi-penyakit-berlebihan-pun-nggak-sehat",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/09/05/614404018-1788627599305_169.jpeg?w=360&amp;q=90",
+      "summary": "Kurang olahraga merupakan faktor risiko penyakit mematikan seperti jantung dan stroke. Sebaliknya, banyak serangan jantung terjadi akibat olahraga berlebihan.",
+      "publishedAt": "Sun, 13 Dec 2026 12:49:52 +0700",
+      "source": "Detik Health",
+      "color": "#e63a2e"
     },
     {
       "title": "CKG Deteksi Penyakit Dini, Tekan Beban JKN",
@@ -61,15 +130,22 @@
       "color": "#d35400"
     },
     {
+      "title": "Tren Hyrox Diprediksi Berlanjut di 2027, Ini Pesan Dokter soal Jantung",
+      "url": "https://health.detik.com/kebugaran/d-8795869/tren-hyrox-diprediksi-berlanjut-di-2027-ini-pesan-dokter-soal-jantung",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2025/05/04/antusiasme-pengunjung-gbk-olahraga-hyrox-hingga-games-tradisional-1746346419996_169.jpeg?w=360&amp;q=90",
+      "summary": "Tren olahraga hybrid seperti HYROX diprediksi masih berlanjut di 2027. Dokter menyoroti manfaatnya, sekaligus mengingatkan risiko bagi jantung jika tak terukur.",
+      "publishedAt": "Sun, 13 Dec 2026 11:03:50 +0700",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
       "title": "Sering Lupa? Ini 8 Cara Menjaga Kesehatan Otak",
       "url": "https://kesehatan.liputan6.com/info-sehat/read/8353161/sering-lupa-ini-8-cara-menjaga-kesehatan-otak",
       "image": "https://cdn0-production-images-kly.akamaized.net/ifE05_UdvlccYDqANRsN4tu7oF4=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9303839/original/087307500_1784695413-centre-for-ageing-better-REIecbS8XQY-unsplash.jpg",
       "summary": "Menjaga kesehatan otak dapat dilakukan melalui kebiasaan sehari-hari seperti rutin berolahraga, tidur cukup, serta mengonsumsi makanan bergizi seimbang.",
       "publishedAt": "Sat, 12 Dec 2026 23:00:00 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22",
-      "trending": true,
-      "trendRank": 8
+      "color": "#e67e22"
     },
     {
       "title": "CKG Buka Jalan Gen Z Hidup Lebih Sehat dan Peduli",
@@ -110,17 +186,6 @@
       "color": "#d35400"
     },
     {
-      "title": "BPJS Kesehatan Bantah Isu Gagal Bayar di Balik Putusnya Kerja Sama 17 RS",
-      "url": "https://health.detik.com/berita-detikhealth/d-8795370/bpjs-kesehatan-bantah-isu-gagal-bayar-di-balik-putusnya-kerja-sama-17-rs",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2022/07/03/ilustrasi-bpjs-kesehatan_169.jpeg?w=360&amp;q=90",
-      "summary": "BPJS Kesehatan bantah isu gagal bayar terkait putusnya kerja sama 17 RS. Proses pembayaran klaim tetap berjalan, dengan penambahan mitra baru di JKN.",
-      "publishedAt": "Sat, 12 Dec 2026 11:01:19 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e",
-      "trending": true,
-      "trendRank": 6
-    },
-    {
       "title": "Empat Profesor Baru Angkat Inovasi Kesehatan hingga Teknologi Kecerdasan Artifisial",
       "url": "https://www.tribunnews.com/kesehatan/7924150/empat-profesor-baru-angkat-inovasi-kesehatan-hingga-teknologi-kecerdasan-artifisial",
       "image": "https://asset.tribunnews.com/0Aebt_6GJUk4KTsKTyvWj3hS1Qw=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/PENGUKUHAN-GELAR-PROFESOR.jpg",
@@ -159,15 +224,6 @@
       "color": "#c0392b"
     },
     {
-      "title": "Naik Transum Beneran Bisa Picu Stres, Dokter Jiwa Ungkap Tanda-tandanya",
-      "url": "https://health.detik.com/berita-detikhealth/d-8794538/naik-transum-beneran-bisa-picu-stres-dokter-jiwa-ungkap-tanda-tandanya",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/02/imbas-gapeka-penumpang-tumplek-blek-di-stasiun-tanah-abang-1796212453234_169.jpeg?w=360&amp;q=90",
-      "summary": "Stres di kalangan para pengguna transportasi publik bukan cuma isapan jempol. Commuting stress beneran nyata, dokter jiwa mengungkap tanda-tandanya.",
-      "publishedAt": "Sat, 12 Dec 2026 05:09:27 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
       "title": "Dorong Kualitas Makan Bergizi, BGN Apresiasi Digitalisasi Laboratorium Kesehatan di Makassar",
       "url": "https://www.liputan6.com/news/read/8351815/dorong-kualitas-makan-bergizi-bgn-apresiasi-digitalisasi-laboratorium-kesehatan-di-makassar",
       "image": "https://cdn0-production-images-kly.akamaized.net/5OVu9RTwiqrjFp-VHfwZOJKl0Hk=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9416478/original/019796300_1796878516-BGN_5.jpg",
@@ -204,6 +260,15 @@
       "color": "#2c3e50"
     },
     {
+      "title": "Apa Itu Asam Organik? Kandungan yang Membentuk Rasa Asam Buah Kedondong",
+      "url": "https://jogja.tribunnews.com/kesehatan/1230419/apa-itu-asam-organik-kandungan-yang-membentuk-rasa-asam-buah-kedondong",
+      "image": "https://asset.tribunnews.com/3MofiiuTa5aA_L2dgeFn-lzbGtg=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/Buah-Kedondong.jpg",
+      "summary": "Buah kedondong dikenal memiliki cita rasa asam yang khas dengan sedikit sentuhan manis dan menyegarkan.",
+      "publishedAt": "Fri, 11 Dec 2026 23:08:32 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
+    },
+    {
       "title": "Limfoma, Kanker yang Membutuhkan Kolaborasi Berbagai Dokter Spesialis",
       "url": "https://kesehatan.liputan6.com/info-sehat/read/8352898/limfoma-kanker-yang-membutuhkan-kolaborasi-berbagai-dokter-spesialis",
       "image": "https://cdn0-production-images-kly.akamaized.net/-W-u4rsyNY8LZVcrc0lHt9Wm4z4=/0x0:0x0/1200x675/filters:quality(75):strip_icc():format(jpeg):watermark(kly-media-production/assets/images/watermarks/liputan6/watermark-color-landscape-new.png,1100,20,0)/kly-media-production/medias/9417650/original/086352000_1796980705-20261210_151531.jpg",
@@ -213,19 +278,10 @@
       "color": "#e67e22"
     },
     {
-      "title": "Hemat Ekstrem, Warga Jabodetabek-Jabar Pilih Tunda Berobat",
-      "url": "https://health.detik.com/berita-detikhealth/d-8794392/hemat-ekstrem-warga-jabodetabek-jabar-pilih-tunda-berobat",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2025/01/15/ilustrasi-kamar-rumah-sakit_169.jpeg?w=360&amp;q=90",
-      "summary": "Tren 'downgrade lifestyle' di kelas menengah perkotaan berdampak pada kesehatan, dengan banyak yang menunda perawatan dan mengurangi konsumsi pangan bergizi.",
-      "publishedAt": "Fri, 11 Dec 2026 22:04:11 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
       "title": "Minuman Berenergi Bukan Obat Lelah untuk Pekerja Kantoran, Kenali Risiko Kelebihan Gula - Halaman 2",
-      "url": "https://m.tribunnews.com/kesehatan/7923958/minuman-berenergi-bukan-obat-lelah-untuk-pekerja-kantoran-kenali-risiko-kelebihan-gula?page=2",
-      "image": "https://asset.tribunnews.com/IBlfPlO7a5diCrA2U0TXkz0V0D0=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/NUTRISI-DAN-KESEHATAN-Foto-ilustrasi-minuman-jus-buah.jpg",
-      "summary": "Rasa lelah belum tentu butuh tambahan kalori, dokter ingatkan bijak konsumsi minuman energi. - Halaman 2",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWVZKS1RJaTRyR1dhUTFmaklLclJyRXl3LWtFR0MyVkcwMFNvSjRnbXhzcXVJWDI3aEYzeE51eGZCR2dacld4R0ZndnBOUDdlRFQwbDd6dzZTNDZFVk5OTl9EYmVOalhZbFlCQnhkb0tvTVlxYW0yS0R6djhwaFlUNnFJallGdEdlbVBaUk1BdWVGaDNDRU0tSGd5MktkcVRnb2ZtVzRucWdKMEZDVDQ1YkVDdExBX1FSaHRiR1NUNElic29JdmM1bENkczRidHMtdWc?oc=5",
+      "image": null,
+      "summary": "Minuman Berenergi Bukan Obat Lelah untuk Pekerja Kantoran, Kenali Risiko Kelebihan Gula - Halaman 2 Tribunnews.com",
       "publishedAt": "Fri, 11 Dec 2026 14:30:56 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400"
@@ -249,17 +305,6 @@
       "color": "#c0392b"
     },
     {
-      "title": "Curhat Wanita di Bogor Diabetes di Usia 30, Awalnya Tak Rasakan Gejala",
-      "url": "https://health.detik.com/berita-detikhealth/d-8793351/curhat-wanita-di-bogor-diabetes-di-usia-30-awalnya-tak-rasakan-gejala",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/11/wanita-di-bogor-didiagnosis-diabetes-di-usia-30-1796955934030_169.jpeg?w=360&amp;q=90",
-      "summary": "Seorang wanita di Bogor membagikan kisahnya yang terkena diabetes di usia 30 tahun. Ia mengaku awalnya tak merasakan gejala.",
-      "publishedAt": "Fri, 11 Dec 2026 06:03:29 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e",
-      "trending": true,
-      "trendRank": 1
-    },
-    {
       "title": "Cawapres Sugiono Pamer Capaian Pemerintah soal Kesehatan sampai MBG",
       "url": "https://berita.liputan6.com/politik/read/8352507/cawapres-sugiono-pamer-capaian-pemerintah-soal-kesehatan-sampai-mbg",
       "image": "https://cdn1-production-images-kly.akamaized.net/hXT9zSDFaTvFmJI7f9tq0tSMins=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9417322/original/012469800_1796960384-04628bb2-14ba-4d2f-8c22-9560a5e35b32.jpg",
@@ -268,13 +313,13 @@
       "source": "Liputan6.com",
       "color": "#e67e22",
       "trending": true,
-      "trendRank": 3
+      "trendRank": 8
     },
     {
       "title": "Kapasitas Separuh Puskesmas Terbatas Melayani Pasien BPJS",
       "url": "https://www.tempo.co/politik/pambatasan-rujukan-bpjs-kesehatan-kapasitas-puskesmas-2309323",
-      "image": "https://images-tm.tempo.co/all/2026/12/10/926332/926332_1200.jpg",
-      "summary": "Banyak puskesmas belum memenuhi standar minimum tenaga kesehatan. Apakah perlu membatasi rujukan pasien BPJS Kesehatan di puskesmas?",
+      "image": null,
+      "summary": "Kapasitas Separuh Puskesmas Terbatas Melayani Pasien BPJS Tempo.co",
       "publishedAt": "Fri, 11 Dec 2026 00:30:00 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50",
@@ -291,51 +336,6 @@
       "color": "#2c3e50",
       "trending": true,
       "trendRank": 10
-    },
-    {
-      "title": "Real Madrid 'Hajar' Arsenal 4-2, Fisik Los Blancos Mode UCL Disorot",
-      "url": "https://health.detik.com/berita-detikhealth/d-8792147/real-madrid-hajar-arsenal-4-2-fisik-los-blancos-mode-ucl-disorot",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/10/arsenal-vs-real-madridkylian-mbappereal-madridliga-championsmbappe-1796853145631_169.jpeg?w=360&amp;q=90",
-      "summary": "Arsenal kalah 2-4 dari Real Madrid di Liga Champions. Madrid tetap di puncak klasemen. Warganet menyoroti fisik pemain Madrid di mode UCL.",
-      "publishedAt": "Thu, 10 Dec 2026 10:05:00 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
-      "title": "Dari Aritmia hingga Sindrom Brugada, Pakar Jantung Bahas Penanganan Lewat Ablasi Kateter - Halaman 2",
-      "url": "https://m.tribunnews.com/kesehatan/7923238/dari-aritmia-hingga-sindrom-brugada-pakar-jantung-bahas-penanganan-lewat-ablasi-kateter?page=2",
-      "image": "https://asset.tribunnews.com/XQ-ca9TQU43yWBUodylY4LKamoU=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/dr-Muhammad-Yamin-1-10122026.jpg",
-      "summary": "Aritmia terjadi saat listrik jantung terganggu sehingga detak terlalu cepat, lambat, atau tak teratur dan berisiko henti jantung. - Halaman 2",
-      "publishedAt": "Thu, 10 Dec 2026 09:15:24 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
-    },
-    {
-      "title": "Melipir Sejenak di Ruang Sela MRT Dukuh Atas, Bilik Tenang Pengusir Penat Keramaian",
-      "url": "https://health.detik.com/berita-detikhealth/d-8792017/melipir-sejenak-di-ruang-sela-mrt-dukuh-atas-bilik-tenang-pengusir-penat-keramaian",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/09/ruang-sela-tempat-penumpang-menepi-sejenak-dari-hiruk-pikuk-1796809250287_169.jpeg?w=360&amp;q=90",
-      "summary": "Ruang Sela di Stasiun MRT Dukuh Atas BNI menawarkan ketenangan di tengah keramaian. Fasilitas ini prioritas bagi penyandang disabilitas mental-neurodivergen.",
-      "publishedAt": "Thu, 10 Dec 2026 08:35:20 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
-      "title": "BPOM Temukan Produk Ilegal Asal China Masuk RI Lewat Jalur Tak Resmi",
-      "url": "https://health.detik.com/berita-detikhealth/d-8791628/bpom-temukan-produk-ilegal-asal-china-masuk-ri-lewat-jalur-tak-resmi",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/10/bpom-temukan-produk-ilegal-1796882981867_169.jpeg?w=360&amp;q=90",
-      "summary": "BPOM temukan produk ilegal menjelang Nataru, termasuk obat dan pangan palsu. Distribusi dihentikan, dan penyelidikan lebih lanjut sedang dilakukan.",
-      "publishedAt": "Thu, 10 Dec 2026 06:02:13 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
-      "title": "BPOM Sidak 4 Gudang di Sunter, Temukan Produk Ilegal Senilai Rp 44 M",
-      "url": "https://health.detik.com/berita-detikhealth/d-8791503/bpom-sidak-4-gudang-di-sunter-temukan-produk-ilegal-senilai-rp-44-m",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/10/bpom-sidak-4-sediaan-farmasi-dan-pangan-olahan-ilegal-di-kawasan-sunter-jakarta-utara-1796879125334_169.jpeg?w=360&amp;q=90",
-      "summary": "BPOM dan BAIS TNI mengungkap empat gudang penyimpanan produk farmasi dan pangan ilegal di Jakarta, menemukan 664 item senilai Rp 44,19 miliar.",
-      "publishedAt": "Thu, 10 Dec 2026 05:06:03 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
     },
     {
       "title": "Bisakah Fakultas Kedokteran Baru Menutup Kekurangan Dokter",
@@ -357,7 +357,7 @@
     },
     {
       "title": "HKN ke-62, Zenal Abidin Dukung Peningkatan Pelayanan Kesehatan",
-      "url": "https://www.tempo.co/politik/-hkn-ke-62-zenal-abidin-dukung-peningkatan-pelayanan-kesehatan-2308777",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUUJQNmltVFRzcEU4TVhXTS16SVlhZ1MtajNHRno5Z2Utc1BDLWx2bHNUN3RiVHR3anFpYXM1VGd4Q0ktYWJZZWplR1Y5cWs4cThDOHZ2U0Yybnh6SDV6Uzh3RkJQOWVkOEF1QV9MMjA5b1k4bFpsam1BREkyVjQxNE1HUDN2LS1aZ2VCYWxzVW9nT19mS0FuN09kUEhVZVZJ?oc=5",
       "image": null,
       "summary": "HKN ke-62, Zenal Abidin Dukung Peningkatan Pelayanan Kesehatan Tempo.co",
       "publishedAt": "Tue, 08 Dec 2026 13:10:00 GMT",
