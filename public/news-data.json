@@ -1,21 +1,30 @@
 {
-  "crawledAt": "2026-12-14T12:43:05.253Z",
+  "crawledAt": "2026-12-14T20:30:21.050Z",
   "count": 40,
   "articles": [
     {
+      "title": "PGI Dorong Skrining Kanker Usus Besar Mulai Usia 45 Tahun, Ini Alasannya",
+      "url": "https://health.kompas.com/read/26L14200500968/pgi-dorong-skrining-kanker-usus-besar-mulai-usia-45-tahun-ini-alasannya?source=terkini_artikel",
+      "image": "https://asset.kompas.com/crops/lexvjXZub85eg3OzwYB3dmnvETg=/0x118:1000x785/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2025/04/24/680a08d70657b.jpg",
+      "summary": "PGI mendorong skrining kanker usus besar mulai usia 45 tahun. Kenali metode FIT untuk mendeteksi darah samar dalam feses sejak dini.",
+      "publishedAt": "Mon, 14 Dec 2026 13:05:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b",
+      "trending": true,
+      "trendRank": 7
+    },
+    {
       "title": "Konsumsi Obat Diet GLP-1 Tanpa Resep Dokter, Waspadai Gangguan Tiroid hingga Lambung",
-      "url": "https://health.kompas.com/read/26L14173200168/konsumsi-obat-diet-glp-1-tanpa-resep-dokter-waspadai-gangguan-tiroid-hingga-lambung",
+      "url": "https://health.kompas.com/read/26L14173200168/konsumsi-obat-diet-glp-1-tanpa-resep-dokter-waspadai-gangguan-tiroid-hingga-lambung?source=wp_terkini",
       "image": "https://asset.kompas.com/crops/iqSpUwbDSHeyojEDX3C6Zqg6jog=/0x43:1616x1120/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/08/29/6a92a4efb9da3.png",
       "summary": "Penggunaan obat injeksi GLP-1 tanpa pantauan dokter berisiko memicu gangguan tiroid, asam lambung, hingga bahaya bagi ibu menyusui.",
       "publishedAt": "Mon, 14 Dec 2026 10:32:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b",
-      "trending": true,
-      "trendRank": 2
+      "color": "#c0392b"
     },
     {
       "title": "Konsisten Jaga Keamanan Konsumen, Galon Le Minerale Jadi Galon Pilihan Alodokter",
-      "url": "https://health.kompas.com/read/26L14172926168/konsisten-jaga-keamanan-konsumen-galon-le-minerale-jadi-galon-pilihan-alodokter",
+      "url": "https://health.kompas.com/read/26L14172926168/konsisten-jaga-keamanan-konsumen-galon-le-minerale-jadi-galon-pilihan-alodokter?source=terkini_artikel",
       "image": "https://asset.kompas.com/crops/I_L7VWrYmKTY_mP0QIHOggVkFnc=/0x0:1200x800/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/12/14/6b1fc2f03f9be.jpg",
       "summary": "Le Minerale raih penghargaan Alodokter Choice karena menjaga kualitas air minum dan keamanan kemasan galon bagi konsumen.",
       "publishedAt": "Mon, 14 Dec 2026 10:29:00 GMT",
@@ -54,8 +63,8 @@
     {
       "title": "Kehamilan Berisiko di Jerman? Bisa Tetap Digaji Meski Tidak Bekerja",
       "url": "https://www.tempo.co/internasional/dw/kehamilan-berisiko-di-jerman-bisa-tetap-digaji-meski-tidak-bekerja-12726",
-      "image": "https://static.dw.com/image/79854995_607.jpg",
-      "summary": "Di Jerman,ibu hamil bisa mendapat surat larangan bekerja dengan tetap menerima gaji penuh demi melindungi kesehatan ibu dan janin apabila pekerjaan itu dinilai berisiko.",
+      "image": null,
+      "summary": "Kehamilan Berisiko di Jerman? Bisa Tetap Digaji Meski Tidak Bekerja Tempo.co",
       "publishedAt": "Mon, 14 Dec 2026 06:19:00 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50",
@@ -151,7 +160,7 @@
       "source": "Kompas.com",
       "color": "#c0392b",
       "trending": true,
-      "trendRank": 7
+      "trendRank": 2
     },
     {
       "title": "Bayi Tiba-Tiba Menolak Menyusu? Jangan Langsung Menganggapnya Bingung Puting - Halaman 2",
@@ -255,15 +264,6 @@
       "color": "#d35400"
     },
     {
-      "title": "Efek Downgrade Gaya Hidup, Pasien Kronis Nekat Potong Dosis Obat",
-      "url": "https://health.kompas.com/read/26L12143600268/efek-downgrade-gaya-hidup-pasien-kronis-nekat-potong-dosis-obat",
-      "image": "https://asset.kompas.com/crops/lIg96euqtNP7YB14liJzuO9a9qI=/0x0:5610x3740/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/07/13/6a54bd44eda0b.jpg",
-      "summary": "Survei HCC mengungkap tren berhemat membuat sebagian masyarakat perkotaan menghentikan dosis obat secara mandiri.",
-      "publishedAt": "Sat, 12 Dec 2026 07:36:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
-    },
-    {
       "title": "Naik Transum Beneran Bisa Picu Stres, Dokter Jiwa Ungkap Tanda-tandanya",
       "url": "https://health.detik.com/berita-detikhealth/d-8794538/naik-transum-beneran-bisa-picu-stres-dokter-jiwa-ungkap-tanda-tandanya",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/02/imbas-gapeka-penumpang-tumplek-blek-di-stasiun-tanah-abang-1796212453234_169.jpeg?w=360&amp;q=90",
@@ -324,7 +324,9 @@
       "summary": "Kapasitas Separuh Puskesmas Terbatas Melayani Pasien BPJS Tempo.co",
       "publishedAt": "Fri, 11 Dec 2026 00:30:00 GMT",
       "source": "Tempo.co",
-      "color": "#2c3e50"
+      "color": "#2c3e50",
+      "trending": true,
+      "trendRank": 10
     },
     {
       "title": "Cerita Pasien BPJS Sulit Mendapat Rujukan Puskesmas",
@@ -333,9 +335,7 @@
       "summary": "Cerita Pasien BPJS Sulit Mendapat Rujukan Puskesmas Tempo.co",
       "publishedAt": "Thu, 10 Dec 2026 23:45:00 GMT",
       "source": "Tempo.co",
-      "color": "#2c3e50",
-      "trending": true,
-      "trendRank": 10
+      "color": "#2c3e50"
     },
     {
       "title": "Cerita Pasien BPJS Kesehatan Sulit Dapat Rujukan Puskesmas",
@@ -365,20 +365,20 @@
       "color": "#2c3e50"
     },
     {
-      "title": "ChatGPT dituding terkait kematian manusia, para dokter peringatkan bahaya penggunaan AI",
-      "url": "https://www.tempo.co/internasional/bbc/chatgpt-dituding-terkait-kematian-manusia-para-dokter-peringatkan-bahaya-penggunaan-ai-12600",
-      "image": null,
-      "summary": "ChatGPT dituding terkait kematian manusia, para dokter peringatkan bahaya penggunaan AI Tempo.co",
-      "publishedAt": "Wed, 09 Dec 2026 01:21:00 GMT",
-      "source": "Tempo.co",
-      "color": "#2c3e50"
-    },
-    {
       "title": "Pemkab Klungkung Wajibkan Calon Pengantin Periksa Kesehatan Sebelum Menikah",
       "url": "https://www.tempo.co/politik/pemkab-klungkung-wajibkan-calon-pengantin-periksa-kesehatan-sebelum-menikah-2308810",
       "image": null,
       "summary": "Pemkab Klungkung Wajibkan Calon Pengantin Periksa Kesehatan Sebelum Menikah Tempo.co",
       "publishedAt": "Tue, 08 Dec 2026 14:40:00 GMT",
+      "source": "Tempo.co",
+      "color": "#2c3e50"
+    },
+    {
+      "title": "HKN ke-62, Zenal Abidin Dukung Peningkatan Pelayanan Kesehatan",
+      "url": "https://www.tempo.co/politik/-hkn-ke-62-zenal-abidin-dukung-peningkatan-pelayanan-kesehatan-2308777",
+      "image": null,
+      "summary": "HKN ke-62, Zenal Abidin Dukung Peningkatan Pelayanan Kesehatan Tempo.co",
+      "publishedAt": "Tue, 08 Dec 2026 13:10:00 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50"
     }
