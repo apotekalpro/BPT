@@ -1,5 +1,5 @@
 {
-  "crawledAt": "2026-12-15T18:34:17.892Z",
+  "crawledAt": "2026-12-16T00:04:57.618Z",
   "count": 40,
   "articles": [
     {
@@ -24,7 +24,7 @@
     },
     {
       "title": "Darah Keluar Lagi Setelah Menopause, Kapan Perlu Diperiksa?",
-      "url": "https://health.kompas.com/read/26L15174417568/darah-keluar-lagi-setelah-menopause-kapan-perlu-diperiksa",
+      "url": "https://health.kompas.com/read/26L15174417568/darah-keluar-lagi-setelah-menopause-kapan-perlu-diperiksa?source=wp_terkini",
       "image": "https://asset.kompas.com/crops/LTrzCmEuB3Qo0E6BC31UuvOuxEE=/110x0:1522x941/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/12/15/6b211772801c6.png",
       "summary": "Simak penjelasan dokter spesialis Mayapada Hospital Surabaya tentang penyebabnya, peran USG dan biopsi endometrium, hingga skrining berkala.",
       "publishedAt": "Tue, 15 Dec 2026 10:44:00 GMT",
@@ -82,7 +82,7 @@
     },
     {
       "title": "Tekan Angka Kematian Ibu dan Kanker Serviks, POGI Kembangkan Program Desa SPRIN",
-      "url": "https://health.kompas.com/read/26L15113419568/tekan-angka-kematian-ibu-dan-kanker-serviks-pogi-kembangkan-program-desa-sprin",
+      "url": "https://health.kompas.com/read/26L15113419568/tekan-angka-kematian-ibu-dan-kanker-serviks-pogi-kembangkan-program-desa-sprin?source=wp_terkini",
       "image": "https://asset.kompas.com/crops/bYwZ0TF5O7GDRexTLf17cm9-IM8=/331x359:2983x2126/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/12/15/6b20b39dc2ed0.jpg",
       "summary": "POGI bersama Kampung Ilmu dan PT Pegadaian menghadirkan Desa SPRIN sebagai upaya meningkatkan kesehatan perempuan.",
       "publishedAt": "Tue, 15 Dec 2026 04:34:00 GMT",
@@ -109,14 +109,12 @@
     },
     {
       "title": "Tidak Bisa Sendawa? Bisa Jadi Itu No-Burp Syndrome, Ini Gejalanya",
-      "url": "https://health.kompas.com/read/26L15092840668/tidak-bisa-sendawa-bisa-jadi-itu-no-burp-syndrome-ini-gejalanya",
+      "url": "https://health.kompas.com/read/26L15092840668/tidak-bisa-sendawa-bisa-jadi-itu-no-burp-syndrome-ini-gejalanya?source=terkini_artikel",
       "image": "https://asset.kompas.com/crops/ZkBHGQmVzG1E_-vHq40B8vKSyeM=/0x0:1496x998/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/07/23/6a61b518c92f1.jpg",
       "summary": "Pada penderita RCPD, otot kerongkongan tak membuka sehingga udara tak bisa keluar lewat sendawa. Dokter jelaskan gejala dan penanganannya.",
       "publishedAt": "Tue, 15 Dec 2026 02:28:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b",
-      "trending": true,
-      "trendRank": 7
+      "color": "#c0392b"
     },
     {
       "title": "Diet Cuma Makan Sayur-Buah Tak Selalu Sehat, Begini Alasannya",
@@ -143,7 +141,9 @@
       "summary": "Mengawali hari dengan kopi manis atau minuman berenergi ternyata bisa memicu penumpukan lemak di hati hingga meningkatkan risiko resistensi insulin.",
       "publishedAt": "Tue, 15 Dec 2026 01:32:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b"
+      "color": "#c0392b",
+      "trending": true,
+      "trendRank": 7
     },
     {
       "title": "Wanita 116 Tahun Ini Jadi Orang Tertua di Dunia, Apa Rahasia Panjang Umurnya?",
@@ -184,13 +184,31 @@
       "color": "#e63a2e"
     },
     {
-      "title": "PGI Dorong Skrining Kanker Usus Besar Mulai Usia 45 Tahun, Ini Alasannya",
-      "url": "https://health.kompas.com/read/26L14200500968/pgi-dorong-skrining-kanker-usus-besar-mulai-usia-45-tahun-ini-alasannya?source=terkini_artikel",
-      "image": "https://asset.kompas.com/crops/lexvjXZub85eg3OzwYB3dmnvETg=/0x118:1000x785/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2025/04/24/680a08d70657b.jpg",
-      "summary": "PGI mendorong skrining kanker usus besar mulai usia 45 tahun. Kenali metode FIT untuk mendeteksi darah samar dalam feses sejak dini.",
-      "publishedAt": "Mon, 14 Dec 2026 13:05:00 GMT",
+      "title": "Polisi Cek Ancaman Bom di RSUD Tarakan",
+      "url": "https://www.tempo.co/hukum/polisi-cek-ancaman-bom-di-rsud-tarakan-2310012",
+      "image": null,
+      "summary": "Polisi Cek Ancaman Bom di RSUD Tarakan Tempo.co",
+      "publishedAt": "Mon, 14 Dec 2026 10:50:00 GMT",
+      "source": "Tempo.co",
+      "color": "#2c3e50"
+    },
+    {
+      "title": "Konsumsi Obat Diet GLP-1 Tanpa Resep Dokter, Waspadai Gangguan Tiroid hingga Lambung",
+      "url": "https://health.kompas.com/read/26L14173200168/konsumsi-obat-diet-glp-1-tanpa-resep-dokter-waspadai-gangguan-tiroid-hingga-lambung",
+      "image": "https://asset.kompas.com/crops/iqSpUwbDSHeyojEDX3C6Zqg6jog=/0x43:1616x1120/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/08/29/6a92a4efb9da3.png",
+      "summary": "Penggunaan obat injeksi GLP-1 tanpa pantauan dokter berisiko memicu gangguan tiroid, asam lambung, hingga bahaya bagi ibu menyusui.",
+      "publishedAt": "Mon, 14 Dec 2026 10:32:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b"
+    },
+    {
+      "title": "Lebih Baik Vitamin C dari Buah atau Suplemen? Ini Penjelasan Dokter",
+      "url": "https://www.tribunnews.com/kesehatan/7924797/lebih-baik-vitamin-c-dari-buah-atau-suplemen-ini-penjelasan-dokter",
+      "image": "https://asset.tribunnews.com/fXTyRGgR-1Ys0W4Pp49kJ9vvg5o=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/buah-buahan-buah-naga-jambu.jpg",
+      "summary": "Dokter menyarankan pemenuhan vitamin C dari buah-buahan dibandingkan suplemen, kecuali jika terdapat kebutuhan khusus.",
+      "publishedAt": "Mon, 14 Dec 2026 08:58:00 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
     },
     {
       "title": "Hasto PDIP: Kesehatan Tak Boleh Dikomersialkan",
@@ -212,7 +230,7 @@
       "source": "Tempo.co",
       "color": "#2c3e50",
       "trending": true,
-      "trendRank": 5
+      "trendRank": 10
     },
     {
       "title": "Kenali Peran Sinbiotik dalam Mendukung Kesehatan dan Tumbuh Kembang Anak",
@@ -309,13 +327,13 @@
       "color": "#d35400"
     },
     {
-      "title": "Empat Profesor Baru Angkat Inovasi Kesehatan hingga Teknologi Kecerdasan Artifisial",
-      "url": "https://www.tribunnews.com/kesehatan/7924150/empat-profesor-baru-angkat-inovasi-kesehatan-hingga-teknologi-kecerdasan-artifisial",
-      "image": "https://asset.tribunnews.com/0Aebt_6GJUk4KTsKTyvWj3hS1Qw=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/PENGUKUHAN-GELAR-PROFESOR.jpg",
-      "summary": "Empat Guru Besar Unika Atma Jaya kukuhkan di Jakarta, memaparkan pengembangan teknologi kesehatan",
-      "publishedAt": "Sat, 12 Dec 2026 08:40:00 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
+      "title": "Sebentar Lagi Kandungan Obat akan Punya Standar Global",
+      "url": "https://www.tempo.co/gaya-hidup/sebentar-lagi-kandungan-obat-akan-punya-standar-global-2309291",
+      "image": null,
+      "summary": "Sebentar Lagi Kandungan Obat akan Punya Standar Global Tempo.co",
+      "publishedAt": "Sat, 12 Dec 2026 14:30:00 GMT",
+      "source": "Tempo.co",
+      "color": "#2c3e50"
     },
     {
       "title": "Bagaimana Layanan Medis Bertahan Setelah Kerusuhan Papua",
@@ -335,7 +353,7 @@
       "source": "Tempo.co",
       "color": "#2c3e50",
       "trending": true,
-      "trendRank": 10
+      "trendRank": 5
     },
     {
       "title": "Kapasitas Separuh Puskesmas Terbatas Melayani Pasien BPJS",
@@ -356,29 +374,11 @@
       "color": "#2c3e50"
     },
     {
-      "title": "Cerita Pasien BPJS Kesehatan Sulit Dapat Rujukan Puskesmas",
-      "url": "https://www.tempo.co/politik/pasien-bpjs-kesehatan-sulit-dapat-rujukan-puskesmas-2309322",
-      "image": null,
-      "summary": "Cerita Pasien BPJS Kesehatan Sulit Dapat Rujukan Puskesmas Tempo.co",
-      "publishedAt": "Thu, 10 Dec 2026 23:45:00 GMT",
-      "source": "Tempo.co",
-      "color": "#2c3e50"
-    },
-    {
       "title": "Bisakah Fakultas Kedokteran Baru Menutup Kekurangan Dokter",
       "url": "https://www.tempo.co/politik/fakultas-kedokteran-baru-kekurangan-dokter-2308855",
       "image": null,
       "summary": "Bisakah Fakultas Kedokteran Baru Menutup Kekurangan Dokter Tempo.co",
       "publishedAt": "Wed, 09 Dec 2026 07:00:00 GMT",
-      "source": "Tempo.co",
-      "color": "#2c3e50"
-    },
-    {
-      "title": "ChatGPT dituding terkait kematian manusia, para dokter peringatkan bahaya penggunaan AI",
-      "url": "https://www.tempo.co/internasional/bbc/chatgpt-dituding-terkait-kematian-manusia-para-dokter-peringatkan-bahaya-penggunaan-ai-12600",
-      "image": null,
-      "summary": "ChatGPT dituding terkait kematian manusia, para dokter peringatkan bahaya penggunaan AI Tempo.co",
-      "publishedAt": "Wed, 09 Dec 2026 01:21:00 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50"
     }
