@@ -1,7 +1,67 @@
 {
-  "crawledAt": "2026-12-16T00:04:57.618Z",
+  "crawledAt": "2026-12-16T03:34:43.637Z",
   "count": 40,
   "articles": [
+    {
+      "title": "Punya Psoriasis? Gusi Berdarah Sebaiknya Jangan Disepelekan",
+      "url": "https://health.kompas.com/read/26L16093600368/punya-psoriasis-gusi-berdarah-sebaiknya-jangan-disepelekan",
+      "image": "https://asset.kompas.com/crops/_z_1wfSW8U11TiW3dhKdiyDu5tk=/183x65:1220x756/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/12/15/6b20f8df12db8.jpg",
+      "summary": "Dokter menjelaskan hubungan psoriasis dengan penyakit gusi serta cara menjaga kesehatan gigi dan mulut bagi penderitanya.",
+      "publishedAt": "Wed, 16 Dec 2026 02:36:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b",
+      "trending": true,
+      "trendRank": 7
+    },
+    {
+      "title": "Mengenal Operasi Bypass Otak, Apa Manfaat dan Siapa yang Membutuhkannya?",
+      "url": "https://www.tribunnews.com/kesehatan/7925558/kebutuhan-registri-pasien-bypass-otak-disusun-oleh-rs-pon",
+      "image": "https://asset.tribunnews.com/2emIQRl1modp8dZZxcQg9hqiZhA=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/bypas-otak.jpg",
+      "summary": "Kemenkes targetkan 18 provinsi untuk STA-MCA bypass 2027, perluas layanan stroke di Indonesia",
+      "publishedAt": "Wed, 16 Dec 2026 02:33:08 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
+    },
+    {
+      "title": "Zona Biru di Kosta Rika Mulai Kehilangan Keunggulan Umur Panjang, Kenapa?",
+      "url": "https://health.detik.com/berita-detikhealth/d-8799676/zona-biru-di-kosta-rika-mulai-kehilangan-keunggulan-umur-panjang-kenapa",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/07/10/lansia-olahraga-1783700926205_169.jpeg?w=360&amp;q=90",
+      "summary": "Semenanjung Nicoya di Kosta Rika, dikenal sebagai Blue Zone, kini menghadapi peningkatan penyakit metabolik yang mengancam harapan hidup penduduknya.",
+      "publishedAt": "Wed, 16 Dec 2026 00:05:34 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
+      "title": "Tak Hanya Efektif Padamkan Api, Singkong Juga Punya Sederet Manfaat Kesehatan",
+      "url": "https://health.detik.com/berita-detikhealth/d-8799675/tak-hanya-efektif-padamkan-api-singkong-juga-punya-sederet-manfaat-kesehatan",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2024/12/24/ilustrasi-makan-singkong-1_169.jpeg?w=360&amp;q=90",
+      "summary": "BRIN mengungkapkan bahwa campuran tepung singkong dan Ammonium PolyPhosphate efektif memadamkan kebakaran. Singkong juga bermanfaat untuk kesehatan.",
+      "publishedAt": "Tue, 15 Dec 2026 23:05:28 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e",
+      "trending": true,
+      "trendRank": 6
+    },
+    {
+      "title": "Peru Darurat Dengue, Pasien Jalani Perawatan di Rumah Sakit",
+      "url": "https://health.detik.com/fotohealth/d-8798717/peru-darurat-dengue-pasien-jalani-perawatan-di-rumah-sakit",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/15/peru-darurat-dengue-pasien-jalani-perawatan-di-rumah-sakit-1797308154684.jpeg?w=360&amp;q=90",
+      "summary": "Tenaga medis merawat pasien DBD di Rumah Sakit Canta Callao, Lima, Peru, di tengah lonjakan kasus yang memicu status darurat kesehatan nasional.",
+      "publishedAt": "Tue, 15 Dec 2026 23:00:08 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e",
+      "trending": true,
+      "trendRank": 1
+    },
+    {
+      "title": "5 Tanda Ginjal Sehat yang Wajib Dikenali, Bukan Hanya Tubuh Bugar",
+      "url": "https://health.detik.com/berita-detikhealth/d-8799672/5-tanda-ginjal-sehat-yang-wajib-dikenali-bukan-hanya-tubuh-bugar",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2025/06/25/ilustrasi-ginjal-1750844524619_169.jpeg?w=360&amp;q=90",
+      "summary": "Kenali lima tanda fungsi ginjal yang baik, yaitu tubuh bugar, bebas kram, tanpa pembengkakan, pola buang air kecil normal, dan kulit sehat.",
+      "publishedAt": "Tue, 15 Dec 2026 22:05:19 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
     {
       "title": "Kronologi Dokter Keluarkan Cacing 4 Meter dari Perut Wanita, Berawal dari Keluhan Ini",
       "url": "https://health.detik.com/true-story/d-8799666/kronologi-dokter-keluarkan-cacing-4-meter-dari-perut-wanita-berawal-dari-keluhan-ini",
@@ -9,9 +69,7 @@
       "summary": "Seorang perempuan di China mengeluarkan cacing pita sepanjang 4 meter setelah 9 bulan mengalami infeksi. Ini disebabkan kebiasaan makan daging sapi mentah.",
       "publishedAt": "Tue, 15 Dec 2026 13:05:52 GMT",
       "source": "Detik Health",
-      "color": "#e63a2e",
-      "trending": true,
-      "trendRank": 1
+      "color": "#e63a2e"
     },
     {
       "title": "CKG Buka Peluang Peningkatan Kualitas Layanan Kesehatan Gigi Indonesia",
@@ -58,9 +116,7 @@
       "summary": "BPOM melakukan sidak di AEON Emporium Pluit menjelang Nataru. Semua 36 sampel pangan negatif bahan berbahaya, namun ada kue basah yang tidak sesuai regulasi.",
       "publishedAt": "Tue, 15 Dec 2026 10:02:36 GMT",
       "source": "Detik Health",
-      "color": "#e63a2e",
-      "trending": true,
-      "trendRank": 6
+      "color": "#e63a2e"
     },
     {
       "title": "Dokter Ungkap Pengobatan GERD, Biar Tidak Bolak-balik Kambuh",
@@ -100,7 +156,7 @@
     },
     {
       "title": "4 Makanan dan Minuman yang Perlu Dibatasi Saat Minum Obat Ginjal",
-      "url": "https://health.kompas.com/read/26L15093500368/4-makanan-dan-minuman-yang-perlu-dibatasi-saat-minum-obat-ginjal",
+      "url": "https://health.kompas.com/read/26L15093500368/4-makanan-dan-minuman-yang-perlu-dibatasi-saat-minum-obat-ginjal?source=wp_terkini",
       "image": "https://asset.kompas.com/crops/NKwnPRurMl1C2ih9anEhbCT-Dug=/0x245:1000x912/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2025/05/03/6815c71b808b2.jpg",
       "summary": "Sejumlah makanan dan minuman dapat berinteraksi dengan obat ginjal, mulai dari soda berwarna gelap hingga alkohol.",
       "publishedAt": "Tue, 15 Dec 2026 02:35:00 GMT",
@@ -117,19 +173,10 @@
       "color": "#c0392b"
     },
     {
-      "title": "Diet Cuma Makan Sayur-Buah Tak Selalu Sehat, Begini Alasannya",
-      "url": "https://health.detik.com/diet/d-8798531/diet-cuma-makan-sayur-buah-tak-selalu-sehat-begini-alasannya",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/09/08/1267099282-1788848055574_169.jpeg?w=360&amp;q=90",
-      "summary": "Mengandalkan sayur dan buah untuk diet ternyata bisa berisiko. Dokter gizi menekankan pentingnya pola makan seimbang untuk memenuhi kebutuhan nutrisi.",
-      "publishedAt": "Tue, 15 Dec 2026 02:06:05 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
       "title": "Cara Mengatasi Tanaman Cabai yang Terkena Penyakit Layu",
-      "url": "https://www.liputan6.com/hot/read/8354112/cara-mengatasi-tanaman-cabai-yang-terkena-penyakit-layu",
-      "image": "https://cdn0-production-images-kly.akamaized.net/rHsbX4ub93tvL5ZZowDDrM2HPqc=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9419156/original/074386800_1797242829-cabai_layu.jpeg",
-      "summary": "Kenali penyebab, gejala, dan cara mengatasi tanaman cabai yang terkena penyakit layu Fusarium agar serangan tidak menyebar ke tanaman lain.",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTDJZY0wyOGdHTXFDQ2JTRjZwYWhkTU5iR3dVT2IxYkJzZ0FHR3NucHlYYzVKNDd6dGIyREpMcE5rcGZJc1pTY2ZSQkhqUXZ0UGtvd2N4bzZMRURmVDVqOGRZdndQb3J4MjlqcGdtTzBvTEJqSmJPcGtxTDUza2FQblNiS2dNMG1jOUl2SHlSRXpxQVpsM3JqMWdrNXhHZw?oc=5",
+      "image": null,
+      "summary": "Cara Mengatasi Tanaman Cabai yang Terkena Penyakit Layu Liputan6.com",
       "publishedAt": "Tue, 15 Dec 2026 02:00:00 GMT",
       "source": "Liputan6.com",
       "color": "#e67e22"
@@ -141,9 +188,7 @@
       "summary": "Mengawali hari dengan kopi manis atau minuman berenergi ternyata bisa memicu penumpukan lemak di hati hingga meningkatkan risiko resistensi insulin.",
       "publishedAt": "Tue, 15 Dec 2026 01:32:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b",
-      "trending": true,
-      "trendRank": 7
+      "color": "#c0392b"
     },
     {
       "title": "Wanita 116 Tahun Ini Jadi Orang Tertua di Dunia, Apa Rahasia Panjang Umurnya?",
@@ -175,15 +220,6 @@
       "trendRank": 8
     },
     {
-      "title": "Tren Minum Magnesium Biar Gampang Tidur, Memangnya Ngaruh? Ini Kata Dokter",
-      "url": "https://health.detik.com/diet/d-8797754/tren-minum-magnesium-biar-gampang-tidur-memangnya-ngaruh-ini-kata-dokter",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2022/02/10/ilustrasi-vitamin-1_169.jpeg?w=360&amp;q=90",
-      "summary": "Tren mengonsumsi magnesium dianggap bisa membantu tidur malam lebih nyenyak. Benarkah begitu? Dokter gizi menjelaskan manfaat di baliknya.",
-      "publishedAt": "Mon, 14 Dec 2026 22:05:40 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
       "title": "Polisi Cek Ancaman Bom di RSUD Tarakan",
       "url": "https://www.tempo.co/hukum/polisi-cek-ancaman-bom-di-rsud-tarakan-2310012",
       "image": null,
@@ -191,24 +227,6 @@
       "publishedAt": "Mon, 14 Dec 2026 10:50:00 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50"
-    },
-    {
-      "title": "Konsumsi Obat Diet GLP-1 Tanpa Resep Dokter, Waspadai Gangguan Tiroid hingga Lambung",
-      "url": "https://health.kompas.com/read/26L14173200168/konsumsi-obat-diet-glp-1-tanpa-resep-dokter-waspadai-gangguan-tiroid-hingga-lambung",
-      "image": "https://asset.kompas.com/crops/iqSpUwbDSHeyojEDX3C6Zqg6jog=/0x43:1616x1120/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/08/29/6a92a4efb9da3.png",
-      "summary": "Penggunaan obat injeksi GLP-1 tanpa pantauan dokter berisiko memicu gangguan tiroid, asam lambung, hingga bahaya bagi ibu menyusui.",
-      "publishedAt": "Mon, 14 Dec 2026 10:32:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
-    },
-    {
-      "title": "Lebih Baik Vitamin C dari Buah atau Suplemen? Ini Penjelasan Dokter",
-      "url": "https://www.tribunnews.com/kesehatan/7924797/lebih-baik-vitamin-c-dari-buah-atau-suplemen-ini-penjelasan-dokter",
-      "image": "https://asset.tribunnews.com/fXTyRGgR-1Ys0W4Pp49kJ9vvg5o=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/buah-buahan-buah-naga-jambu.jpg",
-      "summary": "Dokter menyarankan pemenuhan vitamin C dari buah-buahan dibandingkan suplemen, kecuali jika terdapat kebutuhan khusus.",
-      "publishedAt": "Mon, 14 Dec 2026 08:58:00 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
     },
     {
       "title": "Hasto PDIP: Kesehatan Tak Boleh Dikomersialkan",
@@ -230,7 +248,7 @@
       "source": "Tempo.co",
       "color": "#2c3e50",
       "trending": true,
-      "trendRank": 10
+      "trendRank": 5
     },
     {
       "title": "Kenali Peran Sinbiotik dalam Mendukung Kesehatan dan Tumbuh Kembang Anak",
@@ -242,15 +260,6 @@
       "color": "#e67e22"
     },
     {
-      "title": "Jakarta Masuk 20 Besar Kota Paling Ramah Pejalan Kaki 2026, Kalahkan Berlin-Amsterdam",
-      "url": "https://health.detik.com/berita-detikhealth/d-8797074/jakarta-masuk-20-besar-kota-paling-ramah-pejalan-kaki-2026-kalahkan-berlin-amsterdam",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2016/08/08/8b97280e-e4bf-4f4c-9855-f0a658e83bb5_169.jpg?w=360&amp;q=90",
-      "summary": "Jakarta masuk 100 kota paling ramah pejalan kaki di dunia 2026, peringkat 20 global dengan skor 91. Bagaimana upaya pemerintah untuk meningkatkan fasilitasnya?",
-      "publishedAt": "Mon, 14 Dec 2026 04:10:08 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
       "title": "Benarkah Buka Puasa Harus dengan Makanan Manis? Dokter Ungkap Penjelasannya - Halaman 2",
       "url": "https://m.tribunnews.com/kesehatan/7924613/benarkah-buka-puasa-harus-dengan-makanan-manis-dokter-ungkap-penjelasannya?page=2",
       "image": "https://asset.tribunnews.com/ox3brvVxfIUZVAFCv8tVFbolCJY=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/makanan-manis_1.jpg",
@@ -260,15 +269,6 @@
       "color": "#d35400",
       "trending": true,
       "trendRank": 4
-    },
-    {
-      "title": "RI Peringkat 2 Dunia Kematian akibat DBD, Puncak Kasus Diprediksi Januari 2027",
-      "url": "https://health.detik.com/berita-detikhealth/d-8796971/ri-peringkat-2-dunia-kematian-akibat-dbd-puncak-kasus-diprediksi-januari-2027",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/04/ilustrasi-nyamuk-aedes-aegypti-penyebab-dbd-1793764645564_169.jpeg?w=360&amp;q=90",
-      "summary": "Indonesia menduduki peringkat ke-2 dunia dalam kematian akibat DBD, dengan puncak kasus diprediksi Januari 2027. Pencegahan dan penanganan cepat sangat penting.",
-      "publishedAt": "Mon, 14 Dec 2026 03:06:36 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
     },
     {
       "title": "Hidung Mendadak Berdarah Tanpa Cedera, Ini Penjelasan Medisnya",
@@ -353,7 +353,7 @@
       "source": "Tempo.co",
       "color": "#2c3e50",
       "trending": true,
-      "trendRank": 5
+      "trendRank": 10
     },
     {
       "title": "Kapasitas Separuh Puskesmas Terbatas Melayani Pasien BPJS",
