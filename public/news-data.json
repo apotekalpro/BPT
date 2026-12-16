@@ -1,5 +1,5 @@
 {
-  "crawledAt": "2026-12-16T15:09:00.356Z",
+  "crawledAt": "2026-12-16T18:45:54.440Z",
   "count": 40,
   "articles": [
     {
@@ -8,17 +8,6 @@
       "image": "https://cdn0-production-images-kly.akamaized.net/7g4C7rYEgn_jR0j5bjEF_NVM6sg=/0x381:3181x2174/1200x675/filters:quality(75):strip_icc():format(jpeg):watermark(kly-media-production/assets/images/watermarks/liputan6/watermark-color-landscape-new.png,1100,20,0)/kly-media-production/medias/9420633/original/090472500_1797409551-20261216_104835.jpg",
       "summary": "Kenali 4 penyakit retina mata yang bisa mengancam penglihatan, mulai dari AMD hingga ablasio retina.",
       "publishedAt": "Wed, 16 Dec 2026 12:00:00 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22",
-      "trending": true,
-      "trendRank": 3
-    },
-    {
-      "title": "Rio Dewanto Terbawa Karakter Dokter Daffa di Sinetron Cahaya Bidadari, Jadi Soft Spoken",
-      "url": "https://www.liputan6.com/showbiz/read/8355334/rio-dewanto-terbawa-karakter-dokter-daffa-di-sinetron-cahaya-bidadari-jadi-soft-spoken",
-      "image": "https://cdn1-production-images-kly.akamaized.net/sTXlrF5CD73xdFUrUN3yLptWGkE=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9420721/original/016683100_1797412841-Screenshot_2026-12-16_161533.jpg",
-      "summary": "Rio Dewanto pelajari terminologi kedokteran dalam waktu yang terbatas.",
-      "publishedAt": "Wed, 16 Dec 2026 11:24:34 GMT",
       "source": "Liputan6.com",
       "color": "#e67e22"
     },
@@ -34,10 +23,10 @@
       "trendRank": 2
     },
     {
-      "title": "UKRIDA Primaya Hospital Gelar Seminar Mencegah Diabetes",
-      "url": "https://www.tempo.co/info-tempo/ukrida-primaya-hospital-gelar-seminar-mencegah-diabetes-2310414",
+      "title": "UKRIDA Primaya Hospital Gelar Seminar Pencegahan Diabetes",
+      "url": "https://www.tempo.co/info-tempo/ukrida-primaya-hospital-gelar-seminar-pencegahan-diabetes-2310414",
       "image": null,
-      "summary": "UKRIDA Primaya Hospital Gelar Seminar Mencegah Diabetes Tempo.co",
+      "summary": "UKRIDA Primaya Hospital Gelar Seminar Pencegahan Diabetes Tempo.co",
       "publishedAt": "Wed, 16 Dec 2026 09:20:00 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50",
@@ -60,7 +49,9 @@
       "summary": "Siloam Heart Hospital menggandeng perajin batik lokal asal Depok demi menghadirkan perawatan nyaman dalam wisata medis 2027.",
       "publishedAt": "Wed, 16 Dec 2026 06:39:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b"
+      "color": "#c0392b",
+      "trending": true,
+      "trendRank": 7
     },
     {
       "title": "Tips Penting untuk Mempersiapkan MPASI Pertama Kali untuk Bayi, Ini Penjelasan dari Ahli Gizi",
@@ -70,6 +61,15 @@
       "publishedAt": "Wed, 16 Dec 2026 05:35:00 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400"
+    },
+    {
+      "title": "Usia di Atas 40, Cek Jantung Sebelum Liburan dengan Aktivitas Berat",
+      "url": "https://kesehatan.liputan6.com/info-sehat/read/8354865/usia-di-atas-40-cek-jantung-sebelum-liburan-dengan-aktivitas-berat",
+      "image": "https://cdn0-production-images-kly.akamaized.net/K0s6tVkaPqfigkRgE6kPws5Ius4=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9369452/original/099539100_1791524014-anete-lusina-rFKBUwLg_WQ-unsplash.jpg",
+      "summary": "Kelompok usia 40 atau berat badan berlebih, harus periksa kesehatan jantung sebelum berlibur dengan kegiatan fisik yang berat.",
+      "publishedAt": "Wed, 16 Dec 2026 05:00:00 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
     },
     {
       "title": "Penjelasan Ilmiah Mengapa Kena Spoiler Film Avengers: Doomsday Bisa Bikin Emosi",
@@ -94,24 +94,13 @@
       "trendRank": 10
     },
     {
-      "title": "Kebiasaan Minum di Pagi Hari Ini Bisa Picu Masalah di Organ Hati",
-      "url": "https://health.detik.com/berita-detikhealth/d-8800142/kebiasaan-minum-di-pagi-hari-ini-bisa-picu-masalah-di-organ-hati",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2025/09/05/ilustrasi-minuman-manis-detikhealth-1757059634429_169.jpeg?w=360&amp;q=90",
-      "summary": "Kebiasaan minum manis di pagi hari dapat picu masalah hati. Asupan gula berlebih berisiko menyebabkan penumpukan lemak, resistensi insulin, dan kanker hati.",
-      "publishedAt": "Wed, 16 Dec 2026 03:05:01 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
       "title": "Punya Psoriasis? Gusi Berdarah Sebaiknya Jangan Disepelekan",
       "url": "https://health.kompas.com/read/26L16093600368/punya-psoriasis-gusi-berdarah-sebaiknya-jangan-disepelekan",
       "image": "https://asset.kompas.com/crops/_z_1wfSW8U11TiW3dhKdiyDu5tk=/183x65:1220x756/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/12/15/6b20f8df12db8.jpg",
       "summary": "Dokter menjelaskan hubungan psoriasis dengan penyakit gusi serta cara menjaga kesehatan gigi dan mulut bagi penderitanya.",
       "publishedAt": "Wed, 16 Dec 2026 02:36:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b",
-      "trending": true,
-      "trendRank": 7
+      "color": "#c0392b"
     },
     {
       "title": "Mengenal Operasi Bypass Otak, Apa Manfaat dan Siapa yang Membutuhkannya?",
@@ -161,6 +150,17 @@
       "trendRank": 1
     },
     {
+      "title": "Ahli di Sidang MK: Risiko Penyakit Tak Bisa Dikaitkan dengan Satu Faktor",
+      "url": "https://berita.liputan6.com/peristiwa/read/8355584/ahli-di-sidang-mk-risiko-penyakit-tak-bisa-dikaitkan-dengan-satu-faktor",
+      "image": "https://cdn1-production-images-kly.akamaized.net/SjQIyyiAIXZoY5mTA9KZYz2ARSM=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/2992830/original/020508800_1576041384-IMG_2172.jpg",
+      "summary": "Risiko penyakit bersifat multifaktorial serta perbedaan paparan karbon monoksida pada pengguna rokok elektronik dan rokok konvensional.",
+      "publishedAt": "Tue, 15 Dec 2026 16:08:41 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 3
+    },
+    {
       "title": "Kronologi Dokter Keluarkan Cacing 4 Meter dari Perut Wanita, Berawal dari Keluhan Ini",
       "url": "https://health.detik.com/true-story/d-8799666/kronologi-dokter-keluarkan-cacing-4-meter-dari-perut-wanita-berawal-dari-keluhan-ini",
       "image": "https://akcdn.detik.net.id/community/media/visual/2021/12/27/ilustrasi-operasi_169.jpeg?w=360&amp;q=90",
@@ -185,13 +185,11 @@
       "summary": "Program CKG membuka peluang peningkatan kualitas layanan kesehatan gigi melalui alat medis dan tenaga kompeten.",
       "publishedAt": "Tue, 15 Dec 2026 11:00:00 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22",
-      "trending": true,
-      "trendRank": 8
+      "color": "#e67e22"
     },
     {
       "title": "Darah Keluar Lagi Setelah Menopause, Kapan Perlu Diperiksa?",
-      "url": "https://health.kompas.com/read/26L15174417568/darah-keluar-lagi-setelah-menopause-kapan-perlu-diperiksa?source=wp_terkini",
+      "url": "https://health.kompas.com/read/26L15174417568/darah-keluar-lagi-setelah-menopause-kapan-perlu-diperiksa",
       "image": "https://asset.kompas.com/crops/LTrzCmEuB3Qo0E6BC31UuvOuxEE=/110x0:1522x941/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/12/15/6b211772801c6.png",
       "summary": "Simak penjelasan dokter spesialis Mayapada Hospital Surabaya tentang penyebabnya, peran USG dan biopsi endometrium, hingga skrining berkala.",
       "publishedAt": "Tue, 15 Dec 2026 10:44:00 GMT",
@@ -215,6 +213,15 @@
       "publishedAt": "Tue, 15 Dec 2026 10:27:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b"
+    },
+    {
+      "title": "BPOM Sidak Gerai Ritel di Mal Jakarta Utara, Produk Kue Basah Kena 'Semprit'",
+      "url": "https://health.detik.com/berita-detikhealth/d-8799426/bpom-sidak-gerai-ritel-di-mal-jakarta-utara-produk-kue-basah-kena-semprit",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/15/bpom-sidak-gerai-ritel-di-mal-jakarta-utara-produk-kue-basah-kena-semprit-1797328102220_169.jpeg?w=360&amp;q=90",
+      "summary": "BPOM melakukan sidak di AEON Emporium Pluit menjelang Nataru. Semua 36 sampel pangan negatif bahan berbahaya, namun ada kue basah yang tidak sesuai regulasi.",
+      "publishedAt": "Tue, 15 Dec 2026 10:02:36 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
     },
     {
       "title": "Dokter Ungkap Pengobatan GERD, Biar Tidak Bolak-balik Kambuh",
@@ -245,30 +252,12 @@
     },
     {
       "title": "Tidak Bisa Sendawa? Bisa Jadi Itu No-Burp Syndrome, Ini Gejalanya",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZVZweFNCVlUwOVBpeTZEakhfN0sxOGQ2bEpmc243NzlxaDNDVV9Lb1Q5NU9WaEZDZHFydmJ5N0tnQzZUc3FPTnN1T1N5UEFsX0NIMldyaVNTWTZxT2x2M3N2Q3AwdklVNjJvZHVkWTVPUUdxc0R2cXhaRUZ5U0E3NmI5RlV1bVNiR2p4aXJ2aTBRTFA1aGsxZkRabUIyRnR2WFYxZzhHSi1RZHJ1WUdQbHFSMDhsTmdCSmlNWXIxUFFuak5WZjhCaHhzdlg?oc=5",
-      "image": null,
-      "summary": "Tidak Bisa Sendawa? Bisa Jadi Itu No-Burp Syndrome, Ini Gejalanya Kompas.com",
+      "url": "https://health.kompas.com/read/26L15092840668/tidak-bisa-sendawa-bisa-jadi-itu-no-burp-syndrome-ini-gejalanya?source=terkini_artikel",
+      "image": "https://asset.kompas.com/crops/ZkBHGQmVzG1E_-vHq40B8vKSyeM=/0x0:1496x998/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/07/23/6a61b518c92f1.jpg",
+      "summary": "Pada penderita RCPD, otot kerongkongan tak membuka sehingga udara tak bisa keluar lewat sendawa. Dokter jelaskan gejala dan penanganannya.",
       "publishedAt": "Tue, 15 Dec 2026 02:28:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b"
-    },
-    {
-      "title": "Cara Mengatasi Tanaman Cabai yang Terkena Penyakit Layu",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTDJZY0wyOGdHTXFDQ2JTRjZwYWhkTU5iR3dVT2IxYkJzZ0FHR3NucHlYYzVKNDd6dGIyREpMcE5rcGZJc1pTY2ZSQkhqUXZ0UGtvd2N4bzZMRURmVDVqOGRZdndQb3J4MjlqcGdtTzBvTEJqSmJPcGtxTDUza2FQblNiS2dNMG1jOUl2SHlSRXpxQVpsM3JqMWdrNXhHZw?oc=5",
-      "image": null,
-      "summary": "Cara Mengatasi Tanaman Cabai yang Terkena Penyakit Layu Liputan6.com",
-      "publishedAt": "Tue, 15 Dec 2026 02:00:00 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
-    },
-    {
-      "title": "GERD Kambuh Disertai Muntah-Muntah, Segera ke Dokter",
-      "url": "https://kesehatan.liputan6.com/info-sehat/read/8354141/gerd-kambuh-disertai-muntah-muntah-segera-ke-dokter",
-      "image": "https://cdn0-production-images-kly.akamaized.net/CBeu2hQ5r91eAKo5FaGzeH_NSuc=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/3191611/original/014482200_1595844160-christian-erfurt-sxQz2VfoFBE-unsplash.jpg",
-      "summary": "Jangan anggap sepele GERD yang disertai muntah terus menerus. Bila tidak ditangani berujung gangguan irama jantung.",
-      "publishedAt": "Mon, 14 Dec 2026 23:00:57 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
     },
     {
       "title": "15 Desember 1973: Asosiasi Psikiatri AS Hapus Homosexualitas dari Daftar Penyakit Mental",
@@ -287,6 +276,17 @@
       "publishedAt": "Mon, 14 Dec 2026 10:50:00 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50"
+    },
+    {
+      "title": "Hasto PDIP: Kesehatan Tak Boleh Dikomersialkan",
+      "url": "https://berita.liputan6.com/peristiwa/read/8354106/hasto-pdip-kesehatan-tak-boleh-dikomersialkan",
+      "image": "https://cdn1-production-images-kly.akamaized.net/966Rj2I6QNuZSiXIs81c-4e30z8=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9419139/original/011345800_1797241635-WhatsApp_Image_2026-12-14_at_14.25.14__1_.jpeg",
+      "summary": "Hasto menegaskan, partainya berpegang pada prinsip bahwa kesehatan tidak boleh dikomersialkan demi memupuk kapital.",
+      "publishedAt": "Mon, 14 Dec 2026 07:31:12 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 8
     },
     {
       "title": "Kehamilan Berisiko di Jerman? Bisa Tetap Digaji Meski Tidak Bekerja",
