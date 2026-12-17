@@ -1,10 +1,41 @@
 {
-  "crawledAt": "2026-12-17T10:49:47.719Z",
+  "crawledAt": "2026-12-17T14:57:53.592Z",
   "count": 40,
   "articles": [
     {
+      "title": "Halusinasi Bisa Jadi Gejala Demensia Lewy Body",
+      "url": "https://health.kompas.com/read/26L17203700168/halusinasi-bisa-jadi-gejala-demensia-lewy-body",
+      "image": "https://asset.kompas.com/crops/_zDsCq0qDj-1i56cTuVZrRoF9cE=/0x0:1000x667/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2019/05/16/2308059326.jpg",
+      "summary": "Halusinasi melihat sosok yang tidak ada, bisa menjadi gejala demensia Lewy body. Kondisi ini kerap disalahartikan sebagai gangguan kejiwaan.",
+      "publishedAt": "Thu, 17 Dec 2026 13:37:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b",
+      "trending": true,
+      "trendRank": 7
+    },
+    {
+      "title": "Pria dengan Varikokel Tidak Selalu Harus Operasi, Kapan Dibutuhkan?",
+      "url": "https://health.kompas.com/read/26L17194500068/pria-dengan-varikokel-tidak-selalu-harus-operasi-kapan-dibutuhkan-",
+      "image": "https://asset.kompas.com/crops/IcAookjuJtJvo-RjSpA1lHcQUxI=/0x0:5000x3333/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/07/29/6a6a060dac531.jpg",
+      "summary": "Dokter menyebut tindakan operasi pada varikokel hanya dilakukan, jika muncul dua kondisi medis.",
+      "publishedAt": "Thu, 17 Dec 2026 12:45:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b"
+    },
+    {
+      "title": "Bukan Sekadar Saldo Rekening, Keuangan Sehat Ternyata Berpengaruh pada Kesehatan Mental",
+      "url": "https://www.liputan6.com/lifestyle/read/8356113/bukan-sekadar-saldo-rekening-keuangan-sehat-ternyata-berpengaruh-pada-kesehatan-mental",
+      "image": "https://cdn0-production-images-kly.akamaized.net/6-zViF797Xl1gZH26JChkGs2QSE=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9421658/original/066746400_1797505349-luis-villasmil-mlVbMbxfWI4-unsplash.jpg",
+      "summary": "Memahami kondisi keuangan, mengatur pengeluaran, dan mengambil keputusan sesuai kemampuan dapat membantu menjaga kesehatan mental.",
+      "publishedAt": "Thu, 17 Dec 2026 12:00:58 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 8
+    },
+    {
       "title": "FDA Setujui Tes Darah untuk Deteksi 100 Jenis Kanker, Ini Risiko yang Perlu Diketahui",
-      "url": "https://health.kompas.com/read/26L17171907668/fda-setujui-tes-darah-untuk-deteksi-100-jenis-kanker-ini-risiko-yang-perlu",
+      "url": "https://health.kompas.com/read/26L17171907668/fda-setujui-tes-darah-untuk-deteksi-100-jenis-kanker-ini-risiko-yang-perlu?source=terkini_artikel",
       "image": "https://asset.kompas.com/crops/__VzSqnnZ5j7XEd739qCmCMukuU=/0x22:1500x772/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/06/17/6a31fbb46b08a.jpg",
       "summary": "FDA menyetujui tes darah Galleri untuk mendeteksi 100 jenis kanker, tetapi pakar mengingatkan manfaatnya belum terbukti menurunkan kematian.",
       "publishedAt": "Thu, 17 Dec 2026 10:19:00 GMT",
@@ -14,15 +45,22 @@
       "trendRank": 2
     },
     {
+      "title": "Apakah Tuli Sama Sekali Tidak Bisa Mendengar? Kenali Jenis-jenis Gangguan Pendengaran",
+      "url": "https://www.tribunnews.com/kesehatan/7926183/apakah-tuli-sama-sekali-tidak-bisa-mendengar-kenali-jenis-jenis-gangguan-pendengaran",
+      "image": "https://asset.tribunnews.com/0z_ovcvNeRJXNB0_yerGWJZHs5A=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/PEMERIKSAAN-PENDENGARAN.jpg",
+      "summary": "Tuli atau gangguan pendengaran tidak selalu berarti sama sekali tidak bisa mendengar, terdapat tiga jenis gangguan pendengaran, berikut penjelasannya.",
+      "publishedAt": "Thu, 17 Dec 2026 07:26:00 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
+    },
+    {
       "title": "Mobilitas Meningkat Saat Libur Nataru, Waspadai Penyakit Pernapasan",
       "url": "https://kesehatan.liputan6.com/info-sehat/read/8355820/mobilitas-meningkat-saat-libur-nataru-waspadai-penyakit-pernapasan",
       "image": "https://cdn1-production-images-kly.akamaized.net/_eCGzrbnIO8Zdfi7zzf6wU8fg6o=/0x0:1280x720/1200x675/filters:quality(75):strip_icc():format(jpeg):watermark(kly-media-production/assets/images/watermarks/liputan6/watermark-color-landscape-new.png,1100,20,0)/kly-media-production/medias/5554781/original/098529600_1776129841-aji.jpeg",
       "summary": "Jika sakit sebelum libur Nataru sebaiknya perjalanan ditunda hingga kondisi membaik.",
       "publishedAt": "Thu, 17 Dec 2026 06:00:17 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22",
-      "trending": true,
-      "trendRank": 8
+      "color": "#e67e22"
     },
     {
       "title": "Mengenal Veneer Gigi, dari Indikasi Medis hingga Efek Sampingnya",
@@ -44,9 +82,9 @@
     },
     {
       "title": "Cara Menyambung Tanaman Cabai agar Akar Kuat dan Tahan Penyakit",
-      "url": "https://www.liputan6.com/hot/read/8349730/cara-menyambung-tanaman-cabai",
-      "image": "https://cdn1-production-images-kly.akamaized.net/pLbtSo_AHSa4sute_0UpmW6jJA4=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9421082/original/004218100_1797476586-Gemini_Generated_Image__35_.jpeg",
-      "summary": "Cara menyambung tanaman cabai langkah demi langkah: sambung sisip tabung, sambung celah, perawatan bibit sambungan, dan tips memilih batang bawah.",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5BaEhTbHpyOFFpSW1ZWVMzUEttT2R3Nk84Rnp0WnNhRkYybnJ1V2xMS0JaaUNXXzE5N0ZaaFh1SmZ1ZDdsZko2cFlIWFhJb0paQzdOU21ZQU42NThBMVJqMDJLWW9YbjdzMDl5bnk3bHJZOFZTbHlCZjAyNA?oc=5",
+      "image": null,
+      "summary": "Cara Menyambung Tanaman Cabai agar Akar Kuat dan Tahan Penyakit Liputan6.com",
       "publishedAt": "Thu, 17 Dec 2026 03:15:59 GMT",
       "source": "Liputan6.com",
       "color": "#e67e22"
@@ -81,15 +119,22 @@
       "color": "#e67e22"
     },
     {
+      "title": "Rio Dewanto Ungkap Peran Uniknya di Sinetron Cahaya Bidadari, Dokter Duda Keturunan Bangsawan",
+      "url": "https://www.liputan6.com/showbiz/read/8355322/rio-dewanto-ungkap-peran-uniknya-di-sinetron-cahaya-bidadari-dokter-duda-keturunan-bangsawan",
+      "image": "https://cdn1-production-images-kly.akamaized.net/YC41gbNNpQYfoZFYR_ze_NIfjXk=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9420702/original/038850100_1797411915-Screenshot_2026-12-16_155154.jpg",
+      "summary": "Rio Dewanto ungkap karakternya punya rasa ragu mendekati Cahaya karena bayang-bayang masa lalunya.",
+      "publishedAt": "Thu, 17 Dec 2026 02:00:00 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
+    },
+    {
       "title": "Waspadai Gejala Sumbatan Usus, Komplikasi yang Bisa Terjadi Setelah Operasi",
       "url": "https://health.kompas.com/read/26L17083500468/waspadai-gejala-sumbatan-usus-komplikasi-yang-bisa-terjadi-setelah-operasi",
       "image": "https://asset.kompas.com/crops/wJjRVzTNN9mlQhkiV0kM07IWqoE=/4x53:734x540/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2023/11/21/655c8df5323ad.jpg",
       "summary": "Sumbatan usus setelah operasi dapat ditandai nyeri perut, mual, muntah, hingga sulit buang air besar.",
       "publishedAt": "Thu, 17 Dec 2026 01:35:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b",
-      "trending": true,
-      "trendRank": 7
+      "color": "#c0392b"
     },
     {
       "title": "Puting Ibu Lecet dan Berdarah saat Menyusui, Pemicunya Bukan Lidah Bayi Tajam, Ini Cara Menghindari",
@@ -144,18 +189,18 @@
     },
     {
       "title": "Kenali 4 Penyakit Retina Mata yang Bisa Mengancam Penglihatan",
-      "url": "https://kesehatan.liputan6.com/info-sehat/read/8355280/kenali-4-penyakit-retina-mata-yang-bisa-mengancam-penglihatan",
-      "image": "https://cdn0-production-images-kly.akamaized.net/7g4C7rYEgn_jR0j5bjEF_NVM6sg=/0x381:3181x2174/1200x675/filters:quality(75):strip_icc():format(jpeg):watermark(kly-media-production/assets/images/watermarks/liputan6/watermark-color-landscape-new.png,1100,20,0)/kly-media-production/medias/9420633/original/090472500_1797409551-20261216_104835.jpg",
-      "summary": "Kenali 4 penyakit retina mata yang bisa mengancam penglihatan, mulai dari AMD hingga ablasio retina.",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX2doNkl6a0VqU3hQXzE1bHhBcUdRNTB4VWlkcWlnZzlJVFdCRW5jcTQ5Ykt1bEZGRTJ1YlZqSEU4MjFkNGttS1FtTlBZR2FsemljVmIwTWx3cjFNUGRNYkpVMENPaVBUZTBvZUlaRUtfT3Bsa1BxaEl0Z3Zoc1ZoWXcxQzVlcUx4Wllwa25QNC1xamthb2Ffdmo1akZ2SFZ1QWpBX0tnbDcwZmNQS0p2SWRaeGZYRFXSAacBQVVfeXFMTkRZNThWWm1YSkNIQmYySjU0M3dIS3NuOFlTOUtWLWFZaXFHTlhERGFuaHNqVVpjdDFySEsyZnFjdk1WNkdzS0pvQ09VcnpWbWxjdEd0TlhJdkJkLXBlekNIc0FZTi1yMEtMVEEyQ2x6ZDJsbGp4TmV6cVJuWlBCOVNfaFAxQlBiM2dDM0tQUmhISjdFdENMT2IzanFNaGtmbDZoRy1CZWc?oc=5",
+      "image": null,
+      "summary": "Kenali 4 Penyakit Retina Mata yang Bisa Mengancam Penglihatan Liputan6.com",
       "publishedAt": "Wed, 16 Dec 2026 12:00:00 GMT",
       "source": "Liputan6.com",
       "color": "#e67e22"
     },
     {
       "title": "Anak Lebih Rentan Terkena Infeksi Telinga, Dokter Ungkap Penyebabnya",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNLTZnQkRhXzBXdnVsV0puV0xwNFBZWFBJSkFxeHpMMDBWb0UyZ2lYTHFUM1BWaFZwajZxUThJM2R2Q2pGdnlSQVIzS293c3pjQ0lpT0Zhc3FXdDdPREZOT29wWHdZcnNxT2ZYd1puaVhXZHMxNElDUDR3NTk2ZWN0MVduV2RjLUtKQnBacHZDOVlYWHhpVl9Ic1RTTlI4YVNZWm8zOV8yQ3JfdGtfUDJWUXZtVzJJSGhYcUppc1paSnhlU1ViMDhYYms4bw?oc=5",
-      "image": null,
-      "summary": "Anak Lebih Rentan Terkena Infeksi Telinga, Dokter Ungkap Penyebabnya Kompas.com",
+      "url": "https://health.kompas.com/read/26L16163500068/anak-lebih-rentan-terkena-infeksi-telinga-dokter-ungkap-penyebabnya?source=wp_terkini",
+      "image": "https://asset.kompas.com/crops/q_QJ5MghPBA0lXgkl9f2HYuAP8g=/108x4:687x390/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2015/03/05/1657316shutterstock-125888861780x390.jpg",
+      "summary": "Anak-anak, terutama yang berusia enam bulan hingga dua tahun, lebih rentan mengalami infeksi telinga.",
       "publishedAt": "Wed, 16 Dec 2026 09:35:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b"
@@ -191,9 +236,9 @@
     },
     {
       "title": "Tips Penting untuk Mempersiapkan MPASI Pertama Kali untuk Bayi, Ini Penjelasan dari Ahli Gizi",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRF9vS1BneVlyOTNCaWpzR0RsclJIYTBFaWZvcXl1MmVrNG5vemo1ZWkybWZLQkg0R01xLWlHRVRlWXNPdWcyV3JCNjVyYW5aMWdlVExSb3pzZnVkd21tVTRRclByZ09jd3Itdmhqb1M5QmxHc0xDUnd5TU9aNDd3OUpUbUVnenh5XzQyVGd4Q3MxYjIxazh3elVxd1NUcTB5ZzNSRlhwWERUdHZKVWtWRUlJZGxqakhsVWluU056NG4zVG1QQk13eFBaa3YzRGRWYndR?oc=5",
-      "image": null,
-      "summary": "Tips Penting untuk Mempersiapkan MPASI Pertama Kali untuk Bayi, Ini Penjelasan dari Ahli Gizi Tribunnews.com",
+      "url": "https://www.tribunnews.com/kesehatan/7925667/tips-penting-untuk-mempersiapkan-mpasi-pertama-kali-untuk-bayi-ini-penjelasan-dari-ahli-gizi",
+      "image": "https://asset.tribunnews.com/qQEoTIbjCMNxmPbqYJdZguRPJ8A=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/ilustrasi-memasak-254.jpg",
+      "summary": "MPASI pertama untuk bayi perlu memperhatikan tanda kesiapan makan hingga pemilihan menu bergizi seimbang, simak penjelasan dari ahli gizi berikut",
       "publishedAt": "Wed, 16 Dec 2026 05:35:00 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400"
@@ -208,15 +253,6 @@
       "color": "#e63a2e"
     },
     {
-      "title": "Jangan Asal Pijat Saat Nyeri atau Cedera, Dokter Ingatkan Risiko Komplikasi",
-      "url": "https://www.tribunnews.com/kesehatan/7925635/jangan-asal-pijat-saat-nyeri-atau-cedera-dokter-ingatkan-risiko-komplikasi",
-      "image": "https://asset.tribunnews.com/sfS9Be46rJdkeIKSPbHPLHiQblU=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/ilustrasi-cek-tulang-punggung.jpg",
-      "summary": "Dokter ingatkan masyarakat agar tidak asal pijat saat mengalami nyeri atau cedera karena dapat memperparah kondisi, lakukan pemeriksaan medis.",
-      "publishedAt": "Wed, 16 Dec 2026 04:49:29 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
-    },
-    {
       "title": "BPOM Gelar Uji Cepat Makanan di Pusat Perbelanjaan",
       "url": "https://www.tempo.co/foto/arsip/bpom-gelar-uji-cepat-makanan-di-pusat-perbelanjaan-2310407",
       "image": null,
@@ -226,6 +262,15 @@
       "color": "#2c3e50",
       "trending": true,
       "trendRank": 10
+    },
+    {
+      "title": "Ribuan Warga RI Diprediksi Jadi Kandidat Operasi 'Bypass' Otak, Siapa Saja?",
+      "url": "https://health.detik.com/berita-detikhealth/d-8800260/ribuan-warga-ri-diprediksi-jadi-kandidat-operasi-bypass-otak-siapa-saja",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2025/01/02/ilustrasi-otak_169.jpeg?w=360&amp;q=90",
+      "summary": "RS PON memperkirakan ribuan warga di Indonesia sebenarnya sudah membutuhkan operasi bypass otak. Siapa saja yang memerlukan? Ini ciri-cirinya.",
+      "publishedAt": "Wed, 16 Dec 2026 04:05:02 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
     },
     {
       "title": "Punya Psoriasis? Gusi Berdarah Sebaiknya Jangan Disepelekan",
@@ -264,15 +309,6 @@
       "color": "#e63a2e"
     },
     {
-      "title": "Tak Hanya Efektif Padamkan Api, Singkong Juga Punya Sederet Manfaat Kesehatan",
-      "url": "https://health.detik.com/berita-detikhealth/d-8799675/tak-hanya-efektif-padamkan-api-singkong-juga-punya-sederet-manfaat-kesehatan",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2024/12/24/ilustrasi-makan-singkong-1_169.jpeg?w=360&amp;q=90",
-      "summary": "BRIN mengungkapkan bahwa campuran tepung singkong dan Ammonium PolyPhosphate efektif memadamkan kebakaran. Singkong juga bermanfaat untuk kesehatan.",
-      "publishedAt": "Tue, 15 Dec 2026 23:05:28 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
       "title": "Ahli di Sidang MK: Risiko Penyakit Tak Bisa Dikaitkan dengan Satu Faktor",
       "url": "https://berita.liputan6.com/peristiwa/read/8355584/ahli-di-sidang-mk-risiko-penyakit-tak-bisa-dikaitkan-dengan-satu-faktor",
       "image": "https://cdn1-production-images-kly.akamaized.net/SjQIyyiAIXZoY5mTA9KZYz2ARSM=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/2992830/original/020508800_1576041384-IMG_2172.jpg",
@@ -284,33 +320,6 @@
       "trendRank": 3
     },
     {
-      "title": "CKG Buka Peluang Peningkatan Kualitas Layanan Kesehatan Gigi Indonesia",
-      "url": "https://kesehatan.liputan6.com/info-sehat/read/8354773/ckg-buka-peluang-peningkatan-kualitas-layanan-kesehatan-gigi-indonesia",
-      "image": "https://cdn0-production-images-kly.akamaized.net/aPmAWgE1aMiAhSJ9yr8-QNsh_RU=/12x150:5183x3063/1200x675/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/3922252/original/030620000_1643821525-quang-tri-nguyen-jmGrEfias_c-unsplash.jpg",
-      "summary": "Program CKG membuka peluang peningkatan kualitas layanan kesehatan gigi melalui alat medis dan tenaga kompeten.",
-      "publishedAt": "Tue, 15 Dec 2026 11:00:00 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
-    },
-    {
-      "title": "Jari Manis dan Kelingking Menekuk Sendiri, Tanda Dupuytren's Contracture",
-      "url": "https://health.kompas.com/read/26L15173500168/jari-manis-dan-kelingking-menekuk-sendiri-tanda-dupuytren-s-contracture",
-      "image": "https://asset.kompas.com/crops/hXEoAywmo9J3GLHMCBXdPkDHoBA=/0x0:1200x800/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/12/14/6b1fe7a35fc86.png",
-      "summary": "Jari tangan yang perlahan menekuk ke arah telapak tangan hingga sulit diluruskan bisa menjadi tanda kontraktur Dupuytren.",
-      "publishedAt": "Tue, 15 Dec 2026 10:35:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
-    },
-    {
-      "title": "Sering Sakit Kepala? Kenali Tanda yang Perlu Diawasi",
-      "url": "https://health.kompas.com/read/26L15172759868/sering-sakit-kepala-kenali-tanda-yang-perlu-diawasi?source=terkini_artikel",
-      "image": "https://asset.kompas.com/crops/Laz4ZmXtbIK0FVLr7LmaryY80Qs=/0x0:1200x800/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/12/15/6b21128d82253.jpg",
-      "summary": "Sakit kepala yang muncul tiba-tiba, terasa hebat, atau disertai gangguan saraf perlu diwaspadai karena bisa menandakan kondisi serius.",
-      "publishedAt": "Tue, 15 Dec 2026 10:27:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
-    },
-    {
       "title": "Polisi Cek Ancaman Bom di RSUD Tarakan",
       "url": "https://www.tempo.co/hukum/polisi-cek-ancaman-bom-di-rsud-tarakan-2310012",
       "image": null,
@@ -320,17 +329,8 @@
       "color": "#2c3e50"
     },
     {
-      "title": "Hasto PDIP: Kesehatan Tak Boleh Dikomersialkan",
-      "url": "https://berita.liputan6.com/peristiwa/read/8354106/hasto-pdip-kesehatan-tak-boleh-dikomersialkan",
-      "image": "https://cdn1-production-images-kly.akamaized.net/966Rj2I6QNuZSiXIs81c-4e30z8=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9419139/original/011345800_1797241635-WhatsApp_Image_2026-12-14_at_14.25.14__1_.jpeg",
-      "summary": "Hasto menegaskan, partainya berpegang pada prinsip bahwa kesehatan tidak boleh dikomersialkan demi memupuk kapital.",
-      "publishedAt": "Mon, 14 Dec 2026 07:31:12 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
-    },
-    {
       "title": "Kehamilan Berisiko di Jerman? Bisa Tetap Digaji Meski Tidak Bekerja",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZTIxRTY3R3pKQzZVVVZvd09LNVY0SjIzZk5oZURJcUZDQldWX0VHVkdKaDhVMWg5MHdTNS1mdXpjNG9CVFEyTTdDQTQ2UlAzcUR0ZllIbzNnanI1RDZob2d3SEJHaE4yd0ZLME93ZUpLR3V1eUtiaGpCNl85U0hZRjJ2NlZwWTZfUE9sdVFFNkRVb2V0ZHBBblVqbW82MG9ncFhfb0lEUkZUU1pLZGZv?oc=5",
+      "url": "https://www.tempo.co/internasional/dw/kehamilan-berisiko-di-jerman-bisa-tetap-digaji-meski-tidak-bekerja-12726",
       "image": null,
       "summary": "Kehamilan Berisiko di Jerman? Bisa Tetap Digaji Meski Tidak Bekerja Tempo.co",
       "publishedAt": "Mon, 14 Dec 2026 06:19:00 GMT",
@@ -339,9 +339,9 @@
     },
     {
       "title": "Benarkah Buka Puasa Harus dengan Makanan Manis? Dokter Ungkap Penjelasannya - Halaman 2",
-      "url": "https://m.tribunnews.com/kesehatan/7924613/benarkah-buka-puasa-harus-dengan-makanan-manis-dokter-ungkap-penjelasannya?page=2",
-      "image": "https://asset.tribunnews.com/ox3brvVxfIUZVAFCv8tVFbolCJY=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/makanan-manis_1.jpg",
-      "summary": "Buka puasa tidak harus dengan makanan atau minuman manis, sebab kebutuhan energi tubuh dapat dipenuhi dari berbagai sumber kalori. - Halaman 2",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQS1Q5QjlQOTdXU3B1YjEwYTdOWWtQM09rWi1IYUNZNEtwdHZvbVAyNTd1NzI4b2pwWkFZajczTTgxWmlWdkwyM3pyWWx2VWdOQTROWW93TERjZERUZE1HMUpYRThKYjdnVzlKejlPYktNZm11ampfbFY1c3FfUTRHOTBLMExQNW9jVDFPaVQxM3dOVjRfS0p3VW1wNEFIMlA5NlpCM1p5aGNjLXN5djlMempNbkozNWk4OW1NZXRWZmZvdw?oc=5",
+      "image": null,
+      "summary": "Benarkah Buka Puasa Harus dengan Makanan Manis? Dokter Ungkap Penjelasannya - Halaman 2 Tribunnews.com",
       "publishedAt": "Mon, 14 Dec 2026 03:31:00 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400"
