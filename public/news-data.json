@@ -1,17 +1,37 @@
 {
-  "crawledAt": "2026-12-17T04:49:51.168Z",
+  "crawledAt": "2026-12-17T10:49:47.719Z",
   "count": 40,
   "articles": [
     {
+      "title": "FDA Setujui Tes Darah untuk Deteksi 100 Jenis Kanker, Ini Risiko yang Perlu Diketahui",
+      "url": "https://health.kompas.com/read/26L17171907668/fda-setujui-tes-darah-untuk-deteksi-100-jenis-kanker-ini-risiko-yang-perlu",
+      "image": "https://asset.kompas.com/crops/__VzSqnnZ5j7XEd739qCmCMukuU=/0x22:1500x772/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/06/17/6a31fbb46b08a.jpg",
+      "summary": "FDA menyetujui tes darah Galleri untuk mendeteksi 100 jenis kanker, tetapi pakar mengingatkan manfaatnya belum terbukti menurunkan kematian.",
+      "publishedAt": "Thu, 17 Dec 2026 10:19:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b",
+      "trending": true,
+      "trendRank": 2
+    },
+    {
+      "title": "Mobilitas Meningkat Saat Libur Nataru, Waspadai Penyakit Pernapasan",
+      "url": "https://kesehatan.liputan6.com/info-sehat/read/8355820/mobilitas-meningkat-saat-libur-nataru-waspadai-penyakit-pernapasan",
+      "image": "https://cdn1-production-images-kly.akamaized.net/_eCGzrbnIO8Zdfi7zzf6wU8fg6o=/0x0:1280x720/1200x675/filters:quality(75):strip_icc():format(jpeg):watermark(kly-media-production/assets/images/watermarks/liputan6/watermark-color-landscape-new.png,1100,20,0)/kly-media-production/medias/5554781/original/098529600_1776129841-aji.jpeg",
+      "summary": "Jika sakit sebelum libur Nataru sebaiknya perjalanan ditunda hingga kondisi membaik.",
+      "publishedAt": "Thu, 17 Dec 2026 06:00:17 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 8
+    },
+    {
       "title": "Mengenal Veneer Gigi, dari Indikasi Medis hingga Efek Sampingnya",
-      "url": "https://health.kompas.com/read/26L17103500068/mengenal-veneer-gigi-dari-indikasi-medis-hingga-efek-sampingnya",
+      "url": "https://health.kompas.com/read/26L17103500068/mengenal-veneer-gigi-dari-indikasi-medis-hingga-efek-sampingnya?source=wp_terkini",
       "image": "https://asset.kompas.com/crops/V7LpKyfqS49o_BrckRQx2ILwUsg=/255x58:1455x858/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2021/08/09/6110273821ad1.jpg",
       "summary": "Menurut dokter gigi, tidak semua orang membutuhkan veneer gigi. Pahami indikasi medis yang membutuhkan veneer gigi.",
       "publishedAt": "Thu, 17 Dec 2026 03:35:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b",
-      "trending": true,
-      "trendRank": 7
+      "color": "#c0392b"
     },
     {
       "title": "Cuaca Mendung atau Hujan Tetap Wajib Pakai Sunscreen, Dokter Ungkap Alasannya",
@@ -32,19 +52,30 @@
       "color": "#e67e22"
     },
     {
+      "title": "Perijove Belum Terdeteksi, Kemenkes Ungkap Varian COVID-19 Dominan di RI",
+      "url": "https://health.detik.com/berita-detikhealth/d-8801775/perijove-belum-terdeteksi-kemenkes-ungkap-varian-covid-19-dominan-di-ri",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2024/07/19/ilustrasi-virus-nile_169.jpeg?w=360&amp;q=90",
+      "summary": "Kemenkes memastikan subvarian COVID-19 Perijove belum terdeteksi di Indonesia. Varian dominan saat ini adalah RE.1 dan RE.1.1.5.",
+      "publishedAt": "Thu, 17 Dec 2026 03:01:41 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e",
+      "trending": true,
+      "trendRank": 1
+    },
+    {
+      "title": "Membaca Sinyal Tubuh Lewat CKG, Hadiah Kecil Buat Diri di Akhir Tahun",
+      "url": "https://health.detik.com/berita-detikhealth/d-8801719/membaca-sinyal-tubuh-lewat-ckg-hadiah-kecil-buat-diri-di-akhir-tahun",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/09/29/cegah-penularan-tbc-warga-gambir-jalani-skrining-dan-cek-kesehatan-gratis-1790667050954_169.jpeg?w=360&amp;q=90",
+      "summary": "Program CKG Kemenkes RI capai 128 juta peserta, dorong masyarakat jaga kesehatan sebelum sakit. Akses layanan mudah di puskesmas dan komunitas.",
+      "publishedAt": "Thu, 17 Dec 2026 02:03:57 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
       "title": "6 Manfaat Menonton Ulang Serial Favorit untuk Kesehatan Mental",
       "url": "https://kesehatan.liputan6.com/psikologi/read/8355375/6-manfaat-menonton-ulang-serial-favorit-untuk-kesehatan-mental",
       "image": "https://cdn0-production-images-kly.akamaized.net/EgzDTL1qNPVLSkghAySSp1T3Ck8=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4656263/original/022086900_1700490149-freestocks-11SgH7U6TmI-unsplash.jpg",
       "summary": "Menonton ulang serial favorit bukan sekadar hiburan. Kenali enam manfaatnya untuk kesehatan mental",
-      "publishedAt": "Thu, 17 Dec 2026 02:00:00 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
-    },
-    {
-      "title": "Rio Dewanto Ungkap Peran Uniknya di Sinetron Cahaya Bidadari, Dokter Duda Keturunan Bangsawan",
-      "url": "https://www.liputan6.com/showbiz/read/8355322/rio-dewanto-ungkap-peran-uniknya-di-sinetron-cahaya-bidadari-dokter-duda-keturunan-bangsawan",
-      "image": "https://cdn1-production-images-kly.akamaized.net/YC41gbNNpQYfoZFYR_ze_NIfjXk=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9420702/original/038850100_1797411915-Screenshot_2026-12-16_155154.jpg",
-      "summary": "Rio Dewanto ungkap karakternya punya rasa ragu mendekati Cahaya karena bayang-bayang masa lalunya.",
       "publishedAt": "Thu, 17 Dec 2026 02:00:00 GMT",
       "source": "Liputan6.com",
       "color": "#e67e22"
@@ -58,18 +89,7 @@
       "source": "Kompas.com",
       "color": "#c0392b",
       "trending": true,
-      "trendRank": 2
-    },
-    {
-      "title": "Nataru Bertepatan dengan Puncak Musim Hujan, Ini Pesan BMKG",
-      "url": "https://health.detik.com/berita-detikhealth/d-8801560/nataru-bertepatan-dengan-puncak-musim-hujan-ini-pesan-bmkg",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/10/22/ilustrasi-hujan-1792638677706_169.jpeg?w=360&amp;q=90",
-      "summary": "BMKG mengimbau masyarakat untuk mewaspadai potensi cuaca ekstrem selama periode Natal dan Tahun Baru (Nataru). Bertepatan dengan puncak musim hujan.",
-      "publishedAt": "Thu, 17 Dec 2026 00:08:49 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e",
-      "trending": true,
-      "trendRank": 1
+      "trendRank": 7
     },
     {
       "title": "Puting Ibu Lecet dan Berdarah saat Menyusui, Pemicunya Bukan Lidah Bayi Tajam, Ini Cara Menghindari",
@@ -90,6 +110,15 @@
       "color": "#d35400",
       "trending": true,
       "trendRank": 9
+    },
+    {
+      "title": "Spekulasi Keamanan di Balik Kebiasaan Xi Jinping Bawa Tumbler di Acara Kenegaraan",
+      "url": "https://health.detik.com/berita-detikhealth/d-8801559/spekulasi-keamanan-di-balik-kebiasaan-xi-jinping-bawa-tumbler-di-acara-kenegaraan",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/g20-summit-xi-jinping-1797399416422_169.jpeg?w=360&amp;q=90",
+      "summary": "Kebiasaan Xi Jinping membawa tumbler di acara kenegaraan memicu banyak spekulasi. Mulai dari risiko peracunan hingga perlindungan jejak DNA.",
+      "publishedAt": "Wed, 16 Dec 2026 23:05:28 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
     },
     {
       "title": "Fabio Calonego Kesepian di Persija, Seberapa Besar Dampaknya ke Mental?",
@@ -120,15 +149,13 @@
       "summary": "Kenali 4 penyakit retina mata yang bisa mengancam penglihatan, mulai dari AMD hingga ablasio retina.",
       "publishedAt": "Wed, 16 Dec 2026 12:00:00 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22",
-      "trending": true,
-      "trendRank": 8
+      "color": "#e67e22"
     },
     {
       "title": "Anak Lebih Rentan Terkena Infeksi Telinga, Dokter Ungkap Penyebabnya",
-      "url": "https://health.kompas.com/read/26L16163500068/anak-lebih-rentan-terkena-infeksi-telinga-dokter-ungkap-penyebabnya?source=wp_terkini",
-      "image": "https://asset.kompas.com/crops/q_QJ5MghPBA0lXgkl9f2HYuAP8g=/108x4:687x390/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2015/03/05/1657316shutterstock-125888861780x390.jpg",
-      "summary": "Anak-anak, terutama yang berusia enam bulan hingga dua tahun, lebih rentan mengalami infeksi telinga.",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNLTZnQkRhXzBXdnVsV0puV0xwNFBZWFBJSkFxeHpMMDBWb0UyZ2lYTHFUM1BWaFZwajZxUThJM2R2Q2pGdnlSQVIzS293c3pjQ0lpT0Zhc3FXdDdPREZOT29wWHdZcnNxT2ZYd1puaVhXZHMxNElDUDR3NTk2ZWN0MVduV2RjLUtKQnBacHZDOVlYWHhpVl9Ic1RTTlI4YVNZWm8zOV8yQ3JfdGtfUDJWUXZtVzJJSGhYcUppc1paSnhlU1ViMDhYYms4bw?oc=5",
+      "image": null,
+      "summary": "Anak Lebih Rentan Terkena Infeksi Telinga, Dokter Ungkap Penyebabnya Kompas.com",
       "publishedAt": "Wed, 16 Dec 2026 09:35:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b"
@@ -164,9 +191,9 @@
     },
     {
       "title": "Tips Penting untuk Mempersiapkan MPASI Pertama Kali untuk Bayi, Ini Penjelasan dari Ahli Gizi",
-      "url": "https://www.tribunnews.com/kesehatan/7925667/tips-penting-untuk-mempersiapkan-mpasi-pertama-kali-untuk-bayi-ini-penjelasan-dari-ahli-gizi",
-      "image": "https://asset.tribunnews.com/qQEoTIbjCMNxmPbqYJdZguRPJ8A=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/ilustrasi-memasak-254.jpg",
-      "summary": "MPASI pertama untuk bayi perlu memperhatikan tanda kesiapan makan hingga pemilihan menu bergizi seimbang, simak penjelasan dari ahli gizi berikut",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRF9vS1BneVlyOTNCaWpzR0RsclJIYTBFaWZvcXl1MmVrNG5vemo1ZWkybWZLQkg0R01xLWlHRVRlWXNPdWcyV3JCNjVyYW5aMWdlVExSb3pzZnVkd21tVTRRclByZ09jd3Itdmhqb1M5QmxHc0xDUnd5TU9aNDd3OUpUbUVnenh5XzQyVGd4Q3MxYjIxazh3elVxd1NUcTB5ZzNSRlhwWERUdHZKVWtWRUlJZGxqakhsVWluU056NG4zVG1QQk13eFBaa3YzRGRWYndR?oc=5",
+      "image": null,
+      "summary": "Tips Penting untuk Mempersiapkan MPASI Pertama Kali untuk Bayi, Ini Penjelasan dari Ahli Gizi Tribunnews.com",
       "publishedAt": "Wed, 16 Dec 2026 05:35:00 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400"
@@ -246,15 +273,6 @@
       "color": "#e63a2e"
     },
     {
-      "title": "5 Tanda Ginjal Sehat yang Wajib Dikenali, Bukan Hanya Tubuh Bugar",
-      "url": "https://health.detik.com/berita-detikhealth/d-8799672/5-tanda-ginjal-sehat-yang-wajib-dikenali-bukan-hanya-tubuh-bugar",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2025/06/25/ilustrasi-ginjal-1750844524619_169.jpeg?w=360&amp;q=90",
-      "summary": "Kenali lima tanda fungsi ginjal yang baik, yaitu tubuh bugar, bebas kram, tanpa pembengkakan, pola buang air kecil normal, dan kulit sehat.",
-      "publishedAt": "Tue, 15 Dec 2026 22:05:19 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
       "title": "Ahli di Sidang MK: Risiko Penyakit Tak Bisa Dikaitkan dengan Satu Faktor",
       "url": "https://berita.liputan6.com/peristiwa/read/8355584/ahli-di-sidang-mk-risiko-penyakit-tak-bisa-dikaitkan-dengan-satu-faktor",
       "image": "https://cdn1-production-images-kly.akamaized.net/SjQIyyiAIXZoY5mTA9KZYz2ARSM=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/2992830/original/020508800_1576041384-IMG_2172.jpg",
@@ -266,15 +284,6 @@
       "trendRank": 3
     },
     {
-      "title": "Kronologi Dokter Keluarkan Cacing 4 Meter dari Perut Wanita, Berawal dari Keluhan Ini",
-      "url": "https://health.detik.com/true-story/d-8799666/kronologi-dokter-keluarkan-cacing-4-meter-dari-perut-wanita-berawal-dari-keluhan-ini",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2021/12/27/ilustrasi-operasi_169.jpeg?w=360&amp;q=90",
-      "summary": "Seorang perempuan di China mengeluarkan cacing pita sepanjang 4 meter setelah 9 bulan mengalami infeksi. Ini disebabkan kebiasaan makan daging sapi mentah.",
-      "publishedAt": "Tue, 15 Dec 2026 13:05:52 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
       "title": "CKG Buka Peluang Peningkatan Kualitas Layanan Kesehatan Gigi Indonesia",
       "url": "https://kesehatan.liputan6.com/info-sehat/read/8354773/ckg-buka-peluang-peningkatan-kualitas-layanan-kesehatan-gigi-indonesia",
       "image": "https://cdn0-production-images-kly.akamaized.net/aPmAWgE1aMiAhSJ9yr8-QNsh_RU=/12x150:5183x3063/1200x675/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/3922252/original/030620000_1643821525-quang-tri-nguyen-jmGrEfias_c-unsplash.jpg",
@@ -282,15 +291,6 @@
       "publishedAt": "Tue, 15 Dec 2026 11:00:00 GMT",
       "source": "Liputan6.com",
       "color": "#e67e22"
-    },
-    {
-      "title": "Darah Keluar Lagi Setelah Menopause, Kapan Perlu Diperiksa?",
-      "url": "https://health.kompas.com/read/26L15174417568/darah-keluar-lagi-setelah-menopause-kapan-perlu-diperiksa?source=wp_terkini",
-      "image": "https://asset.kompas.com/crops/LTrzCmEuB3Qo0E6BC31UuvOuxEE=/110x0:1522x941/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/12/15/6b211772801c6.png",
-      "summary": "Simak penjelasan dokter spesialis Mayapada Hospital Surabaya tentang penyebabnya, peran USG dan biopsi endometrium, hingga skrining berkala.",
-      "publishedAt": "Tue, 15 Dec 2026 10:44:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
     },
     {
       "title": "Jari Manis dan Kelingking Menekuk Sendiri, Tanda Dupuytren's Contracture",
@@ -311,15 +311,6 @@
       "color": "#c0392b"
     },
     {
-      "title": "15 Desember 1973: Asosiasi Psikiatri AS Hapus Homosexualitas dari Daftar Penyakit Mental",
-      "url": "https://www.liputan6.com/global/read/8351383/15-desember-1973-asosiasi-psikiatri-as-hapus-homosexualitas-dari-daftar-penyakit-mental",
-      "image": "https://cdn0-production-images-kly.akamaized.net/a0p9LSXbXEUIAzROEDI3Z-419Fg=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9415975/original/087123800_1796809799-thomas-hoang-7oJ9QcXmqC8-unsplash.jpg",
-      "summary": "Apa resolusi yang dikeluarkan oleh Asosiasi Psikiatri Amerika pada 15 Desember 1973?",
-      "publishedAt": "Mon, 14 Dec 2026 23:00:00 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
-    },
-    {
       "title": "Polisi Cek Ancaman Bom di RSUD Tarakan",
       "url": "https://www.tempo.co/hukum/polisi-cek-ancaman-bom-di-rsud-tarakan-2310012",
       "image": null,
@@ -329,8 +320,17 @@
       "color": "#2c3e50"
     },
     {
+      "title": "Hasto PDIP: Kesehatan Tak Boleh Dikomersialkan",
+      "url": "https://berita.liputan6.com/peristiwa/read/8354106/hasto-pdip-kesehatan-tak-boleh-dikomersialkan",
+      "image": "https://cdn1-production-images-kly.akamaized.net/966Rj2I6QNuZSiXIs81c-4e30z8=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9419139/original/011345800_1797241635-WhatsApp_Image_2026-12-14_at_14.25.14__1_.jpeg",
+      "summary": "Hasto menegaskan, partainya berpegang pada prinsip bahwa kesehatan tidak boleh dikomersialkan demi memupuk kapital.",
+      "publishedAt": "Mon, 14 Dec 2026 07:31:12 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
+    },
+    {
       "title": "Kehamilan Berisiko di Jerman? Bisa Tetap Digaji Meski Tidak Bekerja",
-      "url": "https://www.tempo.co/internasional/dw/kehamilan-berisiko-di-jerman-bisa-tetap-digaji-meski-tidak-bekerja-12726",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZTIxRTY3R3pKQzZVVVZvd09LNVY0SjIzZk5oZURJcUZDQldWX0VHVkdKaDhVMWg5MHdTNS1mdXpjNG9CVFEyTTdDQTQ2UlAzcUR0ZllIbzNnanI1RDZob2d3SEJHaE4yd0ZLME93ZUpLR3V1eUtiaGpCNl85U0hZRjJ2NlZwWTZfUE9sdVFFNkRVb2V0ZHBBblVqbW82MG9ncFhfb0lEUkZUU1pLZGZv?oc=5",
       "image": null,
       "summary": "Kehamilan Berisiko di Jerman? Bisa Tetap Digaji Meski Tidak Bekerja Tempo.co",
       "publishedAt": "Mon, 14 Dec 2026 06:19:00 GMT",
