@@ -1,5 +1,5 @@
 {
-  "crawledAt": "2026-12-19T09:54:39.909Z",
+  "crawledAt": "2026-12-19T13:56:54.515Z",
   "count": 40,
   "articles": [
     {
@@ -10,6 +10,17 @@
       "publishedAt": "Sat, 19 Dec 2026 08:29:58 GMT",
       "source": "Liputan6.com",
       "color": "#e67e22"
+    },
+    {
+      "title": "Resolusi Diet Sering Mandek? Ini Tips Dokter Gizi agar Tetap Konsisten",
+      "url": "https://health.detik.com/berita-detikhealth/d-8804672/resolusi-diet-sering-mandek-ini-tips-dokter-gizi-agar-tetap-konsisten",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/06/12/ilustrasi-diet-fibrelayering-1781233889229_169.jpeg?w=360&amp;q=90",
+      "summary": "Menurunkan berat badan memerlukan konsistensi dan pola makan sehat. Target realistis adalah 0,5-1 kg per minggu. Jaga hidrasi dan waspadai kalori tersembunyi.",
+      "publishedAt": "Sat, 19 Dec 2026 07:09:48 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e",
+      "trending": true,
+      "trendRank": 6
     },
     {
       "title": "Cincin Pintar Ini Buang Sensor Kesehatan dan Fokus ke AI",
@@ -49,9 +60,7 @@
       "summary": "Keberhasilan diet sering kali diukur dari angka yang muncul di timbangan. Padahal ada banyak indikator lain yang tak kalah penting.",
       "publishedAt": "Sat, 19 Dec 2026 02:09:01 GMT",
       "source": "Detik Health",
-      "color": "#e63a2e",
-      "trending": true,
-      "trendRank": 6
+      "color": "#e63a2e"
     },
     {
       "title": "Merasakan Jogging di Waduk Melati, Viral Disebut 'Merlion Park' versi Tanah Abang",
@@ -72,20 +81,20 @@
       "color": "#e63a2e"
     },
     {
-      "title": "Jangan Anggap Remeh Ngorok Disertai Jeda Napas, Dokter Ungkap Risiko Obstructive Sleep Apnea - Halaman 2",
-      "url": "https://m.tribunnews.com/kesehatan/7926798/jangan-anggap-remeh-ngorok-disertai-jeda-napas-dokter-ungkap-risiko-obstructive-sleep-apnea?page=2",
+      "title": "Jangan Anggap Remeh Ngorok Disertai Jeda Napas, Dokter Ungkap Risiko Obstructive Sleep Apnea",
+      "url": "https://www.tribunnews.com/kesehatan/7926798/jangan-anggap-remeh-ngorok-disertai-jeda-napas-dokter-ungkap-risiko-obstructive-sleep-apnea",
       "image": "https://asset.tribunnews.com/g-GvLUlt2xueTcT7mvVUf4UZKPQ=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/Obstructive-Sleep-Apnea-1-19122026.jpg",
-      "summary": "Obstructive Sleep Apnea (OSA), gangguan tidur ketika saluran napas bagian atas mengalami penyempitan atau sumbatan berulang selama seseorang tidur. - Halaman 2",
+      "summary": "Obstructive Sleep Apnea (OSA), gangguan tidur ketika saluran napas bagian atas mengalami penyempitan atau sumbatan berulang selama seseorang tidur.",
       "publishedAt": "Fri, 18 Dec 2026 22:24:33 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400"
     },
     {
-      "title": "Sering Mendengkur dan Mengantuk pada Siang Hari? Kenali Biaya Pemeriksaan Sleep Apnea",
-      "url": "https://www.tribunnews.com/kesehatan/7926788/sering-mendengkur-dan-mengantuk-pada-siang-hari-kenali-biaya-pemeriksaan-sleep-apnea",
-      "image": "https://asset.tribunnews.com/1PBbLBchVmwA1uD7GuN65wOX5_E=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/SLEEP-APNEA-1234dfd.jpg",
-      "summary": "Dokter dr Devianty Oktavia Sp.THT-BKL paparkan biaya pemeriksaan dan terapi Obstructive Sleep Apnea",
-      "publishedAt": "Fri, 18 Dec 2026 18:52:13 GMT",
+      "title": "Bantalan Tulang Belakang Rusak, Kini Ada Teknologi yang Bisa Pertahankan Gerakan",
+      "url": "https://www.tribunnews.com/kesehatan/7926793/bantalan-tulang-belakang-rusak-kini-ada-teknologi-yang-bisa-pertahankan-gerakan",
+      "image": "https://asset.tribunnews.com/Y3Unrer9I7vXzC3lxJ0MmZytR9w=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/EMC-Healthcar-2345fgfga.jpg",
+      "summary": "Dokter Jephtah Tobing jelaskan Artificial Disc Replacement mempertahankan gerak tulang belakang",
+      "publishedAt": "Fri, 18 Dec 2026 20:48:44 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400"
     },
@@ -128,15 +137,6 @@
       "image": "https://akcdn.detik.net.id/community/media/visual/2017/01/30/35d3fa8e-dd19-4ca9-91de-e34f6f0b6364_169.jpg?w=360&amp;q=90",
       "summary": "Daging olahan seperti sosis-nugget praktis yang dikonsumsi berlebihan bisa meningkatkan risiko kanker kolorektal. Lantas, apa saja yang bisa jadi alternatif?",
       "publishedAt": "Fri, 18 Dec 2026 12:03:42 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
-      "title": "Cerita Dokter 2 Kali Kena Stroke di Usia 30-an, Ini Awal Mulanya",
-      "url": "https://health.detik.com/true-story/d-8804192/cerita-dokter-2-kali-kena-stroke-di-usia-30-an-ini-awal-mulanya",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2023/01/17/ilustrasi-stroke_169.jpeg?w=360&amp;q=90",
-      "summary": "Seorang dokter di Vietnam berbagi pengalaman 2 kali stroke di usia 30-an. Diduga hal tersebut dipicu pola hidup yang kurang sehat, meski aktif beraktivitas.",
-      "publishedAt": "Fri, 18 Dec 2026 11:02:53 GMT",
       "source": "Detik Health",
       "color": "#e63a2e"
     },
@@ -189,9 +189,9 @@
     },
     {
       "title": "Duduk Perkara Eks Dokter PSIS Terseret Dugaan Pencemaran Nama",
-      "url": "https://www.liputan6.com/regional/read/8356394/duduk-perkara-eks-dokter-psis-terseret-dugaan-pencemaran-nama",
-      "image": "https://cdn0-production-images-kly.akamaized.net/5sWd7CbmR4kjugvyGTo_xZLNCm8=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9421935/original/006465800_1797565546-IMG-20261218-WA3514.jpg",
-      "summary": "Ratusan konten dari mantan dokter PSIS Semarang Mufida Rizqiyani dipersoalkan karena dugaan pencemaran nama baik.",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcko1SFBhOThYRDJxa2Q1NUJLQ2M0bUZ5Qm1oNEF1NjN0T0FCXy0yc21Icm9QdUFBWmYyOWFlNTdHc2pleEd6eUEyMkFUNER2dFNkUThZejBFXzItbU9wRnc5bGhrZVltQXJCc1NablJrajNvMWJfOTd6NEkweTVnYmxBT3dkVHZWM2l2NzhiaU1haFlqc3BsTndtcVpuVHF5WEEwNnV2TDRJWWZk0gGfAUFVX3lxTE9oYVRvWGo4cHZtTGhNbGNXNHlSQkpESE9tNW5nbVFnU2Z2VU5taHpKWmVpYVZHb1FGaEtoalhVWWxlaG5NMWNjbDlRS3l5RWpWMjNObm9VT0dBa3FRRDJKNXlHR0RUVHlkOW41MUt4Zy1qRHcyeFpVQTk0OTZ3bGJXNEZKX0VWVG5IWUV6X2hIUkx5OERBXzhiUjZyME1IQQ?oc=5",
+      "image": null,
+      "summary": "Duduk Perkara Eks Dokter PSIS Terseret Dugaan Pencemaran Nama Liputan6.com",
       "publishedAt": "Fri, 18 Dec 2026 03:45:48 GMT",
       "source": "Liputan6.com",
       "color": "#e67e22",
@@ -273,6 +273,15 @@
       "color": "#c0392b"
     },
     {
+      "title": "Apakah Tuli Sama Sekali Tidak Bisa Mendengar? Kenali Jenis-jenis Gangguan Pendengaran",
+      "url": "https://www.tribunnews.com/kesehatan/7926183/apakah-tuli-sama-sekali-tidak-bisa-mendengar-kenali-jenis-jenis-gangguan-pendengaran",
+      "image": "https://asset.tribunnews.com/0z_ovcvNeRJXNB0_yerGWJZHs5A=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/PEMERIKSAAN-PENDENGARAN.jpg",
+      "summary": "Tuli atau gangguan pendengaran tidak selalu berarti sama sekali tidak bisa mendengar, terdapat tiga jenis gangguan pendengaran, berikut penjelasannya.",
+      "publishedAt": "Thu, 17 Dec 2026 07:26:00 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
+    },
+    {
       "title": "Mobilitas Meningkat Saat Libur Nataru, Waspadai Penyakit Pernapasan",
       "url": "https://kesehatan.liputan6.com/info-sehat/read/8355820/mobilitas-meningkat-saat-libur-nataru-waspadai-penyakit-pernapasan",
       "image": "https://cdn1-production-images-kly.akamaized.net/_eCGzrbnIO8Zdfi7zzf6wU8fg6o=/0x0:1280x720/1200x675/filters:quality(75):strip_icc():format(jpeg):watermark(kly-media-production/assets/images/watermarks/liputan6/watermark-color-landscape-new.png,1100,20,0)/kly-media-production/medias/5554781/original/098529600_1776129841-aji.jpeg",
@@ -298,15 +307,6 @@
       "publishedAt": "Thu, 17 Dec 2026 01:35:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b"
-    },
-    {
-      "title": "Puting Ibu Lecet dan Berdarah saat Menyusui, Pemicunya Bukan Lidah Bayi Tajam, Ini Cara Menghindari",
-      "url": "https://www.tribunnews.com/kesehatan/7926008/puting-ibu-lecet-dan-berdarah-saat-menyusui-pemicunya-bukan-lidah-bayi-tajam-ini-cara-menghindari",
-      "image": "https://asset.tribunnews.com/KYnmY5QOvIjxEE-TXm5Adaj1XJ8=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/ilustrasi-ibu-menyusui-pake-baju-putih.jpg",
-      "summary": "Puting terasa sakit, lecet, bahkan berdarah menjadi salah satu keluhan yang bisa dialami ibu pada awal masa menyusui.",
-      "publishedAt": "Wed, 16 Dec 2026 23:23:07 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
     },
     {
       "title": "Jangan Menahan Pipis saat Perjalanan Liburan Nataru, Dokter Ingatkan Risiko ini",
@@ -337,7 +337,7 @@
     },
     {
       "title": "UKRIDA Primaya Hospital Gelar Seminar Pencegahan Diabetes",
-      "url": "https://www.tempo.co/info-tempo/ukrida-primaya-hospital-gelar-seminar-pencegahan-diabetes-2310414",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTzJGaXlMU00wOWpiRXFNalowWnpmTHhZWXZWNC1tRjdqblI4VGVnR2N2VHZmZGFvakhFQy0weWgyU2dDazktU1l5REFyRjZPemJYRFdpOTU0NVlhY053ZVpHRDB5N0hsZURGaG9JNmpkVmlCeFIxUEROb2ZfdTBNczU5Q3RyS3lvaC1BeGxvbVZxQVlqS0hHWWx5azlKUQ?oc=5",
       "image": null,
       "summary": "UKRIDA Primaya Hospital Gelar Seminar Pencegahan Diabetes Tempo.co",
       "publishedAt": "Wed, 16 Dec 2026 09:20:00 GMT",
@@ -349,8 +349,8 @@
     {
       "title": "BPOM Gelar Uji Cepat Makanan di Pusat Perbelanjaan",
       "url": "https://www.tempo.co/foto/arsip/bpom-gelar-uji-cepat-makanan-di-pusat-perbelanjaan-2310407",
-      "image": null,
-      "summary": "BPOM Gelar Uji Cepat Makanan di Pusat Perbelanjaan Tempo.co",
+      "image": "https://statik.tempo.co/data/2026/12/15/id_1497555/1497555_720.jpg",
+      "summary": "BPOM bekerja sama dengan Dinas Kesehatan Jakarta melakukan pengujian makanan untuk memastiikan tidak ada kandungan boraks, formalin hingga rhodamin B.",
       "publishedAt": "Wed, 16 Dec 2026 04:10:00 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50"
