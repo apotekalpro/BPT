@@ -1,19 +1,72 @@
 {
-  "crawledAt": "2026-12-18T14:48:33.612Z",
+  "crawledAt": "2026-12-19T04:02:50.151Z",
   "count": 40,
   "articles": [
     {
+      "title": "Apa Saja Perubahan Layanan BPJS Kesehatan dalam Perpres 117?",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ2JaYVpXSElLOFlLbkttbDNya3FYVlZ4VFdFWUpneHlEM2RWN0JWd2drODVRMjVYTDRfUTN1eWUwT3NwYzdKN2VucFBjVElZWDlQWkJWM1hscGhHdWtWSEZHV1RaZUFFLVhCbi1vaTd0UVJGdzVxVENzSVBLLWVmbXlsaXg0ZEZZUnV0ZnA2dERSQTlIZ3MzZFRxU3hkdw?oc=5",
+      "image": null,
+      "summary": "Apa Saja Perubahan Layanan BPJS Kesehatan dalam Perpres 117? Tempo.co",
+      "publishedAt": "Sat, 19 Dec 2026 02:30:00 GMT",
+      "source": "Tempo.co",
+      "color": "#2c3e50",
+      "trending": true,
+      "trendRank": 5
+    },
+    {
+      "title": "Merasakan Jogging di Waduk Melati, Viral Disebut 'Merlion Park' versi Tanah Abang",
+      "url": "https://health.detik.com/kebugaran/d-8804644/merasakan-jogging-di-waduk-melati-viral-disebut-merlion-park-versi-tanah-abang",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/19/ipal-waduk-melati-1797636514729_169.jpeg?w=360&amp;q=90",
+      "summary": "Menemukan tempat untuk sejenak menikmati suasana luar ruang bisa jadi pilihan tuk melepas penat. Sambil olahraga pagi, mampir ke Merlion Park versi Tanah Abang.",
+      "publishedAt": "Sat, 19 Dec 2026 01:09:47 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e",
+      "trending": true,
+      "trendRank": 1
+    },
+    {
+      "title": "Jangan Diabaikan, 5 Rutinitas Pagi Ini Bisa Jaga Ginjal Tetap Sehat",
+      "url": "https://health.detik.com/berita-detikhealth/d-8803976/jangan-diabaikan-5-rutinitas-pagi-ini-bisa-jaga-ginjal-tetap-sehat",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/08/21/ilustrasi-ginjal-1787298236314_169.jpeg?w=360&amp;q=90",
+      "summary": "Rutinitas pagi yang baik dapat mendukung kesehatan ginjal. Mulai hari dengan buang air kecil, minum air, dan sarapan seimbang untuk menjaga fungsi ginjal.",
+      "publishedAt": "Fri, 18 Dec 2026 23:04:52 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
+      "title": "Jangan Anggap Remeh Ngorok Disertai Jeda Napas, Dokter Ungkap Risiko Obstructive Sleep Apnea - Halaman 2",
+      "url": "https://m.tribunnews.com/kesehatan/7926798/jangan-anggap-remeh-ngorok-disertai-jeda-napas-dokter-ungkap-risiko-obstructive-sleep-apnea?page=2",
+      "image": "https://asset.tribunnews.com/g-GvLUlt2xueTcT7mvVUf4UZKPQ=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/Obstructive-Sleep-Apnea-1-19122026.jpg",
+      "summary": "Obstructive Sleep Apnea (OSA), gangguan tidur ketika saluran napas bagian atas mengalami penyempitan atau sumbatan berulang selama seseorang tidur. - Halaman 2",
+      "publishedAt": "Fri, 18 Dec 2026 22:24:33 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
+    },
+    {
       "title": "Batuk Tak Kunjung Sembuh dan Sering Sesak Napas, Kenali Gejala PPOK",
-      "url": "https://health.kompas.com/read/26L18212000468/batuk-tak-kunjung-sembuh-dan-sering-sesak-napas-kenali-gejala-ppok",
+      "url": "https://health.kompas.com/read/26L18212000468/batuk-tak-kunjung-sembuh-dan-sering-sesak-napas-kenali-gejala-ppok?source=terkini_artikel",
       "image": "https://asset.kompas.com/crops/_rR7M9KKVW0HnWZMnw-tlDydVoM=/0x0:1000x667/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2023/07/29/64c4e9a29ea0a.jpg",
       "summary": "Batuk berkepanjangan, berdahak, dan sesak napas bisa menjadi tanda PPOK. Kenali gejala, faktor risiko, dan cara mendeteksinya sejak dini.",
       "publishedAt": "Fri, 18 Dec 2026 14:20:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b"
+      "color": "#c0392b",
+      "trending": true,
+      "trendRank": 7
+    },
+    {
+      "title": "Rajawali Nusindo Pailit, Asosiasi Soroti Piutang Produsen Alat Kesehatan",
+      "url": "https://www.liputan6.com/bisnis/read/8356811/rajawali-nusindo-pailit-asosiasi-soroti-piutang-produsen-alat-kesehatan",
+      "image": "https://cdn1-production-images-kly.akamaized.net/ylbu5cQR4NSCIYSvbRVHd-2BXxQ=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9331992/original/041478400_1787616219-Ilustrasi_pengadilan-UnsplashTingeyinjurylawfirm.jpg",
+      "summary": "Asosiasi Produsen Alat Kesehatan Indonesia (ASPAKI) menanggapi mengenai putusan pengadilan niaga yang menyatakan Rajawali Nusindo pailit.",
+      "publishedAt": "Fri, 18 Dec 2026 13:27:54 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 8
     },
     {
       "title": "Batuk dan Sesak Napas Belum Tentu PPOK, Ini Cara Memastikannya",
-      "url": "https://health.kompas.com/read/26L18200500768/batuk-dan-sesak-napas-belum-tentu-ppok-ini-cara-memastikannya",
+      "url": "https://health.kompas.com/read/26L18200500768/batuk-dan-sesak-napas-belum-tentu-ppok-ini-cara-memastikannya?source=terkini_artikel",
       "image": "https://asset.kompas.com/crops/hLEE0MJ3r6QgEw9h95eyt6DFLO8=/0x0:4592x3061/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2023/12/16/657d089673c17.jpg",
       "summary": "Batuk berkepanjangan dan sesak napas belum tentu PPOK. Kenali pemeriksaan spirometri untuk memastikan diagnosis penyakit paru.",
       "publishedAt": "Fri, 18 Dec 2026 13:05:00 GMT",
@@ -23,15 +76,33 @@
       "trendRank": 2
     },
     {
+      "title": "WHO Sebut Sosis dan Nugget Masuk Karsinogen Grup 1, Ini Pesan Dokter Gizi",
+      "url": "https://health.detik.com/diet/d-8804265/who-sebut-sosis-dan-nugget-masuk-karsinogen-grup-1-ini-pesan-dokter-gizi",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2017/01/30/35d3fa8e-dd19-4ca9-91de-e34f6f0b6364_169.jpg?w=360&amp;q=90",
+      "summary": "Daging olahan seperti sosis-nugget praktis yang dikonsumsi berlebihan bisa meningkatkan risiko kanker kolorektal. Lantas, apa saja yang bisa jadi alternatif?",
+      "publishedAt": "Fri, 18 Dec 2026 12:03:42 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e",
+      "trending": true,
+      "trendRank": 6
+    },
+    {
       "title": "BGN Pangkas Lagi Anggaran MBG Rp 20,35 T, Ini Rinciannya",
       "url": "https://health.detik.com/berita-detikhealth/d-8803620/bgn-pangkas-lagi-anggaran-mbg-rp-20-35-t-ini-rinciannya",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/09/kepala-badan-gizi-nasional-bgn-sudaryono-1796823724137_169.jpeg?w=360&amp;q=90",
       "summary": "Badan Gizi Nasional efisiensi anggaran Program Makan Bergizi Gratis sebesar Rp 20,35 triliun untuk 2026, memastikan efektivitas dan akuntabilitas dana.",
       "publishedAt": "Fri, 18 Dec 2026 11:33:19 GMT",
       "source": "Detik Health",
-      "color": "#e63a2e",
-      "trending": true,
-      "trendRank": 5
+      "color": "#e63a2e"
+    },
+    {
+      "title": "Cerita Dokter 2 Kali Kena Stroke di Usia 30-an, Ini Awal Mulanya",
+      "url": "https://health.detik.com/true-story/d-8804192/cerita-dokter-2-kali-kena-stroke-di-usia-30-an-ini-awal-mulanya",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2023/01/17/ilustrasi-stroke_169.jpeg?w=360&amp;q=90",
+      "summary": "Seorang dokter di Vietnam berbagi pengalaman 2 kali stroke di usia 30-an. Diduga hal tersebut dipicu pola hidup yang kurang sehat, meski aktif beraktivitas.",
+      "publishedAt": "Fri, 18 Dec 2026 11:02:53 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
     },
     {
       "title": "Shamonda: Virus Ternak Sapi Kini Terdeteksi Menginfeksi Manusia",
@@ -49,13 +120,11 @@
       "summary": "Cristiano Ronaldo mendapat kritik karena body shaming steward sebelum laga Al Nassr. Ini dampak body shaming kepada kesehatan mental korban.",
       "publishedAt": "Fri, 18 Dec 2026 10:05:10 GMT",
       "source": "Detik Health",
-      "color": "#e63a2e",
-      "trending": true,
-      "trendRank": 1
+      "color": "#e63a2e"
     },
     {
       "title": "Nasib Pasien Tuberkulosis Setelah Pemangkasan Dana Asing",
-      "url": "https://www.tempo.co/gaya-hidup/nasib-pasien-tuberkulosis-setelah-pemangkasan-dana-asing-2310812",
+      "url": "https://www.tempo.co/gaya-hidup/pemangkasan-dana-donor-pasien-tuberkulosis-2310812",
       "image": null,
       "summary": "Nasib Pasien Tuberkulosis Setelah Pemangkasan Dana Asing Tempo.co",
       "publishedAt": "Fri, 18 Dec 2026 08:00:00 GMT",
@@ -72,30 +141,32 @@
       "color": "#e63a2e"
     },
     {
-      "title": "Waspada Gangguan Penglihatan Mendadak, Bisa Jadi Stroke Mata, Ini Gejalanya",
-      "url": "https://www.tribunnews.com/kesehatan/7926543/waspada-gangguan-penglihatan-mendadak-bisa-jadi-stroke-mata-ini-gejalanya",
-      "image": "https://asset.tribunnews.com/E5pSyWnoazmHo4klE4OXbfXiQy8=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/STROKE-MATA-2.jpg",
-      "summary": "Stroke mata atau sumbatan pembuluh darah retina bisa menyebabkan gangguan penglihatan secara mendadak hingga risiko kebutaan.",
-      "publishedAt": "Fri, 18 Dec 2026 05:33:02 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
-    },
-    {
       "title": "Psikolog Ungkap Cara Memberikan Sanksi Edukatif kepada Anak, Ini Contohnya",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbEdhOS1Makh6cmRmdUZsd3FrdHVZNEI4dGZ5Tm9pNFVMZUlyWkNpNVRqSnRPV3BHNkhtTnJ4SjBRNHZkMFB1RDZJTG5fc0hVZThlWFc5c09lVGhnV0tCYnBBMU9mc0hBckVOaGZhUkxfMGhYeExKYWlUTWY5Vktzc3h4eDBjcklWckdIc2hZZEtyNEVCeHdEbm5vSDVlUkdPZE42VEh3N1FHdUJ0VnlYaGkzb3FGYkR6Qnc?oc=5",
-      "image": null,
-      "summary": "Psikolog Ungkap Cara Memberikan Sanksi Edukatif kepada Anak, Ini Contohnya Tribunnews.com",
+      "url": "https://www.tribunnews.com/kesehatan/7926526/psikolog-ungkap-cara-memberikan-sanksi-edukatif-kepada-anak-ini-contohnya",
+      "image": "https://asset.tribunnews.com/LlCu0I_JNyykeech7otxEbGxRTQ=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/Mengenal-gerakan-dan-permainan-di-Rumah-Anak-SIGAP.jpg",
+      "summary": "Psikolog menyarankan orang tua memberikan sanksi edukatif yang disesuaikan dengan usia dan tahap perkembangan anak.",
       "publishedAt": "Fri, 18 Dec 2026 04:30:07 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400",
       "trending": true,
+      "trendRank": 4
+    },
+    {
+      "title": "Duduk Perkara Eks Dokter PSIS Terseret Dugaan Pencemaran Nama",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcko1SFBhOThYRDJxa2Q1NUJLQ2M0bUZ5Qm1oNEF1NjN0T0FCXy0yc21Icm9QdUFBWmYyOWFlNTdHc2pleEd6eUEyMkFUNER2dFNkUThZejBFXzItbU9wRnc5bGhrZVltQXJCc1NablJrajNvMWJfOTd6NEkweTVnYmxBT3dkVHZWM2l2NzhiaU1haFlqc3BsTndtcVpuVHF5WEEwNnV2TDRJWWZk0gGfAUFVX3lxTE9oYVRvWGo4cHZtTGhNbGNXNHlSQkpESE9tNW5nbVFnU2Z2VU5taHpKWmVpYVZHb1FGaEtoalhVWWxlaG5NMWNjbDlRS3l5RWpWMjNObm9VT0dBa3FRRDJKNXlHR0RUVHlkOW41MUt4Zy1qRHcyeFpVQTk0OTZ3bGJXNEZKX0VWVG5IWUV6X2hIUkx5OERBXzhiUjZyME1IQQ?oc=5",
+      "image": null,
+      "summary": "Duduk Perkara Eks Dokter PSIS Terseret Dugaan Pencemaran Nama Liputan6.com",
+      "publishedAt": "Fri, 18 Dec 2026 03:45:48 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22",
+      "trending": true,
       "trendRank": 3
     },
     {
-      "title": "Dokter THT Ungkap Cara Aman Pakai Earphone, Perhatikan Volume dan Durasinya",
-      "url": "https://www.tribunnews.com/kesehatan/7926492/dokter-tht-ungkap-cara-aman-pakai-earphone-perhatikan-volume-dan-durasinya",
-      "image": "https://asset.tribunnews.com/1LrwgVPSQeFUxqIU2eCZ439cK2I=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/earphone-untuk-liburan.jpg",
-      "summary": "Dokter THT menyarankan penggunaan earphone dengan volume tidak lebih dari 50 persen, durasi maksimal 4-5 jam sehari, dan tidak digunakan saat tidur.",
+      "title": "Dokter THT Ungkap Cara Aman Pakai Earphone, Perhatikan Volume dan Durasinya - Halaman 3",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbFRGT1RTYkh0SnJtWHVBR2tfb3JPQk9fUzFKcTJfR3YwR3NPMFJzcVRBUFJBaktWa3o1ZTdjTVgwUUU1cmJaRm9Zb3VrR282cXQzVTFWdW1NaWJ1UzZCTWtLSW5fdEduWVhyNTRpTHhPdHA4dE54a1NlUEppUXRIaXR0SW1KV2k0eUs0WUY1emVIUTBHaWUtLThZX2ZTZy0zZFU2REJWa2J6Q0x6LTlEZTNrSXVlbmRqcGFxRzNOaDJBQQ?oc=5",
+      "image": null,
+      "summary": "Dokter THT Ungkap Cara Aman Pakai Earphone, Perhatikan Volume dan Durasinya - Halaman 3 Tribunnews.com",
       "publishedAt": "Fri, 18 Dec 2026 03:27:17 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400"
@@ -119,15 +190,6 @@
       "color": "#d35400"
     },
     {
-      "title": "Sudah Coba IF dan Defisit Kalori tapi BB Susah Turun? Ini Kata Dokter Gizi",
-      "url": "https://health.detik.com/diet/d-8803006/sudah-coba-if-dan-defisit-kalori-tapi-bb-susah-turun-ini-kata-dokter-gizi",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2025/08/01/ilustrasi-diet-turun-berat-badan-1754039741980_169.jpeg?w=360&amp;q=90",
-      "summary": "Diet sering kali menghadapi tantangan seperti rasa lapar, craving, dan kebosanan. Dokter merekomendasikan pola makan teratur dan porsi untuk hasil optimal.",
-      "publishedAt": "Fri, 18 Dec 2026 00:04:15 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
       "title": "Subvarian Covid-19 Perijove yang Dipantau WHO Belum Terdeteksi di Indonesia, Kenali Gejalanya",
       "url": "https://www.tribunnews.com/kesehatan/7926417/subvarian-covid-19-perijove-yang-dipantau-who-belum-terdeteksi-di-indonesia-kenali-gejalanya",
       "image": "https://asset.tribunnews.com/8P8f9_dud4PYoFOQ5XMZHstxPNc=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/UPDAT-ILUSTRASI-COVID-19-5435242534645786.jpg",
@@ -136,7 +198,34 @@
       "source": "Tribunnews.com",
       "color": "#d35400",
       "trending": true,
-      "trendRank": 7
+      "trendRank": 9
+    },
+    {
+      "title": "Proteksi Penyakit Kronis hingga Rp1 Miliar Tanpa Medical Check-Up, Simak Keunggulan BCA Life MyGuard - Critical Care",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOUVVvQlltVms3THJDampmWEF2MDBrLUwzZ1prVGdlZG9YQWRQSmlCWjVQNHVoSENzNV9TaXp3NWZWMk1KQWN2QnhfbTJkM09BWHk3a0xSOTllTlNpRVFOU2R5RGNNU0NoQnVrVFUzMVVMeUdrNEF4c1pnSFF4RjBwaXRGY0JUWm4xZVJBY1dtbkZFRkJiYUI3LWo5WnNBM01ncjZoZVNOZ0s3aU52dUZnRE9vY0VnX01nanU2QnZVdnd6S0hnRE1pVmlsYzJMemJNbVg1STZBUXdPWnlyM0NtWDlmdjM5N0lSVVM3eFZXa9IB5AFBVV95cUxQMzZOQ0hIU3RlNmdGVUtKSGhWTnFWNDF2RUJadmNXaHc0S2czdmo0c1h4bjViakZZV2pqRl9HYkR3QjVWVHo4WTM4eVJOWWFrbHBndEV6NHpSVnFHcDVIZTdJZi1aOXItMDg3Z3VnVkpZSzhuTC1RdjFTWS04Q1l4cjNYdTlJUjdkakk4YmlYcVN1ZVNmZnh2MnhibnFGcnBJQmYxR2ZCWERpaWRNdlpxWlNfSUNYX3FfUTFRMHRjbzdUMW9SVWwwWEM5STQ0RXM0clpRZnA0QnJtTTJZZk93Sno4Y2E?oc=5",
+      "image": null,
+      "summary": "Proteksi Penyakit Kronis hingga Rp1 Miliar Tanpa Medical Check-Up, Simak Keunggulan BCA Life MyGuard - Critical Care Liputan6.com",
+      "publishedAt": "Thu, 17 Dec 2026 17:00:01 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
+    },
+    {
+      "title": "Harris Vriza Jadi Dokter Bucin di Cahaya Bidadari, Begini Cerita Karakter Aidan",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVlh4bDRzamV0VWVOUjg0NmZtOVhoUGdpcWVEVmN5bWN3dkFIcXMySWxVTG5RakVsbVBUeVV4QkpITk9UN3VOV1RNUlJwYnFfbkhrNjB5NEhhYnRWQmozcFVsTldkOXdhYzNmUmtaOUV5RjFqR3BqSFZHaEp2NzZFSmc5LWFpUFEzM255NlQ0d1RhVEdQdFB6STJiRzJEZmF5VHNyZlpGdFluRUFYRDZMWlQ5Y0tZZkVzREFZcVpqckxiQdIBtgFBVV95cUxQRjJSMDVURks0d0oxSGhIQldxWURKQ05jUC16YndRemtaWGl4TTY1a0FrUERXT2x0NmtoRW1PZU5EcTAxOFRaLUVjRE4tYlhBODlmc2pKR1pTN2dIVG1qY2RFWUZKdzlmaTh2V18xRXdSSzJROVNBdkoxai1UVl9KRUw5SFRmdjVwTUtGdXgwaFdGbmZma3BjT2EwZlY2alJSbzk2bjI4N2FBVUk1QjFEWDBoUG9ndw?oc=5",
+      "image": null,
+      "summary": "Harris Vriza Jadi Dokter Bucin di Cahaya Bidadari, Begini Cerita Karakter Aidan Liputan6.com",
+      "publishedAt": "Thu, 17 Dec 2026 15:50:47 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
+    },
+    {
+      "title": "Cara Menyambung Tanaman Terong dengan Takokak agar Akar Lebih Kuat dan Tahan Penyakit",
+      "url": "https://www.liputan6.com/hot/read/8356177/cara-menyambung-tanaman-terong-dengan-takokak",
+      "image": "https://cdn1-production-images-kly.akamaized.net/t64VkGD9agOc8gu9sMl69OEv560=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9421731/original/095586800_1797510436-Gemini_Generated_Image_8382779b6be68622.jpeg",
+      "summary": "Cara menyambung terong dengan takokak, mulai dari memilih bibit, teknik penyambungan, hingga perawatan tanaman.",
+      "publishedAt": "Thu, 17 Dec 2026 15:00:00 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
     },
     {
       "title": "Halusinasi Bisa Jadi Gejala Demensia Lewy Body",
@@ -148,15 +237,6 @@
       "color": "#c0392b"
     },
     {
-      "title": "Ahli Ungkap Dampak Buruk dari Sering Cek HP Sebelum Tidur",
-      "url": "https://health.detik.com/berita-detikhealth/d-8802582/ahli-ungkap-dampak-buruk-dari-sering-cek-hp-sebelum-tidur",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/09/16/ilustrasi-tidur-1789547299619_169.jpeg?w=360&amp;q=90",
-      "summary": "Kebiasaan tidur dengan ponsel dekat dapat memengaruhi kualitas tidur. Dokter merekomendasikan menghindari penggunaan ponsel sebelum tidur agar lebih nyenyak.",
-      "publishedAt": "Thu, 17 Dec 2026 13:03:13 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
       "title": "Pria dengan Varikokel Tidak Selalu Harus Operasi, Kapan Dibutuhkan?",
       "url": "https://health.kompas.com/read/26L17194500068/pria-dengan-varikokel-tidak-selalu-harus-operasi-kapan-dibutuhkan-?source=terkini_artikel",
       "image": "https://asset.kompas.com/crops/IcAookjuJtJvo-RjSpA1lHcQUxI=/0x0:5000x3333/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/07/29/6a6a060dac531.jpg",
@@ -166,24 +246,31 @@
       "color": "#c0392b"
     },
     {
-      "title": "FDA Setujui Tes Darah untuk Deteksi 100 Jenis Kanker, Ini Risiko yang Perlu Diketahui",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNU1B0TzR1THczZm9SSlM5OXpIcVJwT1J5bUlfanUtUmJSWHNJSXdaQ1JJREhNcEpzYWxCeTdabWtpX2hPcFpWVE9hTlB5V1VNN0pSSTJodTdqX2ZsTmp6SWx4aTNLQU5wLUMyRTNzTmt5eWxpdjU1MFd5Sy1sa1hiSHktbDh6bzdtWHpXTmNlYTY0clcyc3p6NmhpZmItcHNITm5xU0tQalY4eGdrMXZraDUyUHJTbFFjT2lZNzF4WXAzRzdjdHdYTEM0LWt2RUlocVF2cEVDQWI2c2c?oc=5",
-      "image": null,
-      "summary": "FDA Setujui Tes Darah untuk Deteksi 100 Jenis Kanker, Ini Risiko yang Perlu Diketahui Kompas.com",
-      "publishedAt": "Thu, 17 Dec 2026 10:19:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b",
-      "trending": true,
-      "trendRank": 6
+      "title": "Bukan Sekadar Saldo Rekening, Keuangan Sehat Ternyata Berpengaruh pada Kesehatan Mental",
+      "url": "https://www.liputan6.com/lifestyle/read/8356113/bukan-sekadar-saldo-rekening-keuangan-sehat-ternyata-berpengaruh-pada-kesehatan-mental",
+      "image": "https://cdn0-production-images-kly.akamaized.net/6-zViF797Xl1gZH26JChkGs2QSE=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9421658/original/066746400_1797505349-luis-villasmil-mlVbMbxfWI4-unsplash.jpg",
+      "summary": "Memahami kondisi keuangan, mengatur pengeluaran, dan mengambil keputusan sesuai kemampuan dapat membantu menjaga kesehatan mental.",
+      "publishedAt": "Thu, 17 Dec 2026 12:00:58 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
     },
     {
-      "title": "Apakah Tuli Sama Sekali Tidak Bisa Mendengar? Kenali Jenis-jenis Gangguan Pendengaran",
-      "url": "https://www.tribunnews.com/kesehatan/7926183/apakah-tuli-sama-sekali-tidak-bisa-mendengar-kenali-jenis-jenis-gangguan-pendengaran",
-      "image": "https://asset.tribunnews.com/0z_ovcvNeRJXNB0_yerGWJZHs5A=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/PEMERIKSAAN-PENDENGARAN.jpg",
-      "summary": "Tuli atau gangguan pendengaran tidak selalu berarti sama sekali tidak bisa mendengar, terdapat tiga jenis gangguan pendengaran, berikut penjelasannya.",
-      "publishedAt": "Thu, 17 Dec 2026 07:26:00 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
+      "title": "FDA Setujui Tes Darah untuk Deteksi 100 Jenis Kanker, Ini Risiko yang Perlu Diketahui",
+      "url": "https://health.kompas.com/read/26L17171907668/fda-setujui-tes-darah-untuk-deteksi-100-jenis-kanker-ini-risiko-yang-perlu?source=terkini_artikel",
+      "image": "https://asset.kompas.com/crops/__VzSqnnZ5j7XEd739qCmCMukuU=/0x22:1500x772/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/06/17/6a31fbb46b08a.jpg",
+      "summary": "FDA menyetujui tes darah Galleri untuk mendeteksi 100 jenis kanker, tetapi pakar mengingatkan manfaatnya belum terbukti menurunkan kematian.",
+      "publishedAt": "Thu, 17 Dec 2026 10:19:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b"
+    },
+    {
+      "title": "Mobilitas Meningkat Saat Libur Nataru, Waspadai Penyakit Pernapasan",
+      "url": "https://kesehatan.liputan6.com/info-sehat/read/8355820/mobilitas-meningkat-saat-libur-nataru-waspadai-penyakit-pernapasan",
+      "image": "https://cdn1-production-images-kly.akamaized.net/_eCGzrbnIO8Zdfi7zzf6wU8fg6o=/0x0:1280x720/1200x675/filters:quality(75):strip_icc():format(jpeg):watermark(kly-media-production/assets/images/watermarks/liputan6/watermark-color-landscape-new.png,1100,20,0)/kly-media-production/medias/5554781/original/098529600_1776129841-aji.jpeg",
+      "summary": "Jika sakit sebelum libur Nataru sebaiknya perjalanan ditunda hingga kondisi membaik.",
+      "publishedAt": "Thu, 17 Dec 2026 06:00:17 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
     },
     {
       "title": "Mengenal Veneer Gigi, dari Indikasi Medis hingga Efek Sampingnya",
@@ -195,31 +282,13 @@
       "color": "#c0392b"
     },
     {
-      "title": "Cuaca Mendung atau Hujan Tetap Wajib Pakai Sunscreen, Dokter Ungkap Alasannya",
-      "url": "https://www.tribunnews.com/kesehatan/7926073/cuaca-mendung-atau-hujan-tetap-wajib-pakai-sunscreen-dokter-ungkap-alasannya",
-      "image": "https://asset.tribunnews.com/4pdJpYtxIlBBaw82kP9zEOzNqHM=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/10-bahan-skincare-yang-berbahaya-bagi-ibu-hamil.jpg",
-      "summary": "Dokter ingatkan masyarakat tetap menggunakan sunscreen meski cuaca mendung atau hujan, sinar UVA dapat menembus awan dan memicu penuaan dini.",
-      "publishedAt": "Thu, 17 Dec 2026 03:34:00 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
-    },
-    {
-      "title": "Perijove Belum Terdeteksi, Kemenkes Ungkap Varian COVID-19 Dominan di RI",
-      "url": "https://health.detik.com/berita-detikhealth/d-8801775/perijove-belum-terdeteksi-kemenkes-ungkap-varian-covid-19-dominan-di-ri",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2024/07/19/ilustrasi-virus-nile_169.jpeg?w=360&amp;q=90",
-      "summary": "Kemenkes memastikan subvarian COVID-19 Perijove belum terdeteksi di Indonesia. Varian dominan saat ini adalah RE.1 dan RE.1.1.5.",
-      "publishedAt": "Thu, 17 Dec 2026 03:01:41 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
-      "title": "Membaca Sinyal Tubuh Lewat CKG, Hadiah Kecil Buat Diri di Akhir Tahun",
-      "url": "https://health.detik.com/berita-detikhealth/d-8801719/membaca-sinyal-tubuh-lewat-ckg-hadiah-kecil-buat-diri-di-akhir-tahun",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/09/29/cegah-penularan-tbc-warga-gambir-jalani-skrining-dan-cek-kesehatan-gratis-1790667050954_169.jpeg?w=360&amp;q=90",
-      "summary": "Program CKG Kemenkes RI capai 128 juta peserta, dorong masyarakat jaga kesehatan sebelum sakit. Akses layanan mudah di puskesmas dan komunitas.",
-      "publishedAt": "Thu, 17 Dec 2026 02:03:57 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
+      "title": "6 Manfaat Menonton Ulang Serial Favorit untuk Kesehatan Mental",
+      "url": "https://kesehatan.liputan6.com/psikologi/read/8355375/6-manfaat-menonton-ulang-serial-favorit-untuk-kesehatan-mental",
+      "image": "https://cdn0-production-images-kly.akamaized.net/EgzDTL1qNPVLSkghAySSp1T3Ck8=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4656263/original/022086900_1700490149-freestocks-11SgH7U6TmI-unsplash.jpg",
+      "summary": "Menonton ulang serial favorit bukan sekadar hiburan. Kenali enam manfaatnya untuk kesehatan mental",
+      "publishedAt": "Thu, 17 Dec 2026 02:00:00 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
     },
     {
       "title": "Waspadai Gejala Sumbatan Usus, Komplikasi yang Bisa Terjadi Setelah Operasi",
@@ -249,28 +318,10 @@
       "color": "#d35400"
     },
     {
-      "title": "Spekulasi Keamanan di Balik Kebiasaan Xi Jinping Bawa Tumbler di Acara Kenegaraan",
-      "url": "https://health.detik.com/berita-detikhealth/d-8801559/spekulasi-keamanan-di-balik-kebiasaan-xi-jinping-bawa-tumbler-di-acara-kenegaraan",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/g20-summit-xi-jinping-1797399416422_169.jpeg?w=360&amp;q=90",
-      "summary": "Kebiasaan Xi Jinping membawa tumbler di acara kenegaraan memicu banyak spekulasi. Mulai dari risiko peracunan hingga perlindungan jejak DNA.",
-      "publishedAt": "Wed, 16 Dec 2026 23:05:28 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
-      "title": "Fabio Calonego Kesepian di Persija, Seberapa Besar Dampaknya ke Mental?",
-      "url": "https://health.detik.com/kebugaran/d-8801558/fabio-calonego-kesepian-di-persija-seberapa-besar-dampaknya-ke-mental",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/07/16/fabio-calonego-persija-jakarta-1784185074075_169.jpeg?w=360&amp;q=90",
-      "summary": "Fabio Calonego merasa kesepian di Persija Jakarta. Ini karena ia sebagai satu-satunya pemain Brasil. Sampai muncul rumor ia ingin hengkang.",
-      "publishedAt": "Wed, 16 Dec 2026 22:16:45 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
       "title": "Dokter Ungkap Cara Tangani Kista Cokelat, Operasi Perlu Pertimbangkan Cadangan Sel Telur",
-      "url": "https://www.tribunnews.com/kesehatan/7925992/dokter-ungkap-cara-tangani-kista-cokelat-operasi-perlu-pertimbangkan-cadangan-sel-telur",
-      "image": "https://asset.tribunnews.com/amnt1JLBFUt-Goj9aRxQ7N_WevI=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/Ilustrasi-kista-cokelat-yang-terjadi-pada-rahim.jpg",
-      "summary": "Dokter dr. Susan Melinda pertimbangkan penanganan kista cokelat pasien di RSIA Melinda Bandung",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQb3RfUm9oMkZVUVpLVE9ZU2x4ZmhUelFKc0ZKLVVEN08ya3VURy11YzFMRFRaM2ttRTRCemZwTTFiallDdzV2TFpMQ2JkWmh0djdqcXVaZ3lFM3lpMXgxeWNWSlU1TU8zVC1yTGQyQ1c1SG12UkdTQ2VnUy1SSER3SXdDSzlubXk0SzU2UFdSXzhNbU5KRWQ0cE1Rb0FsR1BhWU9MNURMT254UF83ZGJ3SXNucndFRzVOam5nYXRVZ1ZtdUVaMTVKYWZpamU?oc=5",
+      "image": null,
+      "summary": "Dokter Ungkap Cara Tangani Kista Cokelat, Operasi Perlu Pertimbangkan Cadangan Sel Telur Tribunnews.com",
       "publishedAt": "Wed, 16 Dec 2026 20:51:19 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400"
@@ -286,43 +337,32 @@
     },
     {
       "title": "UKRIDA Primaya Hospital Gelar Seminar Pencegahan Diabetes",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTzJGaXlMU00wOWpiRXFNalowWnpmTHhZWXZWNC1tRjdqblI4VGVnR2N2VHZmZGFvakhFQy0weWgyU2dDazktU1l5REFyRjZPemJYRFdpOTU0NVlhY053ZVpHRDB5N0hsZURGaG9JNmpkVmlCeFIxUEROb2ZfdTBNczU5Q3RyS3lvaC1BeGxvbVZxQVlqS0hHWWx5azlKUQ?oc=5",
+      "url": "https://www.tempo.co/info-tempo/ukrida-primaya-hospital-gelar-seminar-pencegahan-diabetes-2310414",
       "image": null,
       "summary": "UKRIDA Primaya Hospital Gelar Seminar Pencegahan Diabetes Tempo.co",
       "publishedAt": "Wed, 16 Dec 2026 09:20:00 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50",
       "trending": true,
-      "trendRank": 4
-    },
-    {
-      "title": "Siloam Heart Hospital Hadirkan Bathrobe Batik Depok untuk Pasien",
-      "url": "https://health.kompas.com/read/26L16133900568/siloam-heart-hospital-hadirkan-bathrobe-batik-depok-untuk-pasien?source=terkini_artikel",
-      "image": "https://asset.kompas.com/crops/kydueNQi-urHEkpkU3GDJYETDSY=/0x0:0x0/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/12/16/6b21e77ab5ab5.jpg",
-      "summary": "Siloam Heart Hospital menggandeng perajin batik lokal asal Depok demi menghadirkan perawatan nyaman dalam wisata medis 2027.",
-      "publishedAt": "Wed, 16 Dec 2026 06:39:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
+      "trendRank": 10
     },
     {
       "title": "BPOM Gelar Uji Cepat Makanan di Pusat Perbelanjaan",
-      "url": "https://www.tempo.co/foto/arsip/bpom-gelar-uji-cepat-makanan-di-pusat-perbelanjaan-2310407",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObWlEMzZwMjZrYTdscVNWZTlfaGRySnYtRWw5ZE4yMU5sZTBEVlpycHV6aXh1TTBEcldZR2JpbUVMZGdOUDZiTjVDRHB6OGJZOXQ5anNMSngxMThZZVNIeEVqcG42N18xa0h1ejRfV3ZjeGxyZXJIQk9QTEw0dndFd05yLUN4N2QtSEd1OHhSbGw1eVpu?oc=5",
       "image": null,
       "summary": "BPOM Gelar Uji Cepat Makanan di Pusat Perbelanjaan Tempo.co",
       "publishedAt": "Wed, 16 Dec 2026 04:10:00 GMT",
       "source": "Tempo.co",
-      "color": "#2c3e50",
-      "trending": true,
-      "trendRank": 8
+      "color": "#2c3e50"
     },
     {
-      "title": "Punya Psoriasis? Gusi Berdarah Sebaiknya Jangan Disepelekan",
-      "url": "https://health.kompas.com/read/26L16093600368/punya-psoriasis-gusi-berdarah-sebaiknya-jangan-disepelekan?source=wp_terkini",
-      "image": "https://asset.kompas.com/crops/_z_1wfSW8U11TiW3dhKdiyDu5tk=/183x65:1220x756/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/12/15/6b20f8df12db8.jpg",
-      "summary": "Dokter menjelaskan hubungan psoriasis dengan penyakit gusi serta cara menjaga kesehatan gigi dan mulut bagi penderitanya.",
-      "publishedAt": "Wed, 16 Dec 2026 02:36:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
+      "title": "Buat Apa Prabowo Minta Ada 3.000 Klinik Gigi Keliling",
+      "url": "https://www.tempo.co/politik/prabowo-3-000-klinik-gigi-keliling-2310333",
+      "image": null,
+      "summary": "Buat Apa Prabowo Minta Ada 3.000 Klinik Gigi Keliling Tempo.co",
+      "publishedAt": "Wed, 16 Dec 2026 03:30:00 GMT",
+      "source": "Tempo.co",
+      "color": "#2c3e50"
     },
     {
       "title": "Polisi Cek Ancaman Bom di RSUD Tarakan",
@@ -339,42 +379,6 @@
       "image": null,
       "summary": "Kehamilan Berisiko di Jerman? Bisa Tetap Digaji Meski Tidak Bekerja Tempo.co",
       "publishedAt": "Mon, 14 Dec 2026 06:19:00 GMT",
-      "source": "Tempo.co",
-      "color": "#2c3e50"
-    },
-    {
-      "title": "Sebentar Lagi Kandungan Obat akan Punya Standar Global",
-      "url": "https://www.tempo.co/gaya-hidup/sebentar-lagi-kandungan-obat-akan-punya-standar-global-2309291",
-      "image": null,
-      "summary": "Sebentar Lagi Kandungan Obat akan Punya Standar Global Tempo.co",
-      "publishedAt": "Sat, 12 Dec 2026 14:30:00 GMT",
-      "source": "Tempo.co",
-      "color": "#2c3e50"
-    },
-    {
-      "title": "Bagaimana Kebakaran Hutan Memicu Stunting",
-      "url": "https://www.tempo.co/lingkungan/bagaimana-kebakaran-hutan-memicu-stunting-2309651",
-      "image": null,
-      "summary": "Bagaimana Kebakaran Hutan Memicu Stunting Tempo.co",
-      "publishedAt": "Sat, 12 Dec 2026 09:00:00 GMT",
-      "source": "Tempo.co",
-      "color": "#2c3e50"
-    },
-    {
-      "title": "Kebocoran Cukai Rokok dengan Pita Asli",
-      "url": "https://www.tempo.co/kolom/kebocoran-cukai-rokok-dengan-pita-asli-2309672",
-      "image": null,
-      "summary": "Kebocoran Cukai Rokok dengan Pita Asli Tempo.co",
-      "publishedAt": "Sat, 12 Dec 2026 04:05:00 GMT",
-      "source": "Tempo.co",
-      "color": "#2c3e50"
-    },
-    {
-      "title": "Bagaimana Layanan Medis Bertahan Setelah Kerusuhan Papua",
-      "url": "https://www.tempo.co/politik/layanan-medis-setelah-kerusuhan-papua-2309610",
-      "image": null,
-      "summary": "Bagaimana Layanan Medis Bertahan Setelah Kerusuhan Papua Tempo.co",
-      "publishedAt": "Fri, 11 Dec 2026 23:45:00 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50"
     }
