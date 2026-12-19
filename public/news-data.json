@@ -1,10 +1,39 @@
 {
-  "crawledAt": "2026-12-19T04:02:50.151Z",
+  "crawledAt": "2026-12-19T09:54:39.909Z",
   "count": 40,
   "articles": [
     {
+      "title": "Alisia Rininta Manfaatkan ChatGPT untuk Dalami Peran Dokter di Cahaya Bidadari",
+      "url": "https://www.liputan6.com/showbiz/read/8357074/alisia-rininta-manfaatkan-chatgpt-untuk-dalami-peran-dokter-di-cahaya-bidadari",
+      "image": "https://cdn1-production-images-kly.akamaized.net/M4YG6648qKhwlhtWzMkYmwt-zyA=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4299318/original/032495000_1674443401-q1.jpg",
+      "summary": "Alisia Rininta manfaatkan ChatGPT untuk mendalami peran dokter di sinetron Cahaya Bidadari. Simak cara Alisia mempelajari istilah medis hingga persiapannya meng",
+      "publishedAt": "Sat, 19 Dec 2026 08:29:58 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
+    },
+    {
+      "title": "Cincin Pintar Ini Buang Sensor Kesehatan dan Fokus ke AI",
+      "url": "https://www.liputan6.com/tekno/read/8353917/cincin-pintar-ini-buang-sensor-kesehatan-dan-fokus-ke-ai",
+      "image": "https://cdn0-production-images-kly.akamaized.net/LyOxwmcbSub3gGjfgFrirZ4MCIY=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9418890/original/063279400_1797229138-intro-1796856294.webp",
+      "summary": "Berbeda dari smart ring lain, Pebble Index 01 mengandalkan tombol dan mikrofon untuk mencatat ide serta akses AI di iPhone dan Android.",
+      "publishedAt": "Sat, 19 Dec 2026 05:22:26 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
+    },
+    {
+      "title": "China Konfirmasi 3 Kasus MERS Pertama Sejak 2015, 1 Pasien Meninggal",
+      "url": "https://health.detik.com/berita-detikhealth/d-8804897/china-konfirmasi-3-kasus-mers-pertama-sejak-2015-1-pasien-meninggal",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/19/810874280-1797652199903_169.jpeg?w=360&amp;q=90",
+      "summary": "China mengonfirmasi tiga kasus Middle East Respiratory Syndrome (MERS) di wilayah Xinjiang. Kasus tersebut menjadi yang pertama dilaporkan di China sejak 2015.",
+      "publishedAt": "Sat, 19 Dec 2026 05:06:23 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e",
+      "trending": true,
+      "trendRank": 1
+    },
+    {
       "title": "Apa Saja Perubahan Layanan BPJS Kesehatan dalam Perpres 117?",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ2JaYVpXSElLOFlLbkttbDNya3FYVlZ4VFdFWUpneHlEM2RWN0JWd2drODVRMjVYTDRfUTN1eWUwT3NwYzdKN2VucFBjVElZWDlQWkJWM1hscGhHdWtWSEZHV1RaZUFFLVhCbi1vaTd0UVJGdzVxVENzSVBLLWVmbXlsaXg0ZEZZUnV0ZnA2dERSQTlIZ3MzZFRxU3hkdw?oc=5",
+      "url": "https://www.tempo.co/politik/apa-saja-perubahan-layanan-bpjs-kesehatan-dalam-perpres-117--2310934",
       "image": null,
       "summary": "Apa Saja Perubahan Layanan BPJS Kesehatan dalam Perpres 117? Tempo.co",
       "publishedAt": "Sat, 19 Dec 2026 02:30:00 GMT",
@@ -14,22 +43,31 @@
       "trendRank": 5
     },
     {
+      "title": "Ukuran Diet Sukses Bukan Cuma Timbangan, Dokter Sebut Angka Ini Tak Kalah Penting",
+      "url": "https://health.detik.com/diet/d-8804667/ukuran-diet-sukses-bukan-cuma-timbangan-dokter-sebut-angka-ini-tak-kalah-penting",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/03/04/1812039149-1772601987728_169.jpeg?w=360&amp;q=90",
+      "summary": "Keberhasilan diet sering kali diukur dari angka yang muncul di timbangan. Padahal ada banyak indikator lain yang tak kalah penting.",
+      "publishedAt": "Sat, 19 Dec 2026 02:09:01 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e",
+      "trending": true,
+      "trendRank": 6
+    },
+    {
       "title": "Merasakan Jogging di Waduk Melati, Viral Disebut 'Merlion Park' versi Tanah Abang",
       "url": "https://health.detik.com/kebugaran/d-8804644/merasakan-jogging-di-waduk-melati-viral-disebut-merlion-park-versi-tanah-abang",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/19/ipal-waduk-melati-1797636514729_169.jpeg?w=360&amp;q=90",
       "summary": "Menemukan tempat untuk sejenak menikmati suasana luar ruang bisa jadi pilihan tuk melepas penat. Sambil olahraga pagi, mampir ke Merlion Park versi Tanah Abang.",
       "publishedAt": "Sat, 19 Dec 2026 01:09:47 GMT",
       "source": "Detik Health",
-      "color": "#e63a2e",
-      "trending": true,
-      "trendRank": 1
+      "color": "#e63a2e"
     },
     {
-      "title": "Jangan Diabaikan, 5 Rutinitas Pagi Ini Bisa Jaga Ginjal Tetap Sehat",
-      "url": "https://health.detik.com/berita-detikhealth/d-8803976/jangan-diabaikan-5-rutinitas-pagi-ini-bisa-jaga-ginjal-tetap-sehat",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/08/21/ilustrasi-ginjal-1787298236314_169.jpeg?w=360&amp;q=90",
-      "summary": "Rutinitas pagi yang baik dapat mendukung kesehatan ginjal. Mulai hari dengan buang air kecil, minum air, dan sarapan seimbang untuk menjaga fungsi ginjal.",
-      "publishedAt": "Fri, 18 Dec 2026 23:04:52 GMT",
+      "title": "Benarkah Minum Air Putih Saat Bangun Tidur Bikin Kurus? Begini Faktanya",
+      "url": "https://health.detik.com/berita-detikhealth/d-8803969/benarkah-minum-air-putih-saat-bangun-tidur-bikin-kurus-begini-faktanya",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2025/01/02/ilustrasi-wanita-minum-air-putih_169.jpeg?w=360&amp;q=90",
+      "summary": "Minum air putih di pagi hari kerap dipercaya bisa membantu menurunkan berat badan atau diet. Lantas, bagaimana faktanya? Simak penjelasan berikut ini.",
+      "publishedAt": "Sat, 19 Dec 2026 00:07:57 GMT",
       "source": "Detik Health",
       "color": "#e63a2e"
     },
@@ -43,8 +81,17 @@
       "color": "#d35400"
     },
     {
+      "title": "Sering Mendengkur dan Mengantuk pada Siang Hari? Kenali Biaya Pemeriksaan Sleep Apnea",
+      "url": "https://www.tribunnews.com/kesehatan/7926788/sering-mendengkur-dan-mengantuk-pada-siang-hari-kenali-biaya-pemeriksaan-sleep-apnea",
+      "image": "https://asset.tribunnews.com/1PBbLBchVmwA1uD7GuN65wOX5_E=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/SLEEP-APNEA-1234dfd.jpg",
+      "summary": "Dokter dr Devianty Oktavia Sp.THT-BKL paparkan biaya pemeriksaan dan terapi Obstructive Sleep Apnea",
+      "publishedAt": "Fri, 18 Dec 2026 18:52:13 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
+    },
+    {
       "title": "Batuk Tak Kunjung Sembuh dan Sering Sesak Napas, Kenali Gejala PPOK",
-      "url": "https://health.kompas.com/read/26L18212000468/batuk-tak-kunjung-sembuh-dan-sering-sesak-napas-kenali-gejala-ppok?source=terkini_artikel",
+      "url": "https://health.kompas.com/read/26L18212000468/batuk-tak-kunjung-sembuh-dan-sering-sesak-napas-kenali-gejala-ppok",
       "image": "https://asset.kompas.com/crops/_rR7M9KKVW0HnWZMnw-tlDydVoM=/0x0:1000x667/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2023/07/29/64c4e9a29ea0a.jpg",
       "summary": "Batuk berkepanjangan, berdahak, dan sesak napas bisa menjadi tanda PPOK. Kenali gejala, faktor risiko, dan cara mendeteksinya sejak dini.",
       "publishedAt": "Fri, 18 Dec 2026 14:20:00 GMT",
@@ -81,17 +128,6 @@
       "image": "https://akcdn.detik.net.id/community/media/visual/2017/01/30/35d3fa8e-dd19-4ca9-91de-e34f6f0b6364_169.jpg?w=360&amp;q=90",
       "summary": "Daging olahan seperti sosis-nugget praktis yang dikonsumsi berlebihan bisa meningkatkan risiko kanker kolorektal. Lantas, apa saja yang bisa jadi alternatif?",
       "publishedAt": "Fri, 18 Dec 2026 12:03:42 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e",
-      "trending": true,
-      "trendRank": 6
-    },
-    {
-      "title": "BGN Pangkas Lagi Anggaran MBG Rp 20,35 T, Ini Rinciannya",
-      "url": "https://health.detik.com/berita-detikhealth/d-8803620/bgn-pangkas-lagi-anggaran-mbg-rp-20-35-t-ini-rinciannya",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/09/kepala-badan-gizi-nasional-bgn-sudaryono-1796823724137_169.jpeg?w=360&amp;q=90",
-      "summary": "Badan Gizi Nasional efisiensi anggaran Program Makan Bergizi Gratis sebesar Rp 20,35 triliun untuk 2026, memastikan efektivitas dan akuntabilitas dana.",
-      "publishedAt": "Fri, 18 Dec 2026 11:33:19 GMT",
       "source": "Detik Health",
       "color": "#e63a2e"
     },
@@ -132,11 +168,11 @@
       "color": "#2c3e50"
     },
     {
-      "title": "KB Pria Masuk Meja Rapat KKSK, Kajian Gandarusa Masih Berproses",
-      "url": "https://health.detik.com/berita-detikhealth/d-8803570/kb-pria-masuk-meja-rapat-kksk-kajian-gandarusa-masih-berproses",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2025/11/15/ilustrasi-obat-1763165847190_169.jpeg?w=360&amp;q=90",
-      "summary": "Pemerintah bahas perluasan opsi kontrasepsi pria dalam Rapat KKSK. Gandarusa, tanaman herbal, jadi alternatif pil KB nonhormonal yang sedang dikaji.",
-      "publishedAt": "Fri, 18 Dec 2026 06:02:33 GMT",
+      "title": "BGN Pangkas Lagi Anggaran MBG Rp 20,35 T, Ini Rinciannya",
+      "url": "https://health.detik.com/berita-detikhealth/d-8803620/bgn-pangkas-lagi-anggaran-mbg-rp-20-35-t-ini-rinciannya",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/09/kepala-badan-gizi-nasional-bgn-sudaryono-1796823724137_169.jpeg?w=360&amp;q=90",
+      "summary": "Badan Gizi Nasional efisiensi anggaran Program Makan Bergizi Gratis sebesar Rp 20,35 triliun untuk 2026, memastikan efektivitas dan akuntabilitas dana.",
+      "publishedAt": "Fri, 18 Dec 2026 07:02:01 GMT",
       "source": "Detik Health",
       "color": "#e63a2e"
     },
@@ -153,9 +189,9 @@
     },
     {
       "title": "Duduk Perkara Eks Dokter PSIS Terseret Dugaan Pencemaran Nama",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcko1SFBhOThYRDJxa2Q1NUJLQ2M0bUZ5Qm1oNEF1NjN0T0FCXy0yc21Icm9QdUFBWmYyOWFlNTdHc2pleEd6eUEyMkFUNER2dFNkUThZejBFXzItbU9wRnc5bGhrZVltQXJCc1NablJrajNvMWJfOTd6NEkweTVnYmxBT3dkVHZWM2l2NzhiaU1haFlqc3BsTndtcVpuVHF5WEEwNnV2TDRJWWZk0gGfAUFVX3lxTE9oYVRvWGo4cHZtTGhNbGNXNHlSQkpESE9tNW5nbVFnU2Z2VU5taHpKWmVpYVZHb1FGaEtoalhVWWxlaG5NMWNjbDlRS3l5RWpWMjNObm9VT0dBa3FRRDJKNXlHR0RUVHlkOW41MUt4Zy1qRHcyeFpVQTk0OTZ3bGJXNEZKX0VWVG5IWUV6X2hIUkx5OERBXzhiUjZyME1IQQ?oc=5",
-      "image": null,
-      "summary": "Duduk Perkara Eks Dokter PSIS Terseret Dugaan Pencemaran Nama Liputan6.com",
+      "url": "https://www.liputan6.com/regional/read/8356394/duduk-perkara-eks-dokter-psis-terseret-dugaan-pencemaran-nama",
+      "image": "https://cdn0-production-images-kly.akamaized.net/5sWd7CbmR4kjugvyGTo_xZLNCm8=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9421935/original/006465800_1797565546-IMG-20261218-WA3514.jpg",
+      "summary": "Ratusan konten dari mantan dokter PSIS Semarang Mufida Rizqiyani dipersoalkan karena dugaan pencemaran nama baik.",
       "publishedAt": "Fri, 18 Dec 2026 03:45:48 GMT",
       "source": "Liputan6.com",
       "color": "#e67e22",
@@ -164,28 +200,10 @@
     },
     {
       "title": "Dokter THT Ungkap Cara Aman Pakai Earphone, Perhatikan Volume dan Durasinya - Halaman 3",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbFRGT1RTYkh0SnJtWHVBR2tfb3JPQk9fUzFKcTJfR3YwR3NPMFJzcVRBUFJBaktWa3o1ZTdjTVgwUUU1cmJaRm9Zb3VrR282cXQzVTFWdW1NaWJ1UzZCTWtLSW5fdEduWVhyNTRpTHhPdHA4dE54a1NlUEppUXRIaXR0SW1KV2k0eUs0WUY1emVIUTBHaWUtLThZX2ZTZy0zZFU2REJWa2J6Q0x6LTlEZTNrSXVlbmRqcGFxRzNOaDJBQQ?oc=5",
-      "image": null,
-      "summary": "Dokter THT Ungkap Cara Aman Pakai Earphone, Perhatikan Volume dan Durasinya - Halaman 3 Tribunnews.com",
+      "url": "https://m.tribunnews.com/kesehatan/7926492/dokter-tht-ungkap-cara-aman-pakai-earphone-perhatikan-volume-dan-durasinya?page=3",
+      "image": "https://asset.tribunnews.com/1LrwgVPSQeFUxqIU2eCZ439cK2I=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/earphone-untuk-liburan.jpg",
+      "summary": "Dokter THT menyarankan penggunaan earphone dengan volume tidak lebih dari 50 persen, durasi maksimal 4-5 jam sehari, dan tidak digunakan saat tidur. - Halaman 3",
       "publishedAt": "Fri, 18 Dec 2026 03:27:17 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
-    },
-    {
-      "title": "Merasa Bugar Tak Jamin Ginjal Aman, Ini Sinyal yang Kerap Diabaikan",
-      "url": "https://health.detik.com/berita-detikhealth/d-8803311/merasa-bugar-tak-jamin-ginjal-aman-ini-sinyal-yang-kerap-diabaikan",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/08/21/ilustrasi-ginjal-1787298236314_169.jpeg?w=360&amp;q=90",
-      "summary": "Meskipun aktif, fungsi ginjal bisa menurun tanpa gejala. Kenali tanda-tanda halus dan pentingnya pemeriksaan rutin untuk mencegah kerusakan lebih lanjut.",
-      "publishedAt": "Fri, 18 Dec 2026 03:05:06 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
-      "title": "Dokter THT Ungkap Bahaya Membersihkan Telinga Pakai Cotton Bud, Bisa Picu Radang",
-      "url": "https://www.tribunnews.com/kesehatan/7926485/dokter-tht-ungkap-bahaya-membersihkan-telinga-pakai-cotton-bud-bisa-picu-radang",
-      "image": "https://asset.tribunnews.com/aK8rmTNHHNdYwpGqiP3wk4NArfQ=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/infeksi-otak-gara-gara-cutton-bud.jpg",
-      "summary": "Dokter THT sebut penggunaan cotton bud untuk membersihkan telinga berisiko mendorong kotoran masuk, memicu radang, hingga kapas bisa tertinggal.",
-      "publishedAt": "Fri, 18 Dec 2026 03:00:00 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400"
     },
@@ -202,28 +220,19 @@
     },
     {
       "title": "Proteksi Penyakit Kronis hingga Rp1 Miliar Tanpa Medical Check-Up, Simak Keunggulan BCA Life MyGuard - Critical Care",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOUVVvQlltVms3THJDampmWEF2MDBrLUwzZ1prVGdlZG9YQWRQSmlCWjVQNHVoSENzNV9TaXp3NWZWMk1KQWN2QnhfbTJkM09BWHk3a0xSOTllTlNpRVFOU2R5RGNNU0NoQnVrVFUzMVVMeUdrNEF4c1pnSFF4RjBwaXRGY0JUWm4xZVJBY1dtbkZFRkJiYUI3LWo5WnNBM01ncjZoZVNOZ0s3aU52dUZnRE9vY0VnX01nanU2QnZVdnd6S0hnRE1pVmlsYzJMemJNbVg1STZBUXdPWnlyM0NtWDlmdjM5N0lSVVM3eFZXa9IB5AFBVV95cUxQMzZOQ0hIU3RlNmdGVUtKSGhWTnFWNDF2RUJadmNXaHc0S2czdmo0c1h4bjViakZZV2pqRl9HYkR3QjVWVHo4WTM4eVJOWWFrbHBndEV6NHpSVnFHcDVIZTdJZi1aOXItMDg3Z3VnVkpZSzhuTC1RdjFTWS04Q1l4cjNYdTlJUjdkakk4YmlYcVN1ZVNmZnh2MnhibnFGcnBJQmYxR2ZCWERpaWRNdlpxWlNfSUNYX3FfUTFRMHRjbzdUMW9SVWwwWEM5STQ0RXM0clpRZnA0QnJtTTJZZk93Sno4Y2E?oc=5",
-      "image": null,
-      "summary": "Proteksi Penyakit Kronis hingga Rp1 Miliar Tanpa Medical Check-Up, Simak Keunggulan BCA Life MyGuard - Critical Care Liputan6.com",
+      "url": "https://www.liputan6.com/health/read/8355746/proteksi-penyakit-kronis-hingga-rp1-miliar-tanpa-medical-check-up-simak-keunggulan-bca-life-myguard-critical-care",
+      "image": "https://cdn1-production-images-kly.akamaized.net/TRC14CPO0Ii31BgjOJ_cifuRpss=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9421183/original/047297800_1797483162-WhatsApp_Image_2026-12-17_at_11.18.30.jpeg",
+      "summary": "Antisipasi risiko penyakit sejak dini dengan MyGuard - Critical Care dari BCA dan BCA Life. Dapatkan perlindungan jiwa dengan premi mulai Rp14 ribuan!",
       "publishedAt": "Thu, 17 Dec 2026 17:00:01 GMT",
       "source": "Liputan6.com",
       "color": "#e67e22"
     },
     {
       "title": "Harris Vriza Jadi Dokter Bucin di Cahaya Bidadari, Begini Cerita Karakter Aidan",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVlh4bDRzamV0VWVOUjg0NmZtOVhoUGdpcWVEVmN5bWN3dkFIcXMySWxVTG5RakVsbVBUeVV4QkpITk9UN3VOV1RNUlJwYnFfbkhrNjB5NEhhYnRWQmozcFVsTldkOXdhYzNmUmtaOUV5RjFqR3BqSFZHaEp2NzZFSmc5LWFpUFEzM255NlQ0d1RhVEdQdFB6STJiRzJEZmF5VHNyZlpGdFluRUFYRDZMWlQ5Y0tZZkVzREFZcVpqckxiQdIBtgFBVV95cUxQRjJSMDVURks0d0oxSGhIQldxWURKQ05jUC16YndRemtaWGl4TTY1a0FrUERXT2x0NmtoRW1PZU5EcTAxOFRaLUVjRE4tYlhBODlmc2pKR1pTN2dIVG1qY2RFWUZKdzlmaTh2V18xRXdSSzJROVNBdkoxai1UVl9KRUw5SFRmdjVwTUtGdXgwaFdGbmZma3BjT2EwZlY2alJSbzk2bjI4N2FBVUk1QjFEWDBoUG9ndw?oc=5",
-      "image": null,
-      "summary": "Harris Vriza Jadi Dokter Bucin di Cahaya Bidadari, Begini Cerita Karakter Aidan Liputan6.com",
+      "url": "https://www.liputan6.com/showbiz/read/8356249/harris-vriza-jadi-dokter-bucin-di-cahaya-bidadari-begini-cerita-karakter-aidan",
+      "image": "https://cdn0-production-images-kly.akamaized.net/3Kl-g95jn1cyZ72uT-Tnl5cf264=/0x243:1216x928/1200x675/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9421783/original/025621900_1797522005-SaveClip.App_955173950_18657917839039800_456343959187447054_n.jpg",
+      "summary": "Harris Vriza memerankan Aidan Kurniawan, anak pemilik rumah sakit yang jatuh cinta kepada Cahaya dan rela melakukan apa pun demi kebahagiaannya.",
       "publishedAt": "Thu, 17 Dec 2026 15:50:47 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
-    },
-    {
-      "title": "Cara Menyambung Tanaman Terong dengan Takokak agar Akar Lebih Kuat dan Tahan Penyakit",
-      "url": "https://www.liputan6.com/hot/read/8356177/cara-menyambung-tanaman-terong-dengan-takokak",
-      "image": "https://cdn1-production-images-kly.akamaized.net/t64VkGD9agOc8gu9sMl69OEv560=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9421731/original/095586800_1797510436-Gemini_Generated_Image_8382779b6be68622.jpeg",
-      "summary": "Cara menyambung terong dengan takokak, mulai dari memilih bibit, teknik penyambungan, hingga perawatan tanaman.",
-      "publishedAt": "Thu, 17 Dec 2026 15:00:00 GMT",
       "source": "Liputan6.com",
       "color": "#e67e22"
     },
@@ -282,15 +291,6 @@
       "color": "#c0392b"
     },
     {
-      "title": "6 Manfaat Menonton Ulang Serial Favorit untuk Kesehatan Mental",
-      "url": "https://kesehatan.liputan6.com/psikologi/read/8355375/6-manfaat-menonton-ulang-serial-favorit-untuk-kesehatan-mental",
-      "image": "https://cdn0-production-images-kly.akamaized.net/EgzDTL1qNPVLSkghAySSp1T3Ck8=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4656263/original/022086900_1700490149-freestocks-11SgH7U6TmI-unsplash.jpg",
-      "summary": "Menonton ulang serial favorit bukan sekadar hiburan. Kenali enam manfaatnya untuk kesehatan mental",
-      "publishedAt": "Thu, 17 Dec 2026 02:00:00 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
-    },
-    {
       "title": "Waspadai Gejala Sumbatan Usus, Komplikasi yang Bisa Terjadi Setelah Operasi",
       "url": "https://health.kompas.com/read/26L17083500468/waspadai-gejala-sumbatan-usus-komplikasi-yang-bisa-terjadi-setelah-operasi",
       "image": "https://asset.kompas.com/crops/wJjRVzTNN9mlQhkiV0kM07IWqoE=/4x53:734x540/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2023/11/21/655c8df5323ad.jpg",
@@ -319,9 +319,9 @@
     },
     {
       "title": "Dokter Ungkap Cara Tangani Kista Cokelat, Operasi Perlu Pertimbangkan Cadangan Sel Telur",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQb3RfUm9oMkZVUVpLVE9ZU2x4ZmhUelFKc0ZKLVVEN08ya3VURy11YzFMRFRaM2ttRTRCemZwTTFiallDdzV2TFpMQ2JkWmh0djdqcXVaZ3lFM3lpMXgxeWNWSlU1TU8zVC1yTGQyQ1c1SG12UkdTQ2VnUy1SSER3SXdDSzlubXk0SzU2UFdSXzhNbU5KRWQ0cE1Rb0FsR1BhWU9MNURMT254UF83ZGJ3SXNucndFRzVOam5nYXRVZ1ZtdUVaMTVKYWZpamU?oc=5",
-      "image": null,
-      "summary": "Dokter Ungkap Cara Tangani Kista Cokelat, Operasi Perlu Pertimbangkan Cadangan Sel Telur Tribunnews.com",
+      "url": "https://www.tribunnews.com/kesehatan/7925992/dokter-ungkap-cara-tangani-kista-cokelat-operasi-perlu-pertimbangkan-cadangan-sel-telur",
+      "image": "https://asset.tribunnews.com/amnt1JLBFUt-Goj9aRxQ7N_WevI=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/Ilustrasi-kista-cokelat-yang-terjadi-pada-rahim.jpg",
+      "summary": "Dokter dr. Susan Melinda pertimbangkan penanganan kista cokelat pasien di RSIA Melinda Bandung",
       "publishedAt": "Wed, 16 Dec 2026 20:51:19 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400"
@@ -348,7 +348,7 @@
     },
     {
       "title": "BPOM Gelar Uji Cepat Makanan di Pusat Perbelanjaan",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObWlEMzZwMjZrYTdscVNWZTlfaGRySnYtRWw5ZE4yMU5sZTBEVlpycHV6aXh1TTBEcldZR2JpbUVMZGdOUDZiTjVDRHB6OGJZOXQ5anNMSngxMThZZVNIeEVqcG42N18xa0h1ejRfV3ZjeGxyZXJIQk9QTEw0dndFd05yLUN4N2QtSEd1OHhSbGw1eVpu?oc=5",
+      "url": "https://www.tempo.co/foto/arsip/bpom-gelar-uji-cepat-makanan-di-pusat-perbelanjaan-2310407",
       "image": null,
       "summary": "BPOM Gelar Uji Cepat Makanan di Pusat Perbelanjaan Tempo.co",
       "publishedAt": "Wed, 16 Dec 2026 04:10:00 GMT",
