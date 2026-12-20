@@ -1,17 +1,37 @@
 {
-  "crawledAt": "2026-12-20T09:58:35.018Z",
+  "crawledAt": "2026-12-20T14:11:21.809Z",
   "count": 40,
   "articles": [
     {
+      "title": "Jangan Sepelekan Jadwal Tidur, Keteraturannya Berpengaruh pada Kesehatan Tubuh",
+      "url": "https://kesehatan.liputan6.com/info-sehat/read/8357021/jangan-sepelekan-jadwal-tidur-keteraturannya-berpengaruh-pada-kesehatan-tubuh",
+      "image": "https://cdn1-production-images-kly.akamaized.net/OlLloOXmhyUrs0k1GDwKgLhPbUA=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/3517826/original/052238900_1626945924-tidur_un.jpg",
+      "summary": "Jadwal tidur teratur bukan sekadar soal durasi. Ketahui dampaknya bagi kesehatan fisik dan mental.",
+      "publishedAt": "Sun, 20 Dec 2026 11:00:00 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 3
+    },
+    {
       "title": "Nyeri Gigi Bungsu Reda Sendiri, Kenapa Tetap Perlu Odontektomi?",
       "url": "https://health.kompas.com/read/26L20142200368/nyeri-gigi-bungsu-reda-sendiri-kenapa-tetap-perlu-odontektomi-",
-      "image": null,
-      "summary": "Nyeri Gigi Bungsu Reda Sendiri, Kenapa Tetap Perlu Odontektomi? Kompas.com",
+      "image": "https://asset.kompas.com/crops/7t8J7xdS7R4E1Fe-UL3WqLn3hZs=/0x38:1000x705/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2022/05/21/62884ef947e51.jpg",
+      "summary": "Ketahui prosedur odontektomi dan risiko jika ditunda.",
       "publishedAt": "Sun, 20 Dec 2026 07:22:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b",
       "trending": true,
       "trendRank": 2
+    },
+    {
+      "title": "Rekor Dunia! Pria 98 Tahun Mampu Lakukan 25 Push-up Berturut-turut",
+      "url": "https://health.detik.com/berita-detikhealth/d-8806081/rekor-dunia-pria-98-tahun-mampu-lakukan-25-push-up-berturut-turut",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/20/rekor-dunia-pria-98-tahun-mampu-lakukan-25-push-up-berturut-turut-1797746896220_169.webp?w=360&amp;q=90",
+      "summary": "Bill Kober, pria 98 tahun dari Inggris, mencetak rekor dunia dengan 25 push-up berturut-turut. Ia membuktikan usia bukan halangan untuk tetap bugar.",
+      "publishedAt": "Sun, 20 Dec 2026 07:06:48 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
     },
     {
       "title": "Adik Gubernur Kaltim Jadi Tersangka Korupsi Alat Kesehatan",
@@ -47,11 +67,13 @@
     {
       "title": "Haid hingga Menopause, Ini Dampak Perubahan Hormon pada Psoriasis",
       "url": "https://health.kompas.com/read/26L20102100168/haid-hingga-menopause-ini-dampak-perubahan-hormon-pada-psoriasis?source=wp_terkini",
-      "image": null,
-      "summary": "Haid hingga Menopause, Ini Dampak Perubahan Hormon pada Psoriasis Kompas.com",
+      "image": "https://asset.kompas.com/crops/9TLjc1LdbD2E2WXc7Ies8TgtuRg=/0x0:900x600/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2024/06/20/66738e0972a73.jpeg",
+      "summary": "Kadar estrogen yang naik turun sepanjang hidup perempuan berpengaruh besar pada gejala psoriasis.",
       "publishedAt": "Sun, 20 Dec 2026 03:21:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b"
+      "color": "#c0392b",
+      "trending": true,
+      "trendRank": 7
     },
     {
       "title": "Video: 10 Ribu Langkah di 'Merlion Park' Versi Tanah Abang",
@@ -103,8 +125,8 @@
     {
       "title": "Bisa Sebabkan Kehilangan Penglihatan, Waspadai 4 Jenis Gangguan Retina",
       "url": "https://health.kompas.com/read/26L19220500468/bisa-sebabkan-kehilangan-penglihatan-waspadai-4-jenis-gangguan-retina?source=wp_terkini",
-      "image": null,
-      "summary": "Bisa Sebabkan Kehilangan Penglihatan, Waspadai 4 Jenis Gangguan Retina Kompas.com",
+      "image": "https://asset.kompas.com/crops/DzGKadSJiv3-GgQRozK4a4P2NcE=/0x27:949x660/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2025/05/08/681c260cc8505.jpg",
+      "summary": "Retina dapat mengalami berbagai gangguan yang memengaruhi penglihatan. Ini 4 gangguan retina yang perlu diketahui menurut dokter.",
       "publishedAt": "Sat, 19 Dec 2026 15:05:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b"
@@ -112,13 +134,11 @@
     {
       "title": "Anyang-anyangan karena Menahan Pipis Saat Liburan, Ketahui Risiko Bahaya dan Cara Mencegahnya",
       "url": "https://health.kompas.com/read/26L19214659968/anyang-anyangan-karena-menahan-pipis-saat-liburan-ketahui-risiko-bahaya-dan-cara?source=wp_terkini",
-      "image": null,
-      "summary": "Anyang-anyangan karena Menahan Pipis Saat Liburan, Ketahui Risiko Bahaya dan Cara Mencegahnya Kompas.com",
+      "image": "https://asset.kompas.com/crops/Lyvybgqt9KKqGuZRpY0eUHHd8pM=/7x0:1497x993/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/12/19/6b260813aa3d1.jpg",
+      "summary": "Sering menahan pipis saat perjalanan jauh bisa memicu disuria. Ketahui risiko, gejala bahaya, dan cara mencegahnya menurut dokter.",
       "publishedAt": "Sat, 19 Dec 2026 14:46:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b",
-      "trending": true,
-      "trendRank": 7
+      "color": "#c0392b"
     },
     {
       "title": "Sulit Punya Anak dan Disfungsi Ereksi Bisa Mengancam Kesehatan Jantung",
@@ -129,7 +149,7 @@
       "source": "Liputan6.com",
       "color": "#e67e22",
       "trending": true,
-      "trendRank": 3
+      "trendRank": 8
     },
     {
       "title": "Studi Ungkap Gejala Kanker Usus Besar yang Lebih Sering Dialami Usia Muda",
@@ -149,9 +169,7 @@
       "summary": "Alisia Rininta manfaatkan ChatGPT untuk mendalami peran dokter di sinetron Cahaya Bidadari. Simak cara Alisia mempelajari istilah medis hingga persiapannya meng",
       "publishedAt": "Sat, 19 Dec 2026 08:29:58 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22",
-      "trending": true,
-      "trendRank": 8
+      "color": "#e67e22"
     },
     {
       "title": "Jalan Pagi Sambil Lihat Kuda di Jakarta International Equestrian Park Pulomas",
@@ -170,15 +188,6 @@
       "publishedAt": "Sat, 19 Dec 2026 05:22:26 GMT",
       "source": "Liputan6.com",
       "color": "#e67e22"
-    },
-    {
-      "title": "China Konfirmasi 3 Kasus MERS Pertama Sejak 2015, 1 Pasien Meninggal",
-      "url": "https://health.detik.com/berita-detikhealth/d-8804897/china-konfirmasi-3-kasus-mers-pertama-sejak-2015-1-pasien-meninggal",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/19/810874280-1797652199903_169.jpeg?w=360&amp;q=90",
-      "summary": "China mengonfirmasi tiga kasus Middle East Respiratory Syndrome (MERS) di wilayah Xinjiang. Kasus tersebut menjadi yang pertama dilaporkan di China sejak 2015.",
-      "publishedAt": "Sat, 19 Dec 2026 05:06:23 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
     },
     {
       "title": "Apa Saja Perubahan Layanan BPJS Kesehatan dalam Perpres 117?",
@@ -223,8 +232,8 @@
     {
       "title": "Batuk Tak Kunjung Sembuh dan Sering Sesak Napas, Kenali Gejala PPOK",
       "url": "https://health.kompas.com/read/26L18212000468/batuk-tak-kunjung-sembuh-dan-sering-sesak-napas-kenali-gejala-ppok",
-      "image": null,
-      "summary": "Batuk Tak Kunjung Sembuh dan Sering Sesak Napas, Kenali Gejala PPOK Kompas.com",
+      "image": "https://asset.kompas.com/crops/_rR7M9KKVW0HnWZMnw-tlDydVoM=/0x0:1000x667/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2023/07/29/64c4e9a29ea0a.jpg",
+      "summary": "Batuk berkepanjangan, berdahak, dan sesak napas bisa menjadi tanda PPOK. Kenali gejala, faktor risiko, dan cara mendeteksinya sejak dini.",
       "publishedAt": "Fri, 18 Dec 2026 14:20:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b"
@@ -241,8 +250,8 @@
     {
       "title": "Batuk dan Sesak Napas Belum Tentu PPOK, Ini Cara Memastikannya",
       "url": "https://health.kompas.com/read/26L18200500768/batuk-dan-sesak-napas-belum-tentu-ppok-ini-cara-memastikannya?source=terkini_artikel",
-      "image": null,
-      "summary": "Batuk dan Sesak Napas Belum Tentu PPOK, Ini Cara Memastikannya Kompas.com",
+      "image": "https://asset.kompas.com/crops/hLEE0MJ3r6QgEw9h95eyt6DFLO8=/0x0:4592x3061/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2023/12/16/657d089673c17.jpg",
+      "summary": "Batuk berkepanjangan dan sesak napas belum tentu PPOK. Kenali pemeriksaan spirometri untuk memastikan diagnosis penyakit paru.",
       "publishedAt": "Fri, 18 Dec 2026 13:05:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b"
@@ -313,8 +322,8 @@
     {
       "title": "Halusinasi Bisa Jadi Gejala Demensia Lewy Body",
       "url": "https://health.kompas.com/read/26L17203700168/halusinasi-bisa-jadi-gejala-demensia-lewy-body?source=personalisasi",
-      "image": null,
-      "summary": "Halusinasi Bisa Jadi Gejala Demensia Lewy Body Kompas.com",
+      "image": "https://asset.kompas.com/crops/_zDsCq0qDj-1i56cTuVZrRoF9cE=/0x0:1000x667/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2019/05/16/2308059326.jpg",
+      "summary": "Halusinasi melihat sosok yang tidak ada, bisa menjadi gejala demensia Lewy body. Kondisi ini kerap disalahartikan sebagai gangguan kejiwaan.",
       "publishedAt": "Thu, 17 Dec 2026 13:37:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b"
@@ -322,20 +331,11 @@
     {
       "title": "Pria dengan Varikokel Tidak Selalu Harus Operasi, Kapan Dibutuhkan?",
       "url": "https://health.kompas.com/read/26L17194500068/pria-dengan-varikokel-tidak-selalu-harus-operasi-kapan-dibutuhkan-?source=terkini_artikel",
-      "image": null,
-      "summary": "Pria dengan Varikokel Tidak Selalu Harus Operasi, Kapan Dibutuhkan? Kompas.com",
+      "image": "https://asset.kompas.com/crops/IcAookjuJtJvo-RjSpA1lHcQUxI=/0x0:5000x3333/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/07/29/6a6a060dac531.jpg",
+      "summary": "Dokter menyebut tindakan operasi pada varikokel hanya dilakukan, jika muncul dua kondisi medis.",
       "publishedAt": "Thu, 17 Dec 2026 12:45:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b"
-    },
-    {
-      "title": "Bukan Sekadar Saldo Rekening, Keuangan Sehat Ternyata Berpengaruh pada Kesehatan Mental",
-      "url": "https://www.liputan6.com/lifestyle/read/8356113/bukan-sekadar-saldo-rekening-keuangan-sehat-ternyata-berpengaruh-pada-kesehatan-mental",
-      "image": "https://cdn0-production-images-kly.akamaized.net/6-zViF797Xl1gZH26JChkGs2QSE=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9421658/original/066746400_1797505349-luis-villasmil-mlVbMbxfWI4-unsplash.jpg",
-      "summary": "Memahami kondisi keuangan, mengatur pengeluaran, dan mengambil keputusan sesuai kemampuan dapat membantu menjaga kesehatan mental.",
-      "publishedAt": "Thu, 17 Dec 2026 12:00:58 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
     },
     {
       "title": "Mobilitas Meningkat Saat Libur Nataru, Waspadai Penyakit Pernapasan",
