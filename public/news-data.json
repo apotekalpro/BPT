@@ -1,7 +1,71 @@
 {
-  "crawledAt": "2026-12-19T13:56:54.515Z",
+  "crawledAt": "2026-12-20T03:51:24.775Z",
   "count": 40,
   "articles": [
+    {
+      "title": "Haid hingga Menopause, Ini Dampak Perubahan Hormon pada Psoriasis",
+      "url": "https://health.kompas.com/read/26L20102100168/haid-hingga-menopause-ini-dampak-perubahan-hormon-pada-psoriasis",
+      "image": "https://asset.kompas.com/crops/9TLjc1LdbD2E2WXc7Ies8TgtuRg=/0x0:900x600/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2024/06/20/66738e0972a73.jpeg",
+      "summary": "Kadar estrogen yang naik turun sepanjang hidup perempuan berpengaruh besar pada gejala psoriasis.",
+      "publishedAt": "Sun, 20 Dec 2026 03:21:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b"
+    },
+    {
+      "title": "Anak Jadi Pelaku Bullying? Ini yang Harus Dilakukan Orang Tua Menurut Psikolog",
+      "url": "https://www.tribunnews.com/kesehatan/7927082/anak-jadi-pelaku-bullying-ini-yang-harus-dilakukan-orang-tua-menurut-psikolog",
+      "image": "https://asset.tribunnews.com/gyoqIBvUXKiIQkTyBPt3JpKgJTE=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/SISWA-SD-BELAJAR-20.jpg",
+      "summary": "Psikolog mengingatkan orang tua untuk mengevaluasi pola asuh dan tidak membenarkan perilaku anak yang melakukan bullying.",
+      "publishedAt": "Sat, 19 Dec 2026 19:30:00 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400",
+      "trending": true,
+      "trendRank": 4
+    },
+    {
+      "title": "Bisa Sebabkan Kehilangan Penglihatan, Waspadai 4 Jenis Gangguan Retina",
+      "url": "https://health.kompas.com/read/26L19220500468/bisa-sebabkan-kehilangan-penglihatan-waspadai-4-jenis-gangguan-retina?source=wp_terkini",
+      "image": "https://asset.kompas.com/crops/DzGKadSJiv3-GgQRozK4a4P2NcE=/0x27:949x660/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2025/05/08/681c260cc8505.jpg",
+      "summary": "Retina dapat mengalami berbagai gangguan yang memengaruhi penglihatan. Ini 4 gangguan retina yang perlu diketahui menurut dokter.",
+      "publishedAt": "Sat, 19 Dec 2026 15:05:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b",
+      "trending": true,
+      "trendRank": 7
+    },
+    {
+      "title": "Anyang-anyangan karena Menahan Pipis Saat Liburan, Ketahui Risiko Bahaya dan Cara Mencegahnya",
+      "url": "https://health.kompas.com/read/26L19214659968/anyang-anyangan-karena-menahan-pipis-saat-liburan-ketahui-risiko-bahaya-dan-cara?source=wp_terkini",
+      "image": "https://asset.kompas.com/crops/Lyvybgqt9KKqGuZRpY0eUHHd8pM=/7x0:1497x993/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/12/19/6b260813aa3d1.jpg",
+      "summary": "Sering menahan pipis saat perjalanan jauh bisa memicu disuria. Ketahui risiko, gejala bahaya, dan cara mencegahnya menurut dokter.",
+      "publishedAt": "Sat, 19 Dec 2026 14:46:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b",
+      "trending": true,
+      "trendRank": 2
+    },
+    {
+      "title": "Sulit Punya Anak dan Disfungsi Ereksi Bisa Mengancam Kesehatan Jantung",
+      "url": "https://kesehatan.liputan6.com/info-sehat/read/8355835/sulit-punya-anak-dan-disfungsi-ereksi-bisa-mengancam-kesehatan-jantung",
+      "image": "https://cdn1-production-images-kly.akamaized.net/cKQARRwoKcYSW8k7LIWbPNk189s=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4272139/original/001988800_1671948018-giorgio-trovato-fcPNOln1d6Y-unsplash.jpg",
+      "summary": "Sulit punya anak dan disfungsi ereksi pada pria bisa menjadi tanda penyakit jantung, diabetes, hingga kanker.",
+      "publishedAt": "Sat, 19 Dec 2026 13:00:00 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 3
+    },
+    {
+      "title": "Studi Ungkap Gejala Kanker Usus Besar yang Lebih Sering Dialami Usia Muda",
+      "url": "https://health.detik.com/berita-detikhealth/d-8805277/studi-ungkap-gejala-kanker-usus-besar-yang-lebih-sering-dialami-usia-muda",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2022/11/24/ilustrasi-peran-usus-dalam-tubuh-1_169.jpeg?w=360&amp;q=90",
+      "summary": "Studi terbaru mengungkapkan sejumlah gejala kanker usus besar atau kanker kolorektal pada usia muda. Banyak yang mengalami gejala seperti ini.",
+      "publishedAt": "Sat, 19 Dec 2026 11:07:55 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e",
+      "trending": true,
+      "trendRank": 1
+    },
     {
       "title": "Alisia Rininta Manfaatkan ChatGPT untuk Dalami Peran Dokter di Cahaya Bidadari",
       "url": "https://www.liputan6.com/showbiz/read/8357074/alisia-rininta-manfaatkan-chatgpt-untuk-dalami-peran-dokter-di-cahaya-bidadari",
@@ -9,7 +73,18 @@
       "summary": "Alisia Rininta manfaatkan ChatGPT untuk mendalami peran dokter di sinetron Cahaya Bidadari. Simak cara Alisia mempelajari istilah medis hingga persiapannya meng",
       "publishedAt": "Sat, 19 Dec 2026 08:29:58 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22"
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 8
+    },
+    {
+      "title": "Jalan Pagi Sambil Lihat Kuda di Jakarta International Equestrian Park Pulomas",
+      "url": "https://health.detik.com/kebugaran/d-8804959/jalan-pagi-sambil-lihat-kuda-di-jakarta-international-equestrian-park-pulomas",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/19/jakarta-international-equestrian-park-pulomas-jiepp-1797660654998_169.jpeg?w=360&amp;q=90",
+      "summary": "Jakarta punya beberapa pilihan tempat untuk berolahraga. Jakarta International Equestrian Park (JIEP) Pulomas bisa jadi pilihan sembari lihat aktivitas berkuda.",
+      "publishedAt": "Sat, 19 Dec 2026 08:09:51 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
     },
     {
       "title": "Resolusi Diet Sering Mandek? Ini Tips Dokter Gizi agar Tetap Konsisten",
@@ -18,9 +93,7 @@
       "summary": "Menurunkan berat badan memerlukan konsistensi dan pola makan sehat. Target realistis adalah 0,5-1 kg per minggu. Jaga hidrasi dan waspadai kalori tersembunyi.",
       "publishedAt": "Sat, 19 Dec 2026 07:09:48 GMT",
       "source": "Detik Health",
-      "color": "#e63a2e",
-      "trending": true,
-      "trendRank": 6
+      "color": "#e63a2e"
     },
     {
       "title": "Cincin Pintar Ini Buang Sensor Kesehatan dan Fokus ke AI",
@@ -38,9 +111,16 @@
       "summary": "China mengonfirmasi tiga kasus Middle East Respiratory Syndrome (MERS) di wilayah Xinjiang. Kasus tersebut menjadi yang pertama dilaporkan di China sejak 2015.",
       "publishedAt": "Sat, 19 Dec 2026 05:06:23 GMT",
       "source": "Detik Health",
-      "color": "#e63a2e",
-      "trending": true,
-      "trendRank": 1
+      "color": "#e63a2e"
+    },
+    {
+      "title": "Cara Mengenali dan Mencegah Penyakit TBC, Kenali Gejala dan Faktor Penyebabnya - Halaman 4",
+      "url": "https://m.tribunnews.com/kesehatan/7926893/cara-mengenali-dan-mencegah-penyakit-tbc-kenali-gejala-dan-faktor-penyebabnya?page=4",
+      "image": "https://asset.tribunnews.com/ZHDQxGv3-BJW3k6XLVeN4yqXDeE=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/ronsen-tbc-899.jpg",
+      "summary": "Penyakit tuberkulosis (TBC) merupakan infeksi akibat bakteri Mycobacterium tuberculosis yang dapat menular, simak cara menangani dan mencegahnya. - Halaman 4",
+      "publishedAt": "Sat, 19 Dec 2026 04:59:00 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
     },
     {
       "title": "Apa Saja Perubahan Layanan BPJS Kesehatan dalam Perpres 117?",
@@ -52,15 +132,6 @@
       "color": "#2c3e50",
       "trending": true,
       "trendRank": 5
-    },
-    {
-      "title": "Ukuran Diet Sukses Bukan Cuma Timbangan, Dokter Sebut Angka Ini Tak Kalah Penting",
-      "url": "https://health.detik.com/diet/d-8804667/ukuran-diet-sukses-bukan-cuma-timbangan-dokter-sebut-angka-ini-tak-kalah-penting",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/03/04/1812039149-1772601987728_169.jpeg?w=360&amp;q=90",
-      "summary": "Keberhasilan diet sering kali diukur dari angka yang muncul di timbangan. Padahal ada banyak indikator lain yang tak kalah penting.",
-      "publishedAt": "Sat, 19 Dec 2026 02:09:01 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
     },
     {
       "title": "Merasakan Jogging di Waduk Melati, Viral Disebut 'Merlion Park' versi Tanah Abang",
@@ -81,6 +152,17 @@
       "color": "#e63a2e"
     },
     {
+      "title": "Jangan Diabaikan, 5 Rutinitas Pagi Ini Bisa Jaga Ginjal Tetap Sehat",
+      "url": "https://health.detik.com/berita-detikhealth/d-8803976/jangan-diabaikan-5-rutinitas-pagi-ini-bisa-jaga-ginjal-tetap-sehat",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/08/21/ilustrasi-ginjal-1787298236314_169.jpeg?w=360&amp;q=90",
+      "summary": "Rutinitas pagi yang baik dapat mendukung kesehatan ginjal. Mulai hari dengan buang air kecil, minum air, dan sarapan seimbang untuk menjaga fungsi ginjal.",
+      "publishedAt": "Fri, 18 Dec 2026 23:04:52 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e",
+      "trending": true,
+      "trendRank": 6
+    },
+    {
       "title": "Jangan Anggap Remeh Ngorok Disertai Jeda Napas, Dokter Ungkap Risiko Obstructive Sleep Apnea",
       "url": "https://www.tribunnews.com/kesehatan/7926798/jangan-anggap-remeh-ngorok-disertai-jeda-napas-dokter-ungkap-risiko-obstructive-sleep-apnea",
       "image": "https://asset.tribunnews.com/g-GvLUlt2xueTcT7mvVUf4UZKPQ=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/Obstructive-Sleep-Apnea-1-19122026.jpg",
@@ -99,15 +181,22 @@
       "color": "#d35400"
     },
     {
+      "title": "Kesemutan saat Mengetik hingga Nyeri Pinggang, Dokter Ungkap Penyebab yang Perlu Diperiksa",
+      "url": "https://www.tribunnews.com/kesehatan/7926791/kesemutan-saat-mengetik-hingga-nyeri-pinggang-dokter-ungkap-penyebab-yang-perlu-diperiksa",
+      "image": "https://asset.tribunnews.com/_YPk39ZWkjKMTc_-0bx-FhVMJws=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/Jephtah-Tobing-dr-235df.jpg",
+      "summary": "Dokter Jephtah Tobing jelaskan penyebab kesemutan dan nyeri pinggang pada pekerja usia produktif di",
+      "publishedAt": "Fri, 18 Dec 2026 19:47:28 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
+    },
+    {
       "title": "Batuk Tak Kunjung Sembuh dan Sering Sesak Napas, Kenali Gejala PPOK",
       "url": "https://health.kompas.com/read/26L18212000468/batuk-tak-kunjung-sembuh-dan-sering-sesak-napas-kenali-gejala-ppok",
       "image": "https://asset.kompas.com/crops/_rR7M9KKVW0HnWZMnw-tlDydVoM=/0x0:1000x667/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2023/07/29/64c4e9a29ea0a.jpg",
       "summary": "Batuk berkepanjangan, berdahak, dan sesak napas bisa menjadi tanda PPOK. Kenali gejala, faktor risiko, dan cara mendeteksinya sejak dini.",
       "publishedAt": "Fri, 18 Dec 2026 14:20:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b",
-      "trending": true,
-      "trendRank": 7
+      "color": "#c0392b"
     },
     {
       "title": "Rajawali Nusindo Pailit, Asosiasi Soroti Piutang Produsen Alat Kesehatan",
@@ -116,9 +205,7 @@
       "summary": "Asosiasi Produsen Alat Kesehatan Indonesia (ASPAKI) menanggapi mengenai putusan pengadilan niaga yang menyatakan Rajawali Nusindo pailit.",
       "publishedAt": "Fri, 18 Dec 2026 13:27:54 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22",
-      "trending": true,
-      "trendRank": 8
+      "color": "#e67e22"
     },
     {
       "title": "Batuk dan Sesak Napas Belum Tentu PPOK, Ini Cara Memastikannya",
@@ -127,18 +214,7 @@
       "summary": "Batuk berkepanjangan dan sesak napas belum tentu PPOK. Kenali pemeriksaan spirometri untuk memastikan diagnosis penyakit paru.",
       "publishedAt": "Fri, 18 Dec 2026 13:05:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b",
-      "trending": true,
-      "trendRank": 2
-    },
-    {
-      "title": "WHO Sebut Sosis dan Nugget Masuk Karsinogen Grup 1, Ini Pesan Dokter Gizi",
-      "url": "https://health.detik.com/diet/d-8804265/who-sebut-sosis-dan-nugget-masuk-karsinogen-grup-1-ini-pesan-dokter-gizi",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2017/01/30/35d3fa8e-dd19-4ca9-91de-e34f6f0b6364_169.jpg?w=360&amp;q=90",
-      "summary": "Daging olahan seperti sosis-nugget praktis yang dikonsumsi berlebihan bisa meningkatkan risiko kanker kolorektal. Lantas, apa saja yang bisa jadi alternatif?",
-      "publishedAt": "Fri, 18 Dec 2026 12:03:42 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
+      "color": "#c0392b"
     },
     {
       "title": "Shamonda: Virus Ternak Sapi Kini Terdeteksi Menginfeksi Manusia",
@@ -168,15 +244,6 @@
       "color": "#2c3e50"
     },
     {
-      "title": "BGN Pangkas Lagi Anggaran MBG Rp 20,35 T, Ini Rinciannya",
-      "url": "https://health.detik.com/berita-detikhealth/d-8803620/bgn-pangkas-lagi-anggaran-mbg-rp-20-35-t-ini-rinciannya",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/09/kepala-badan-gizi-nasional-bgn-sudaryono-1796823724137_169.jpeg?w=360&amp;q=90",
-      "summary": "Badan Gizi Nasional efisiensi anggaran Program Makan Bergizi Gratis sebesar Rp 20,35 triliun untuk 2026, memastikan efektivitas dan akuntabilitas dana.",
-      "publishedAt": "Fri, 18 Dec 2026 07:02:01 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
       "title": "Psikolog Ungkap Cara Memberikan Sanksi Edukatif kepada Anak, Ini Contohnya",
       "url": "https://www.tribunnews.com/kesehatan/7926526/psikolog-ungkap-cara-memberikan-sanksi-edukatif-kepada-anak-ini-contohnya",
       "image": "https://asset.tribunnews.com/LlCu0I_JNyykeech7otxEbGxRTQ=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/Mengenal-gerakan-dan-permainan-di-Rumah-Anak-SIGAP.jpg",
@@ -185,18 +252,16 @@
       "source": "Tribunnews.com",
       "color": "#d35400",
       "trending": true,
-      "trendRank": 4
+      "trendRank": 9
     },
     {
       "title": "Duduk Perkara Eks Dokter PSIS Terseret Dugaan Pencemaran Nama",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcko1SFBhOThYRDJxa2Q1NUJLQ2M0bUZ5Qm1oNEF1NjN0T0FCXy0yc21Icm9QdUFBWmYyOWFlNTdHc2pleEd6eUEyMkFUNER2dFNkUThZejBFXzItbU9wRnc5bGhrZVltQXJCc1NablJrajNvMWJfOTd6NEkweTVnYmxBT3dkVHZWM2l2NzhiaU1haFlqc3BsTndtcVpuVHF5WEEwNnV2TDRJWWZk0gGfAUFVX3lxTE9oYVRvWGo4cHZtTGhNbGNXNHlSQkpESE9tNW5nbVFnU2Z2VU5taHpKWmVpYVZHb1FGaEtoalhVWWxlaG5NMWNjbDlRS3l5RWpWMjNObm9VT0dBa3FRRDJKNXlHR0RUVHlkOW41MUt4Zy1qRHcyeFpVQTk0OTZ3bGJXNEZKX0VWVG5IWUV6X2hIUkx5OERBXzhiUjZyME1IQQ?oc=5",
-      "image": null,
-      "summary": "Duduk Perkara Eks Dokter PSIS Terseret Dugaan Pencemaran Nama Liputan6.com",
+      "url": "https://www.liputan6.com/regional/read/8356394/duduk-perkara-eks-dokter-psis-terseret-dugaan-pencemaran-nama",
+      "image": "https://cdn0-production-images-kly.akamaized.net/5sWd7CbmR4kjugvyGTo_xZLNCm8=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9421935/original/006465800_1797565546-IMG-20261218-WA3514.jpg",
+      "summary": "Ratusan konten dari mantan dokter PSIS Semarang Mufida Rizqiyani dipersoalkan karena dugaan pencemaran nama baik.",
       "publishedAt": "Fri, 18 Dec 2026 03:45:48 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22",
-      "trending": true,
-      "trendRank": 3
+      "color": "#e67e22"
     },
     {
       "title": "Dokter THT Ungkap Cara Aman Pakai Earphone, Perhatikan Volume dan Durasinya - Halaman 3",
@@ -214,9 +279,7 @@
       "summary": "Kemunculan perijove, subvarian baru COVID-19 kembali menjadi perhatian dunia. Apa yang harus diwaspadai? Kenali gejalanya.",
       "publishedAt": "Thu, 17 Dec 2026 23:13:29 GMT",
       "source": "Tribunnews.com",
-      "color": "#d35400",
-      "trending": true,
-      "trendRank": 9
+      "color": "#d35400"
     },
     {
       "title": "Proteksi Penyakit Kronis hingga Rp1 Miliar Tanpa Medical Check-Up, Simak Keunggulan BCA Life MyGuard - Critical Care",
@@ -273,71 +336,8 @@
       "color": "#c0392b"
     },
     {
-      "title": "Apakah Tuli Sama Sekali Tidak Bisa Mendengar? Kenali Jenis-jenis Gangguan Pendengaran",
-      "url": "https://www.tribunnews.com/kesehatan/7926183/apakah-tuli-sama-sekali-tidak-bisa-mendengar-kenali-jenis-jenis-gangguan-pendengaran",
-      "image": "https://asset.tribunnews.com/0z_ovcvNeRJXNB0_yerGWJZHs5A=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/PEMERIKSAAN-PENDENGARAN.jpg",
-      "summary": "Tuli atau gangguan pendengaran tidak selalu berarti sama sekali tidak bisa mendengar, terdapat tiga jenis gangguan pendengaran, berikut penjelasannya.",
-      "publishedAt": "Thu, 17 Dec 2026 07:26:00 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
-    },
-    {
-      "title": "Mobilitas Meningkat Saat Libur Nataru, Waspadai Penyakit Pernapasan",
-      "url": "https://kesehatan.liputan6.com/info-sehat/read/8355820/mobilitas-meningkat-saat-libur-nataru-waspadai-penyakit-pernapasan",
-      "image": "https://cdn1-production-images-kly.akamaized.net/_eCGzrbnIO8Zdfi7zzf6wU8fg6o=/0x0:1280x720/1200x675/filters:quality(75):strip_icc():format(jpeg):watermark(kly-media-production/assets/images/watermarks/liputan6/watermark-color-landscape-new.png,1100,20,0)/kly-media-production/medias/5554781/original/098529600_1776129841-aji.jpeg",
-      "summary": "Jika sakit sebelum libur Nataru sebaiknya perjalanan ditunda hingga kondisi membaik.",
-      "publishedAt": "Thu, 17 Dec 2026 06:00:17 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
-    },
-    {
-      "title": "Mengenal Veneer Gigi, dari Indikasi Medis hingga Efek Sampingnya",
-      "url": "https://health.kompas.com/read/26L17103500068/mengenal-veneer-gigi-dari-indikasi-medis-hingga-efek-sampingnya?source=wp_terkini",
-      "image": "https://asset.kompas.com/crops/V7LpKyfqS49o_BrckRQx2ILwUsg=/255x58:1455x858/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2021/08/09/6110273821ad1.jpg",
-      "summary": "Menurut dokter gigi, tidak semua orang membutuhkan veneer gigi. Pahami indikasi medis yang membutuhkan veneer gigi.",
-      "publishedAt": "Thu, 17 Dec 2026 03:35:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
-    },
-    {
-      "title": "Waspadai Gejala Sumbatan Usus, Komplikasi yang Bisa Terjadi Setelah Operasi",
-      "url": "https://health.kompas.com/read/26L17083500468/waspadai-gejala-sumbatan-usus-komplikasi-yang-bisa-terjadi-setelah-operasi",
-      "image": "https://asset.kompas.com/crops/wJjRVzTNN9mlQhkiV0kM07IWqoE=/4x53:734x540/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2023/11/21/655c8df5323ad.jpg",
-      "summary": "Sumbatan usus setelah operasi dapat ditandai nyeri perut, mual, muntah, hingga sulit buang air besar.",
-      "publishedAt": "Thu, 17 Dec 2026 01:35:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
-    },
-    {
-      "title": "Jangan Menahan Pipis saat Perjalanan Liburan Nataru, Dokter Ingatkan Risiko ini",
-      "url": "https://www.tribunnews.com/kesehatan/7926005/jangan-menahan-pipis-saat-perjalanan-liburan-nataru-dokter-ingatkan-risiko-ini",
-      "image": "https://asset.tribunnews.com/-FEXwL2YxHxHFm73ObsfWjq1V-4=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/pipis-gemetaran.jpg",
-      "summary": "Sebagian orang memilih menahan buang air kecil (BAK) karena tidak ingin terlalu sering berhenti di rest area saat liburan. Ini berisiko bagi kesehatan",
-      "publishedAt": "Wed, 16 Dec 2026 23:11:01 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
-    },
-    {
-      "title": "Dokter Ungkap Cara Tangani Kista Cokelat, Operasi Perlu Pertimbangkan Cadangan Sel Telur",
-      "url": "https://www.tribunnews.com/kesehatan/7925992/dokter-ungkap-cara-tangani-kista-cokelat-operasi-perlu-pertimbangkan-cadangan-sel-telur",
-      "image": "https://asset.tribunnews.com/amnt1JLBFUt-Goj9aRxQ7N_WevI=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/Ilustrasi-kista-cokelat-yang-terjadi-pada-rahim.jpg",
-      "summary": "Dokter dr. Susan Melinda pertimbangkan penanganan kista cokelat pasien di RSIA Melinda Bandung",
-      "publishedAt": "Wed, 16 Dec 2026 20:51:19 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
-    },
-    {
-      "title": "Anak Lebih Rentan Terkena Infeksi Telinga, Dokter Ungkap Penyebabnya",
-      "url": "https://health.kompas.com/read/26L16163500068/anak-lebih-rentan-terkena-infeksi-telinga-dokter-ungkap-penyebabnya?source=wp_terkini",
-      "image": "https://asset.kompas.com/crops/q_QJ5MghPBA0lXgkl9f2HYuAP8g=/108x4:687x390/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2015/03/05/1657316shutterstock-125888861780x390.jpg",
-      "summary": "Anak-anak, terutama yang berusia enam bulan hingga dua tahun, lebih rentan mengalami infeksi telinga.",
-      "publishedAt": "Wed, 16 Dec 2026 09:35:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
-    },
-    {
       "title": "UKRIDA Primaya Hospital Gelar Seminar Pencegahan Diabetes",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTzJGaXlMU00wOWpiRXFNalowWnpmTHhZWXZWNC1tRjdqblI4VGVnR2N2VHZmZGFvakhFQy0weWgyU2dDazktU1l5REFyRjZPemJYRFdpOTU0NVlhY053ZVpHRDB5N0hsZURGaG9JNmpkVmlCeFIxUEROb2ZfdTBNczU5Q3RyS3lvaC1BeGxvbVZxQVlqS0hHWWx5azlKUQ?oc=5",
+      "url": "https://www.tempo.co/info-tempo/ukrida-primaya-hospital-gelar-seminar-pencegahan-diabetes-2310414",
       "image": null,
       "summary": "UKRIDA Primaya Hospital Gelar Seminar Pencegahan Diabetes Tempo.co",
       "publishedAt": "Wed, 16 Dec 2026 09:20:00 GMT",
@@ -349,8 +349,8 @@
     {
       "title": "BPOM Gelar Uji Cepat Makanan di Pusat Perbelanjaan",
       "url": "https://www.tempo.co/foto/arsip/bpom-gelar-uji-cepat-makanan-di-pusat-perbelanjaan-2310407",
-      "image": "https://statik.tempo.co/data/2026/12/15/id_1497555/1497555_720.jpg",
-      "summary": "BPOM bekerja sama dengan Dinas Kesehatan Jakarta melakukan pengujian makanan untuk memastiikan tidak ada kandungan boraks, formalin hingga rhodamin B.",
+      "image": null,
+      "summary": "BPOM Gelar Uji Cepat Makanan di Pusat Perbelanjaan Tempo.co",
       "publishedAt": "Wed, 16 Dec 2026 04:10:00 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50"
