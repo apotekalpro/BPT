@@ -1,17 +1,80 @@
 {
-  "crawledAt": "2026-12-21T04:13:38.841Z",
+  "crawledAt": "2026-12-21T11:35:06.691Z",
   "count": 40,
   "articles": [
     {
-      "title": "6 Langkah Penting Melindungi Diri dari Penyakit Setelah Banjir",
-      "url": "https://kesehatan.liputan6.com/info-sehat/read/8357362/6-langkah-penting-melindungi-diri-dari-penyakit-setelah-banjir",
-      "image": "https://cdn0-production-images-kly.akamaized.net/R4deQyhEtWhar7c8My_YHhegZns=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/3949824/original/047063500_1646188850-misbahul-aulia-38CTbydRZXI-unsplash_Fotor.jpg",
-      "summary": "Kenali 6 langkah melindungi diri dari penyakit akibat banjir agar kesehatan keluarga tetap terjaga.",
-      "publishedAt": "Mon, 21 Dec 2026 00:00:00 GMT",
+      "title": "Krisis Iklim Meningkatkan Angka Diare",
+      "url": "https://health.kompas.com/read/26L21154500168/krisis-iklim-meningkatkan-angka-diare?source=terkini_artikel",
+      "image": "https://asset.kompas.com/crops/mBQ5rxt4NasvPMC-Sbgw3iyK_DI=/56x0:536x320/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2023/02/06/63e0f1de336fe.jpeg",
+      "summary": "Lebih dari empat juta kasus diare akut pada 2026 tidak hanya cermin perilaku hidup bersih yang belum baik. Pemerintah harus gerak cepat. Opini oleh Wahyu Eka",
+      "publishedAt": "Mon, 21 Dec 2026 08:45:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b"
+    },
+    {
+      "title": "7 Manfaat Berbicara Sendiri bagi Kesehatan Mental, Ternyata Bukan Kebiasaan Aneh",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43X1o0SEVxTVFRaEQ4NnRzNGNnQ29qMk4tVzloSFNCNGdrQlBMeXdwRDIxY1RpLU5IMTdXdExwRGdjSmQ0d3NXU05iRGZmbUxQbTdVQTVQLVlOc1lMc2xUMm9nLVIzTm52QWZQLVBpWHlRVVFfMWc?oc=5",
+      "image": null,
+      "summary": "7 Manfaat Berbicara Sendiri bagi Kesehatan Mental, Ternyata Bukan Kebiasaan Aneh Liputan6.com",
+      "publishedAt": "Mon, 21 Dec 2026 08:05:00 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22",
+      "color": "#e67e22"
+    },
+    {
+      "title": "BPOM Sita 270 Ribu Pangan Tak Sesuai Ketentuan Jelang Nataru, Ada Milo-KitKat Kedaluwarsa",
+      "url": "https://health.detik.com/berita-detikhealth/d-8807396/bpom-sita-270-ribu-pangan-tak-sesuai-ketentuan-jelang-nataru-ada-milo-kitkat-kedaluwarsa",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/bpom-1797834146776_169.jpeg?w=360&amp;q=90",
+      "summary": "BPOM menyita 274.332 produk pangan tidak memenuhi ketentuan menjelang Natal 2026 dan Tahun Baru 2027. Pengawasan intensif dilakukan untuk melindungi masyarakat.",
+      "publishedAt": "Mon, 21 Dec 2026 07:04:46 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
+      "title": "Kronologi China Temukan 3 Kasus MERS, Satu Pasien Meninggal Dunia",
+      "url": "https://health.detik.com/berita-detikhealth/d-8807053/kronologi-china-temukan-3-kasus-mers-satu-pasien-meninggal-dunia",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/1363753448-1797826538791_169.jpeg?w=360&amp;q=90",
+      "summary": "China melaporkan tiga kasus MERS pertama sejak 2015 di Xinjiang, termasuk satu kematian. Dua pasien lainnya menunjukkan perbaikan kondisi.",
+      "publishedAt": "Mon, 21 Dec 2026 04:16:05 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e",
       "trending": true,
-      "trendRank": 3
+      "trendRank": 6
+    },
+    {
+      "title": "Lagi Tren Aturan Olahraga 3-3-3, Apa Manfaatnya untuk Kebugaran Tubuh?",
+      "url": "https://health.detik.com/kebugaran/d-8806936/lagi-tren-aturan-olahraga-3-3-3-apa-manfaatnya-untuk-kebugaran-tubuh",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2024/01/09/ilustrasi-angkat-beban_169.jpeg?w=360&amp;q=90",
+      "summary": "Aturan olahraga 3-3-3 tengah populer di kalangan pencinta kebugaran. Apa sebenarnya metode ini dan bagaimana manfaatnya bagi tubuh?",
+      "publishedAt": "Mon, 21 Dec 2026 03:18:18 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
+      "title": "Beredar Isu 'Penyakit Misterius' di AS, Pakar Ungkap Fakta Sebenarnya",
+      "url": "https://health.detik.com/berita-detikhealth/d-8806809/beredar-isu-penyakit-misterius-di-as-pakar-ungkap-fakta-sebenarnya",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2023/07/02/ilustrasi-virus-corona_169.jpeg?w=360&amp;q=90",
+      "summary": "Ramai isu penyakit misterius di AS setelah banyak orang jatuh sakit. Pakar menjelaskan kemungkinan penyebabnya dan menegaskan belum ada bukti virus baru.",
+      "publishedAt": "Mon, 21 Dec 2026 01:10:51 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
+      "title": "Bolehkah Air Mineral Siap Minum Direbus Kembali?",
+      "url": "https://health.detik.com/berita-detikhealth/d-8806514/bolehkah-air-mineral-siap-minum-direbus-kembali",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/20/ilustrasi-air-mineral-1797771338508_169.jpeg?w=360&amp;q=90",
+      "summary": "Air mineral kemasan aman langsung diminum, namun perebusan dapat mengurangi mineral. Ketahui tips aman konsumsi air mineral dari ahli gizi.",
+      "publishedAt": "Mon, 21 Dec 2026 00:05:35 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
+      "title": "3 Asupan Makan yang Dikira Sehat, tapi Bisa Berdampak Buruk bagi Jantung",
+      "url": "https://health.detik.com/berita-detikhealth/d-8806485/3-asupan-makan-yang-dikira-sehat-tapi-bisa-berdampak-buruk-bagi-jantung",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/09/22/ilustrasi-jantung-1790061263892_169.jpeg?w=360&amp;q=90",
+      "summary": "Beberapa makanan sehat seperti yogurt rasa, kopi tanpa filter, dan minyak kelapa bisa berdampak buruk bagi kesehatan jantung. Simak penjelasanny",
+      "publishedAt": "Sun, 20 Dec 2026 23:05:13 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
     },
     {
       "title": "Waspadai 6 Penyakit Berbahaya yang Berisiko Muncul Setelah Banjir",
@@ -22,7 +85,16 @@
       "source": "Liputan6.com",
       "color": "#e67e22",
       "trending": true,
-      "trendRank": 8
+      "trendRank": 3
+    },
+    {
+      "title": "Lutut Sakit Saat Bangkit dari Kursi, Bisa Jadi Gejala Awal Pengapuran - Halaman 2",
+      "url": "https://m.tribunnews.com/kesehatan/7927349/lutut-sakit-saat-bangkit-dari-kursi-bisa-jadi-gejala-awal-pengapuran?page=2",
+      "image": "https://asset.tribunnews.com/S6UmHlww1JC04GqiVsmnDsJxmyQ=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/lutut-bunyi.jpg",
+      "summary": "Lutut sakit saat bangkit dari kursi? Kenali gejala awal pengapuran sendi dan dampaknya bagi aktivitas harian Anda. - Halaman 2",
+      "publishedAt": "Sun, 20 Dec 2026 15:56:12 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
     },
     {
       "title": "KDRT dalam Hubungan, Cerminan Ketidakdewasaan Sebelum Menikah? Ini Kata Psikolog - Halaman 4",
@@ -40,7 +112,9 @@
       "summary": "Jadwal tidur teratur bukan sekadar soal durasi. Ketahui dampaknya bagi kesehatan fisik dan mental.",
       "publishedAt": "Sun, 20 Dec 2026 11:00:00 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22"
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 8
     },
     {
       "title": "Nyeri Gigi Bungsu Reda Sendiri, Kenapa Tetap Perlu Odontektomi?",
@@ -52,15 +126,6 @@
       "color": "#c0392b",
       "trending": true,
       "trendRank": 2
-    },
-    {
-      "title": "Rekor Dunia! Pria 98 Tahun Mampu Lakukan 25 Push-up Berturut-turut",
-      "url": "https://health.detik.com/berita-detikhealth/d-8806081/rekor-dunia-pria-98-tahun-mampu-lakukan-25-push-up-berturut-turut",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/20/rekor-dunia-pria-98-tahun-mampu-lakukan-25-push-up-berturut-turut-1797746896220_169.webp?w=360&amp;q=90",
-      "summary": "Bill Kober, pria 98 tahun dari Inggris, mencetak rekor dunia dengan 25 push-up berturut-turut. Ia membuktikan usia bukan halangan untuk tetap bugar.",
-      "publishedAt": "Sun, 20 Dec 2026 07:06:48 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
     },
     {
       "title": "Adik Gubernur Kaltim Jadi Tersangka Korupsi Alat Kesehatan",
@@ -81,15 +146,6 @@
       "publishedAt": "Sun, 20 Dec 2026 05:45:50 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400"
-    },
-    {
-      "title": "Menggendut karena Kurang Minum? Dokter Gizi Jelaskan Kaitannya",
-      "url": "https://health.detik.com/diet/d-8805723/menggendut-karena-kurang-minum-dokter-gizi-jelaskan-kaitannya",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2025/04/03/1163485376-1743669724952_169.jpeg?w=360&amp;q=90",
-      "summary": "Saat menurunkan berat badan, ada satu yang sering terlupakan: minum air putih. Dehidrasi ternyata bisa bikin program diet berantakan lho, ini kaitannya.",
-      "publishedAt": "Sun, 20 Dec 2026 05:11:42 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
     },
     {
       "title": "Korban Bullying Bisa Mengalami Gangguan Mental saat Dewasa, Psikolog Jelaskan Dampaknya",
@@ -131,35 +187,6 @@
       "summary": "Video: 10 Ribu Langkah di 'Merlion Park' Versi Tanah Abang detikHealth",
       "publishedAt": "Sun, 20 Dec 2026 03:10:29 GMT",
       "source": "Detik Health",
-      "color": "#e63a2e",
-      "trending": true,
-      "trendRank": 6
-    },
-    {
-      "title": "Mandi Saat Hujan Petir, Amankah? Ternyata Ada Larangannya",
-      "url": "https://health.detik.com/berita-detikhealth/d-8805780/mandi-saat-hujan-petir-amankah-ternyata-ada-larangannya",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/hujan-deras-guyur-jakarta-saat-jam-pulang-kerja-stasiun-cawang-dipadati-warga-berteduh-1797421420622_169.jpeg?w=360&amp;q=90",
-      "summary": "Setiap musim hujan tiba, sambaran petir menjadi ancaman yang perlu diantisipasi bahkan saat di dalam rumah. Benarkah ada anjuran untuk gak mandi saat ada petir?",
-      "publishedAt": "Sun, 20 Dec 2026 02:09:41 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
-      "title": "Merasa Sudah Makan Sedikit Tapi Berat Badan Naik? Waspadai Hidden Calories",
-      "url": "https://health.detik.com/diet/d-8805701/merasa-sudah-makan-sedikit-tapi-berat-badan-naik-waspadai-hidden-calories",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/02/04/848199642-1770174985073_169.jpeg?w=360&amp;q=90",
-      "summary": "Sudah mengurangi porsi nasi, mulai menghindari gorengan, hingga lebih selektif memilih makanan, tapi berat badan justru masih bertambah? Mungkin ini masalahnya.",
-      "publishedAt": "Sun, 20 Dec 2026 01:05:16 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
-      "title": "Kebiasaan Sarapan yang Bisa Berdampak Buruk pada Ginjal, Sebaiknya Dihindari",
-      "url": "https://health.detik.com/berita-detikhealth/d-8805399/kebiasaan-sarapan-yang-bisa-berdampak-buruk-pada-ginjal-sebaiknya-dihindari",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2024/05/13/ilustrasi-makanan-cepat-saji_169.jpeg?w=360&amp;q=90",
-      "summary": "Pagi yang sibuk membuat orang memilih sarapan praktis. Namun, sejumlah menu tinggi natrium ini bisa berdampak buruk bagi ginjal sehingga sebaiknya dihindari.",
-      "publishedAt": "Sat, 19 Dec 2026 23:08:44 GMT",
-      "source": "Detik Health",
       "color": "#e63a2e"
     },
     {
@@ -182,7 +209,7 @@
     },
     {
       "title": "Anyang-anyangan karena Menahan Pipis Saat Liburan, Ketahui Risiko Bahaya dan Cara Mencegahnya",
-      "url": "https://health.kompas.com/read/26L19214659968/anyang-anyangan-karena-menahan-pipis-saat-liburan-ketahui-risiko-bahaya-dan-cara?source=wp_terkini",
+      "url": "https://health.kompas.com/read/26L19214659968/anyang-anyangan-karena-menahan-pipis-saat-liburan-ketahui-risiko-bahaya-dan-cara?source=personalisasi",
       "image": "https://asset.kompas.com/crops/Lyvybgqt9KKqGuZRpY0eUHHd8pM=/7x0:1497x993/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/12/19/6b260813aa3d1.jpg",
       "summary": "Sering menahan pipis saat perjalanan jauh bisa memicu disuria. Ketahui risiko, gejala bahaya, dan cara mencegahnya menurut dokter.",
       "publishedAt": "Sat, 19 Dec 2026 14:46:00 GMT",
@@ -191,21 +218,12 @@
     },
     {
       "title": "Alisia Rininta Manfaatkan ChatGPT untuk Dalami Peran Dokter di Cahaya Bidadari",
-      "url": "https://www.liputan6.com/showbiz/read/8357074/alisia-rininta-manfaatkan-chatgpt-untuk-dalami-peran-dokter-di-cahaya-bidadari",
-      "image": "https://cdn1-production-images-kly.akamaized.net/M4YG6648qKhwlhtWzMkYmwt-zyA=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4299318/original/032495000_1674443401-q1.jpg",
-      "summary": "Alisia Rininta manfaatkan ChatGPT untuk mendalami peran dokter di sinetron Cahaya Bidadari. Simak cara Alisia mempelajari istilah medis hingga persiapannya meng",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTGJFb0dpSEx6VFR2OW1VLTZHWXJHbXM2VFp6dVo3N0c4Z25EWWJZaGQwejlLSnQxaEU1MVF1d0d4d0xjaU1MVHd5TXpobW5fUzdGZFE2T0xpTF9CTHVkbTdlYmhWYm5iSG5wamlGUkMtTFd1OXgxTDhreEdUQmxINkloMS1BeVV0ZmNuSmdHTVZFbWdubG11b0tkWE5WeTNBelc5Z3dfWmdKTVZ2enRFWTRocVlnX3FNZlR0TFRmYjZZZ9IBtgFBVV95cUxPYjllQVV4X3FLeTNGWTduOXNSNy1rdzdmdzBMbXpOZDNNVEFzVU1jazRnWThGQ1Ywb1IydU56b0p1ZUdINUZVWndSSG1xZW12a01aNldwVHNFUHlrcVM3d1NzMzlwTjgyQ3JhNk5hVlBGeGV3WnlLVWlPb3UxUjRodzBmTkotVUZjNjBObjU4R09vNTF3QlljTzlHNHk4cnRfSm4yaDhYR1BhM1dFVTJCWU4wbVJHdw?oc=5",
+      "image": null,
+      "summary": "Alisia Rininta Manfaatkan ChatGPT untuk Dalami Peran Dokter di Cahaya Bidadari Liputan6.com",
       "publishedAt": "Sat, 19 Dec 2026 08:29:58 GMT",
       "source": "Liputan6.com",
       "color": "#e67e22"
-    },
-    {
-      "title": "Jalan Pagi Sambil Lihat Kuda di Jakarta International Equestrian Park Pulomas",
-      "url": "https://health.detik.com/kebugaran/d-8804959/jalan-pagi-sambil-lihat-kuda-di-jakarta-international-equestrian-park-pulomas",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/19/jakarta-international-equestrian-park-pulomas-jiepp-1797660654998_169.jpeg?w=360&amp;q=90",
-      "summary": "Jakarta punya beberapa pilihan tempat untuk berolahraga. Jakarta International Equestrian Park (JIEP) Pulomas bisa jadi pilihan sembari lihat aktivitas berkuda.",
-      "publishedAt": "Sat, 19 Dec 2026 08:09:51 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
     },
     {
       "title": "Cincin Pintar Ini Buang Sensor Kesehatan dan Fokus ke AI",
@@ -248,15 +266,6 @@
       "color": "#d35400"
     },
     {
-      "title": "Kesemutan saat Mengetik hingga Nyeri Pinggang, Dokter Ungkap Penyebab yang Perlu Diperiksa",
-      "url": "https://www.tribunnews.com/kesehatan/7926791/kesemutan-saat-mengetik-hingga-nyeri-pinggang-dokter-ungkap-penyebab-yang-perlu-diperiksa",
-      "image": "https://asset.tribunnews.com/_YPk39ZWkjKMTc_-0bx-FhVMJws=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/Jephtah-Tobing-dr-235df.jpg",
-      "summary": "Dokter Jephtah Tobing jelaskan penyebab kesemutan dan nyeri pinggang pada pekerja usia produktif di",
-      "publishedAt": "Fri, 18 Dec 2026 19:47:28 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
-    },
-    {
       "title": "Batuk Tak Kunjung Sembuh dan Sering Sesak Napas, Kenali Gejala PPOK",
       "url": "https://health.kompas.com/read/26L18212000468/batuk-tak-kunjung-sembuh-dan-sering-sesak-napas-kenali-gejala-ppok",
       "image": "https://asset.kompas.com/crops/_rR7M9KKVW0HnWZMnw-tlDydVoM=/0x0:1000x667/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2023/07/29/64c4e9a29ea0a.jpg",
@@ -264,15 +273,6 @@
       "publishedAt": "Fri, 18 Dec 2026 14:20:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b"
-    },
-    {
-      "title": "EMC Luncurkan Disc Replacement Center, Pilihan Baru Penanganan Tulang Belakang",
-      "url": "https://kesehatan.liputan6.com/info-sehat/read/8356823/emc-luncurkan-disc-replacement-center-pilihan-baru-penanganan-tulang-belakang",
-      "image": "https://cdn1-production-images-kly.akamaized.net/bRsm0LwkUfUnB3RGZCEjjOURRRE=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9422469/original/057763600_1797601951-WhatsApp_Image_2026-12-18_at_8.04.39_PM.jpeg",
-      "summary": "Disc Replacement Center menjadi layanan baru EMC Healthcare untuk mengganti bantalan tulang belakang yang rusak tanpa menghilangkan fungsi gerak.",
-      "publishedAt": "Fri, 18 Dec 2026 13:48:41 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
     },
     {
       "title": "Rajawali Nusindo Pailit, Asosiasi Soroti Piutang Produsen Alat Kesehatan",
@@ -338,13 +338,22 @@
       "color": "#c0392b"
     },
     {
-      "title": "Pria dengan Varikokel Tidak Selalu Harus Operasi, Kapan Dibutuhkan?",
-      "url": "https://health.kompas.com/read/26L17194500068/pria-dengan-varikokel-tidak-selalu-harus-operasi-kapan-dibutuhkan-",
-      "image": "https://asset.kompas.com/crops/IcAookjuJtJvo-RjSpA1lHcQUxI=/0x0:5000x3333/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/07/29/6a6a060dac531.jpg",
-      "summary": "Dokter menyebut tindakan operasi pada varikokel hanya dilakukan, jika muncul dua kondisi medis.",
-      "publishedAt": "Thu, 17 Dec 2026 12:45:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
+      "title": "Penjara Pakistan Kelebihan Kapasitas, Kesehatan Ribuan Tahanan Terancam",
+      "url": "https://www.liputan6.com/global/read/8357789/penjara-pakistan-kelebihan-kapasitas-kesehatan-ribuan-tahanan-terancam",
+      "image": "https://cdn0-production-images-kly.akamaized.net/LUnyNAuAoG-n1Iw8xWoijxjAsvY=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/2358749/original/070880200_1536904477-afpprison.jpg",
+      "summary": "Laporan mengenai kondisi penjara Pakistan disampaikan oleh Human Rights Watch.",
+      "publishedAt": "Thu, 17 Dec 2026 11:05:58 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
+    },
+    {
+      "title": "Mengapa Bayi Perlu Mengenal Makanan Pemicu Alergi Sejak Dini",
+      "url": "https://www.tempo.co/gaya-hidup/makanan-pemicu-alergi-bayi-2310549",
+      "image": null,
+      "summary": "Mengapa Bayi Perlu Mengenal Makanan Pemicu Alergi Sejak Dini Tempo.co",
+      "publishedAt": "Thu, 17 Dec 2026 09:00:00 GMT",
+      "source": "Tempo.co",
+      "color": "#2c3e50"
     },
     {
       "title": "UKRIDA Primaya Hospital Gelar Seminar Pencegahan Diabetes",
@@ -370,15 +379,6 @@
       "image": null,
       "summary": "Buat Apa Prabowo Minta Ada 3.000 Klinik Gigi Keliling Tempo.co",
       "publishedAt": "Wed, 16 Dec 2026 03:30:00 GMT",
-      "source": "Tempo.co",
-      "color": "#2c3e50"
-    },
-    {
-      "title": "Kehamilan Berisiko di Jerman? Bisa Tetap Digaji Meski Tidak Bekerja",
-      "url": "https://www.tempo.co/internasional/dw/kehamilan-berisiko-di-jerman-bisa-tetap-digaji-meski-tidak-bekerja-12726",
-      "image": null,
-      "summary": "Kehamilan Berisiko di Jerman? Bisa Tetap Digaji Meski Tidak Bekerja Tempo.co",
-      "publishedAt": "Mon, 14 Dec 2026 06:19:00 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50"
     }
