@@ -1,7 +1,56 @@
 {
-  "crawledAt": "2026-12-21T11:35:06.691Z",
+  "crawledAt": "2026-12-21T17:43:02.290Z",
   "count": 40,
   "articles": [
+    {
+      "title": "BPOM Temukan Pedagang Cuci Gudang Nataru, Jual Parcel Hampir Kedaluwarsa",
+      "url": "https://health.detik.com/berita-detikhealth/d-8808013/bpom-temukan-pedagang-cuci-gudang-nataru-jual-parcel-hampir-kedaluwarsa",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/produk-pangan-sitaan-bpom-1797840125562_169.jpeg?w=360&amp;q=90",
+      "summary": "BPOM RI masih menemukan parsel dengan produk hampir kedaluwarsa menjelang Nataru 2026. Kepala BPOM ingatkan dampak kesehatan dan reputasi pelaku usaha.",
+      "publishedAt": "Mon, 21 Dec 2026 13:01:00 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
+      "title": "Kenali AMD, Gangguan Retina yang Berkaitan dengan Pertambahan Usia",
+      "url": "https://health.kompas.com/read/26L21193810168/kenali-amd-gangguan-retina-yang-berkaitan-dengan-pertambahan-usia?source=personalisasi",
+      "image": "https://asset.kompas.com/crops/l6rlKq1Mlq5ZhGTezj8nriBjIyM=/0x89:1200x689/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/12/20/6b2793243bb97.jpg",
+      "summary": "AMD merupakan gangguan retina yang berkaitan dengan pertambahan usia dan dapat mengancam penglihatan.",
+      "publishedAt": "Mon, 21 Dec 2026 12:38:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b",
+      "trending": true,
+      "trendRank": 2
+    },
+    {
+      "title": "Heboh Kematian Akibat MERS di China, Seberapa Besar Risikonya ke RI?",
+      "url": "https://health.detik.com/berita-detikhealth/d-8808006/heboh-kematian-akibat-mers-di-china-seberapa-besar-risikonya-ke-ri",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/19/810874280-1797652199903_169.jpeg?w=360&amp;q=90",
+      "summary": "Kasus MERS di Xinjiang, China, memicu kewaspadaan. Meski risiko masuk ke Indonesia dinilai rendah, kesiapsiagaan kesehatan tetap penting.",
+      "publishedAt": "Mon, 21 Dec 2026 11:31:39 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
+      "title": "BPJS Kesehatan Dorong Rumah Sakit Terapkan Tiga Shift Cuci Darah",
+      "url": "https://kesehatan.liputan6.com/info-sehat/read/8358029/bpjs-kesehatan-dorong-rumah-sakit-terapkan-tiga-shift-cuci-darah",
+      "image": "https://cdn1-production-images-kly.akamaized.net/ePwUgGAnabSjnlHlITr1aXmWaZs=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9423903/original/087778200_1797849834-WhatsApp_Image_2026-12-21_at_16.42.36.jpeg",
+      "summary": "BPJS Kesehatan dorong rumah sakit terapkan tiga shift cuci darah untuk mengurangi antrean pasien JKN.",
+      "publishedAt": "Mon, 21 Dec 2026 11:29:31 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 3
+    },
+    {
+      "title": "Menyoal KB Vasektomi, Dijalani Komika Uus untuk Kado Istri",
+      "url": "https://health.detik.com/berita-detikhealth/d-8807815/menyoal-kb-vasektomi-dijalani-komika-uus-untuk-kado-istri",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/20/uus-1797737369834_169.jpeg?w=360&amp;q=90",
+      "summary": "Komika Uus memberikan kado vasektomi untuk ulang tahun istrinya, Kartika Wijaksana. Hal ini agar istrinya tidak lagi terganggu secara fisik akibat KB.",
+      "publishedAt": "Mon, 21 Dec 2026 10:11:36 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
     {
       "title": "Krisis Iklim Meningkatkan Angka Diare",
       "url": "https://health.kompas.com/read/26L21154500168/krisis-iklim-meningkatkan-angka-diare?source=terkini_artikel",
@@ -27,7 +76,9 @@
       "summary": "BPOM menyita 274.332 produk pangan tidak memenuhi ketentuan menjelang Natal 2026 dan Tahun Baru 2027. Pengawasan intensif dilakukan untuk melindungi masyarakat.",
       "publishedAt": "Mon, 21 Dec 2026 07:04:46 GMT",
       "source": "Detik Health",
-      "color": "#e63a2e"
+      "color": "#e63a2e",
+      "trending": true,
+      "trendRank": 1
     },
     {
       "title": "Kronologi China Temukan 3 Kasus MERS, Satu Pasien Meninggal Dunia",
@@ -36,9 +87,7 @@
       "summary": "China melaporkan tiga kasus MERS pertama sejak 2015 di Xinjiang, termasuk satu kematian. Dua pasien lainnya menunjukkan perbaikan kondisi.",
       "publishedAt": "Mon, 21 Dec 2026 04:16:05 GMT",
       "source": "Detik Health",
-      "color": "#e63a2e",
-      "trending": true,
-      "trendRank": 6
+      "color": "#e63a2e"
     },
     {
       "title": "Lagi Tren Aturan Olahraga 3-3-3, Apa Manfaatnya untuk Kebugaran Tubuh?",
@@ -68,15 +117,6 @@
       "color": "#e63a2e"
     },
     {
-      "title": "3 Asupan Makan yang Dikira Sehat, tapi Bisa Berdampak Buruk bagi Jantung",
-      "url": "https://health.detik.com/berita-detikhealth/d-8806485/3-asupan-makan-yang-dikira-sehat-tapi-bisa-berdampak-buruk-bagi-jantung",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/09/22/ilustrasi-jantung-1790061263892_169.jpeg?w=360&amp;q=90",
-      "summary": "Beberapa makanan sehat seperti yogurt rasa, kopi tanpa filter, dan minyak kelapa bisa berdampak buruk bagi kesehatan jantung. Simak penjelasanny",
-      "publishedAt": "Sun, 20 Dec 2026 23:05:13 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
       "title": "Waspadai 6 Penyakit Berbahaya yang Berisiko Muncul Setelah Banjir",
       "url": "https://kesehatan.liputan6.com/info-sehat/read/8357345/waspadai-6-penyakit-berbahaya-yang-berisiko-muncul-setelah-banjir",
       "image": "https://cdn1-production-images-kly.akamaized.net/DuPxAZPdDnk07Cevnz7g0lrtWeI=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9388406/original/025612700_1793611877-richard-r-wRfCMOcbMTw-unsplash.jpg",
@@ -85,7 +125,7 @@
       "source": "Liputan6.com",
       "color": "#e67e22",
       "trending": true,
-      "trendRank": 3
+      "trendRank": 8
     },
     {
       "title": "Lutut Sakit Saat Bangkit dari Kursi, Bisa Jadi Gejala Awal Pengapuran - Halaman 2",
@@ -98,9 +138,9 @@
     },
     {
       "title": "KDRT dalam Hubungan, Cerminan Ketidakdewasaan Sebelum Menikah? Ini Kata Psikolog - Halaman 4",
-      "url": "https://m.tribunnews.com/kesehatan/7927292/kdrt-dalam-hubungan-cerminan-ketidakdewasaan-sebelum-menikah-ini-kata-psikolog?page=4",
-      "image": "https://asset.tribunnews.com/5fxPyBhl9ucgDtIbO31c-v77f_A=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/Nikah-Massal-dalam-rangka-Nikah-Fest-2026-kemenag.jpg",
-      "summary": "Psikolog menjelaskan bahwa cara seseorang memecahkan masalah dalam hubungan dapat menjadi salah satu tanda kesiapan mental untuk menikah. - Halaman 4",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYzB5a0VkZnVwcm9lUV9lYW1lVmNwTE9zcU9XQ01OZVdzQ3dacTlpSEZBS0JEZzZzcUdMbEoxUlBDTm43LWJyRVFyaUJZSTJISTZCenNEZnpmYjJZR1V3bEUwM1I0WkFmRGx3SHFMbkVnX2ZjN0FEMnVoZ085Umx2QnFES2hrZ05FS1FPdGptX2tzb1pXV0FLd2VmcURRMTRZeTU1YWRxa25ja2EtejgwWm1yeGtwOW1wQTNkZWcwaUtEemx1azVR?oc=5",
+      "image": null,
+      "summary": "KDRT dalam Hubungan, Cerminan Ketidakdewasaan Sebelum Menikah? Ini Kata Psikolog - Halaman 4 Tribunnews.com",
       "publishedAt": "Sun, 20 Dec 2026 11:34:00 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400"
@@ -112,9 +152,16 @@
       "summary": "Jadwal tidur teratur bukan sekadar soal durasi. Ketahui dampaknya bagi kesehatan fisik dan mental.",
       "publishedAt": "Sun, 20 Dec 2026 11:00:00 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22",
-      "trending": true,
-      "trendRank": 8
+      "color": "#e67e22"
+    },
+    {
+      "title": "Punya Resolusi Langsing Pada 2027? Pahami Dulu Cara Tubuh Mengatur Rasa Lapar",
+      "url": "https://www.tribunnews.com/kesehatan/7927241/waspadai-berat-badan-naik-kembali-ahli-sarankan-evaluasi-dokter-untuk-penanganan-obesitas",
+      "image": "https://asset.tribunnews.com/fQEuFZwiO4eMMT_eWxBEWBacEB4=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/5-kebiasaan-makan-yang-dapat-menjaga-tubuh-tetap-langsing-tanpa-perlu-diet-ketat.jpg",
+      "summary": "Studi ACTION APAC tunjukkan 68% obesitas gagal pertahankan berat badan; Dr. Nurul Ratna Mutu",
+      "publishedAt": "Sun, 20 Dec 2026 08:24:15 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
     },
     {
       "title": "Nyeri Gigi Bungsu Reda Sendiri, Kenapa Tetap Perlu Odontektomi?",
@@ -125,7 +172,7 @@
       "source": "Kompas.com",
       "color": "#c0392b",
       "trending": true,
-      "trendRank": 2
+      "trendRank": 7
     },
     {
       "title": "Adik Gubernur Kaltim Jadi Tersangka Korupsi Alat Kesehatan",
@@ -176,18 +223,7 @@
       "summary": "Kadar estrogen yang naik turun sepanjang hidup perempuan berpengaruh besar pada gejala psoriasis.",
       "publishedAt": "Sun, 20 Dec 2026 03:21:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b",
-      "trending": true,
-      "trendRank": 7
-    },
-    {
-      "title": "Video: 10 Ribu Langkah di 'Merlion Park' Versi Tanah Abang",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNDh5OGRqMWl3OUNyMFRuMEFWZnRtQWdSZ09Yb0w5OTNtWjZMSDI3VzNJa3ZnRGpJMlcwS1hsMXZ4U2ZvdGRfREFlVHdLdmVVa0ljX0NhaS1rMUQ5X0x4Z01VNWg0S0w1ZzMtX0ZXSU1jUVhraE5HSEEzNlZSdmlheUVKclJkYnUtMzRNajJtQTJZbEZIcjlIUExlMnUwaUHSAaQBQVVfeXFMTUVLQ2hsblhhYWJ0VDJUOG9BSGJYaGo0YXdwb3B2VGVPalpFZDFyZ2RQQW1oTXZIcjc0NVNWMXV3cWRRcXg0LW9TNW56WDc2RTZVVFl1R0VkOGp4VGN4NEhDTE5VTF9MaEtwdEo5TzkwYmozWHg1eWtaZ2dBeFhXQ1Y4WHVmblM0b0hqOWJ1S2NwWmpVUjhMNjk4YUlqM2UwR01RcnE?oc=5",
-      "image": null,
-      "summary": "Video: 10 Ribu Langkah di 'Merlion Park' Versi Tanah Abang detikHealth",
-      "publishedAt": "Sun, 20 Dec 2026 03:10:29 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
+      "color": "#c0392b"
     },
     {
       "title": "Anak Jadi Pelaku Bullying? Ini yang Harus Dilakukan Orang Tua Menurut Psikolog",
@@ -218,21 +254,21 @@
     },
     {
       "title": "Alisia Rininta Manfaatkan ChatGPT untuk Dalami Peran Dokter di Cahaya Bidadari",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTGJFb0dpSEx6VFR2OW1VLTZHWXJHbXM2VFp6dVo3N0c4Z25EWWJZaGQwejlLSnQxaEU1MVF1d0d4d0xjaU1MVHd5TXpobW5fUzdGZFE2T0xpTF9CTHVkbTdlYmhWYm5iSG5wamlGUkMtTFd1OXgxTDhreEdUQmxINkloMS1BeVV0ZmNuSmdHTVZFbWdubG11b0tkWE5WeTNBelc5Z3dfWmdKTVZ2enRFWTRocVlnX3FNZlR0TFRmYjZZZ9IBtgFBVV95cUxPYjllQVV4X3FLeTNGWTduOXNSNy1rdzdmdzBMbXpOZDNNVEFzVU1jazRnWThGQ1Ywb1IydU56b0p1ZUdINUZVWndSSG1xZW12a01aNldwVHNFUHlrcVM3d1NzMzlwTjgyQ3JhNk5hVlBGeGV3WnlLVWlPb3UxUjRodzBmTkotVUZjNjBObjU4R09vNTF3QlljTzlHNHk4cnRfSm4yaDhYR1BhM1dFVTJCWU4wbVJHdw?oc=5",
-      "image": null,
-      "summary": "Alisia Rininta Manfaatkan ChatGPT untuk Dalami Peran Dokter di Cahaya Bidadari Liputan6.com",
+      "url": "https://www.liputan6.com/showbiz/read/8357074/alisia-rininta-manfaatkan-chatgpt-untuk-dalami-peran-dokter-di-cahaya-bidadari",
+      "image": "https://cdn1-production-images-kly.akamaized.net/M4YG6648qKhwlhtWzMkYmwt-zyA=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4299318/original/032495000_1674443401-q1.jpg",
+      "summary": "Alisia Rininta manfaatkan ChatGPT untuk mendalami peran dokter di sinetron Cahaya Bidadari. Simak cara Alisia mempelajari istilah medis hingga persiapannya meng",
       "publishedAt": "Sat, 19 Dec 2026 08:29:58 GMT",
       "source": "Liputan6.com",
       "color": "#e67e22"
     },
     {
-      "title": "Cincin Pintar Ini Buang Sensor Kesehatan dan Fokus ke AI",
-      "url": "https://www.liputan6.com/tekno/read/8353917/cincin-pintar-ini-buang-sensor-kesehatan-dan-fokus-ke-ai",
-      "image": "https://cdn0-production-images-kly.akamaized.net/LyOxwmcbSub3gGjfgFrirZ4MCIY=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9418890/original/063279400_1797229138-intro-1796856294.webp",
-      "summary": "Berbeda dari smart ring lain, Pebble Index 01 mengandalkan tombol dan mikrofon untuk mencatat ide serta akses AI di iPhone dan Android.",
-      "publishedAt": "Sat, 19 Dec 2026 05:22:26 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
+      "title": "Cara Mengenali dan Mencegah Penyakit TBC, Kenali Gejala dan Faktor Penyebabnya - Halaman 4",
+      "url": "https://m.tribunnews.com/kesehatan/7926893/cara-mengenali-dan-mencegah-penyakit-tbc-kenali-gejala-dan-faktor-penyebabnya?page=4",
+      "image": "https://asset.tribunnews.com/ZHDQxGv3-BJW3k6XLVeN4yqXDeE=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/ronsen-tbc-899.jpg",
+      "summary": "Penyakit tuberkulosis (TBC) merupakan infeksi akibat bakteri Mycobacterium tuberculosis yang dapat menular, simak cara menangani dan mencegahnya. - Halaman 4",
+      "publishedAt": "Sat, 19 Dec 2026 04:59:00 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
     },
     {
       "title": "Apa Saja Perubahan Layanan BPJS Kesehatan dalam Perpres 117?",
@@ -254,16 +290,7 @@
       "source": "Detik Health",
       "color": "#e63a2e",
       "trending": true,
-      "trendRank": 1
-    },
-    {
-      "title": "Bantalan Tulang Belakang Rusak, Kini Ada Teknologi yang Bisa Pertahankan Gerakan",
-      "url": "https://www.tribunnews.com/kesehatan/7926793/bantalan-tulang-belakang-rusak-kini-ada-teknologi-yang-bisa-pertahankan-gerakan",
-      "image": "https://asset.tribunnews.com/Y3Unrer9I7vXzC3lxJ0MmZytR9w=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/EMC-Healthcar-2345fgfga.jpg",
-      "summary": "Dokter Jephtah Tobing jelaskan Artificial Disc Replacement mempertahankan gerak tulang belakang",
-      "publishedAt": "Fri, 18 Dec 2026 20:48:44 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
+      "trendRank": 6
     },
     {
       "title": "Batuk Tak Kunjung Sembuh dan Sering Sesak Napas, Kenali Gejala PPOK",
@@ -273,15 +300,6 @@
       "publishedAt": "Fri, 18 Dec 2026 14:20:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b"
-    },
-    {
-      "title": "Rajawali Nusindo Pailit, Asosiasi Soroti Piutang Produsen Alat Kesehatan",
-      "url": "https://www.liputan6.com/bisnis/read/8356811/rajawali-nusindo-pailit-asosiasi-soroti-piutang-produsen-alat-kesehatan",
-      "image": "https://cdn1-production-images-kly.akamaized.net/ylbu5cQR4NSCIYSvbRVHd-2BXxQ=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9331992/original/041478400_1787616219-Ilustrasi_pengadilan-UnsplashTingeyinjurylawfirm.jpg",
-      "summary": "Asosiasi Produsen Alat Kesehatan Indonesia (ASPAKI) menanggapi mengenai putusan pengadilan niaga yang menyatakan Rajawali Nusindo pailit.",
-      "publishedAt": "Fri, 18 Dec 2026 13:27:54 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
     },
     {
       "title": "Batuk dan Sesak Napas Belum Tentu PPOK, Ini Cara Memastikannya",
@@ -311,15 +329,6 @@
       "color": "#2c3e50"
     },
     {
-      "title": "Psikolog Ungkap Cara Memberikan Sanksi Edukatif kepada Anak, Ini Contohnya",
-      "url": "https://www.tribunnews.com/kesehatan/7926526/psikolog-ungkap-cara-memberikan-sanksi-edukatif-kepada-anak-ini-contohnya",
-      "image": "https://asset.tribunnews.com/LlCu0I_JNyykeech7otxEbGxRTQ=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/Mengenal-gerakan-dan-permainan-di-Rumah-Anak-SIGAP.jpg",
-      "summary": "Psikolog menyarankan orang tua memberikan sanksi edukatif yang disesuaikan dengan usia dan tahap perkembangan anak.",
-      "publishedAt": "Fri, 18 Dec 2026 04:30:07 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
-    },
-    {
       "title": "Duduk Perkara Eks Dokter PSIS Terseret Dugaan Pencemaran Nama",
       "url": "https://www.liputan6.com/regional/read/8356394/duduk-perkara-eks-dokter-psis-terseret-dugaan-pencemaran-nama",
       "image": "https://cdn0-production-images-kly.akamaized.net/5sWd7CbmR4kjugvyGTo_xZLNCm8=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9421935/original/006465800_1797565546-IMG-20261218-WA3514.jpg",
@@ -327,15 +336,6 @@
       "publishedAt": "Fri, 18 Dec 2026 03:45:48 GMT",
       "source": "Liputan6.com",
       "color": "#e67e22"
-    },
-    {
-      "title": "Halusinasi Bisa Jadi Gejala Demensia Lewy Body",
-      "url": "https://health.kompas.com/read/26L17203700168/halusinasi-bisa-jadi-gejala-demensia-lewy-body?source=personalisasi",
-      "image": "https://asset.kompas.com/crops/_zDsCq0qDj-1i56cTuVZrRoF9cE=/0x0:1000x667/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2019/05/16/2308059326.jpg",
-      "summary": "Halusinasi melihat sosok yang tidak ada, bisa menjadi gejala demensia Lewy body. Kondisi ini kerap disalahartikan sebagai gangguan kejiwaan.",
-      "publishedAt": "Thu, 17 Dec 2026 13:37:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
     },
     {
       "title": "Penjara Pakistan Kelebihan Kapasitas, Kesehatan Ribuan Tahanan Terancam",
