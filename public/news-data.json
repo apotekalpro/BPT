@@ -1,15 +1,26 @@
 {
-  "crawledAt": "2026-12-22T11:04:29.659Z",
+  "crawledAt": "2026-12-22T15:40:15.840Z",
   "count": 40,
   "articles": [
     {
+      "title": "Waspada DVT, Ini 5 Cara Cegah Gumpalan Darah Akibat Duduk Terlalu Lama",
+      "url": "https://www.tribunnews.com/kesehatan/7928174/waspada-dvt-ini-5-cara-cegah-gumpalan-darah-akibat-duduk-terlalu-lama",
+      "image": "https://asset.tribunnews.com/PSB3MqdP3e6Zzs7MD_pNiuUlqbQ=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/KESEHATAN-Foto-ilustrasi-duduk-bersila.jpg",
+      "summary": "Duduk berjam-jam ternyata menyimpan risiko bagi kaki. Kenali lima cara mencegah penggumpalan darah dan tanda bahayanya.",
+      "publishedAt": "Tue, 22 Dec 2026 10:39:49 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
+    },
+    {
       "title": "Menghargai Ibu Berarti Peduli Kesehatan Mentalnya",
-      "url": "https://kesehatan.liputan6.com/amp/8358597/menghargai-ibu-berarti-peduli-kesehatan-mentalnya",
+      "url": "https://kesehatan.liputan6.com/ibu-dan-anak/read/8358597/menghargai-ibu-berarti-peduli-kesehatan-mentalnya",
       "image": "https://cdn1-production-images-kly.akamaized.net/vFyZj0xstEfBhSwzDA-soWnOICg=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9424638/original/092689500_1797929796-WhatsApp_Image_2026-12-22_at_09.06.16.jpeg",
       "summary": "Hari Ibu 2026 menjadi momentum menghargai ibu dengan peduli pada kesehatan mental dan kesejahteraannya.",
       "publishedAt": "Tue, 22 Dec 2026 10:00:00 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22"
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 3
     },
     {
       "title": "Libur Nataru, Kemenkes Siapkan 2.120 Pos Kesehatan",
@@ -20,7 +31,7 @@
       "source": "Liputan6.com",
       "color": "#e67e22",
       "trending": true,
-      "trendRank": 3
+      "trendRank": 8
     },
     {
       "title": "Indonesian Youth Council for Tactical Changes Ajak Orang Muda Bersuara Hadapi Paparan Rokok di Tempat Umum",
@@ -38,15 +49,13 @@
       "summary": "Aktor Jonathan Frizzy alias Ijonk ditangkap polisi karena dugaan penyalahgunaan etomidate. Penangkapan terjadi di Jakarta Selatan.",
       "publishedAt": "Tue, 22 Dec 2026 08:03:40 GMT",
       "source": "Detik Health",
-      "color": "#e63a2e",
-      "trending": true,
-      "trendRank": 6
+      "color": "#e63a2e"
     },
     {
       "title": "PP TUNAS, Lapisan Perlindungan Kesehatan Mental Anak di Ruang Digital",
-      "url": "https://kesehatan.liputan6.com/psikologi/read/8358057/pp-tunas-lapisan-perlindungan-kesehatan-mental-anak-di-ruang-digital",
-      "image": "https://cdn1-production-images-kly.akamaized.net/uCtAO5tLpp8WLUcPzRq6c7sezs0=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4092396/original/068296100_1658138375-jason-goodman-BAanEbxe9No-unsplash.jpg",
-      "summary": "Ruang digital bagaikan alam liar dengan beragam risiko bagi anak dan remaja. PP TUNAS, pendampingan orangtua, dan literasi digital menjadi lapisan perlindungan.",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQN0psZ203NTBHeVk5VHJiZ0RRQzhJN3h4aEFwOW9ROW52SnZ2ejJoNzRqNnFGd0pZMUVQUDFuWHMyQjVuTkJvUjBfYlluNDFRSmdCazlWaEppbXp1eTlhYTJSS1ZpTFU5R25TdE9JX0VmbklsUUhfT2RaRU1MQ3RMOE1nY1EySExsRFlNUHNEbWNSZGQyZkVzWV8tZXJYVloxd05QT1l4TWxzLVJYbVFqY2ppUHZmU3paUXk3cGxDVdIBsAFBVV95cUxOZ3hvd21jbEpFQlk3eDBvQ25pV2FCdXM1RHVqQ3U0eUx1dlFvMGRLRmRoQmRYR2hwWXFyY1hLWnEyUTA0RDhzbVlPTjNLd3ZUTElPWktVY2ZoUFdoLW9WZ1FaTHV4Tks2WkRadEUwUnRMTS1talBuVV81RDBZUVhCQUE5c0EzT1dTX3RIS01LNGpGNEtsZnU3cWYtRGpVTGZXVjFuT2lod1J2MGxzWC1Dag?oc=5",
+      "image": null,
+      "summary": "PP TUNAS, Lapisan Perlindungan Kesehatan Mental Anak di Ruang Digital Liputan6.com",
       "publishedAt": "Tue, 22 Dec 2026 06:26:27 GMT",
       "source": "Liputan6.com",
       "color": "#e67e22"
@@ -58,9 +67,27 @@
       "summary": "Program PPDS Hospital-Based Kemenkes mendorong pemerataan dokter spesialis hingga ke daerah terpencil.",
       "publishedAt": "Tue, 22 Dec 2026 05:35:18 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22",
+      "color": "#e67e22"
+    },
+    {
+      "title": "Tak Cukup Seremonial, Hari Ibu Jadi Momentum Upaya Bendung Risiko HIV dan IMS dari Rumah",
+      "url": "https://www.tribunnews.com/kesehatan/7927990/tak-cukup-seremonial-hari-ibu-jadi-momentum-upaya-bendung-risiko-hiv-dan-ims-dari-rumah",
+      "image": "https://asset.tribunnews.com/p8b_5H--j57TqIwCEq_nIxSD8XI=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/Diana-Widyasari-GIF-2fs.jpg",
+      "summary": "Gerakan Indonesia berFitrah dorong orang tua perketat pendampingan anak jelang Hari Ibu 2026 demi",
+      "publishedAt": "Tue, 22 Dec 2026 05:15:00 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400",
       "trending": true,
-      "trendRank": 8
+      "trendRank": 4
+    },
+    {
+      "title": "Cara Unik Pemain Liverpool Jaga Kewarasan di Medsos, Sat-set Blokir Haters",
+      "url": "https://health.detik.com/kebugaran/d-8808828/cara-unik-pemain-liverpool-jaga-kewarasan-di-medsos-sat-set-blokir-haters",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/22/milos-kerkez-1797877438599_169.jpeg?w=360&amp;q=90",
+      "summary": "Bek Liverpool, Milos Kerkez, memilih memblokir kritik di media sosial untuk menjaga kesehatan mentalnya. Dia menegaskan pentingnya menetapkan batasan digital.",
+      "publishedAt": "Tue, 22 Dec 2026 05:11:44 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
     },
     {
       "title": "Kemenkes: Medical City Jadi Langkah Integrasi Layanan dan Riset Kesehatan",
@@ -89,7 +116,9 @@
       "summary": "BPOM menemukan parsel Natal berisi produk pangan yang hampir kedaluwarsa. Masyarakat diimbau memeriksa kondisi dan masa kedaluwarsa produk sebelum membeli.",
       "publishedAt": "Tue, 22 Dec 2026 03:11:34 GMT",
       "source": "Detik Health",
-      "color": "#e63a2e"
+      "color": "#e63a2e",
+      "trending": true,
+      "trendRank": 6
     },
     {
       "title": "Foto: Penampakan Pangan Tak Sesuai Ketentuan Sitaan BPOM Jelang Nataru",
@@ -97,6 +126,24 @@
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/penampakan-pangan-tak-sesuai-ketentuan-sitaan-bpom-jelang-nataru-1797858271933_169.jpeg?w=360&amp;q=90",
       "summary": "BPOM RI menyita 274.332 produk pangan tidak memenuhi ketentuan (TMK) selama intensifikasi pengawasan menjelang Natal 2026-Tahun Baru 2027. Begini penampakannya.",
       "publishedAt": "Tue, 22 Dec 2026 01:05:10 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
+      "title": "Toilet Sekolah Perlu Ramah Disabilitas, Dukung Kesehatan dan Kemandirian",
+      "url": "https://www.liputan6.com/disabilitas/read/8358062/toilet-sekolah-perlu-ramah-disabilitas-dukung-kesehatan-dan-kemandirian",
+      "image": "https://cdn1-production-images-kly.akamaized.net/ylw9fBqluhh4JsYGZvCZUEtE9i8=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/3155177/original/003087200_1592382009-Tim_Mossholder.jpg",
+      "summary": "Cahyati, murid tunadaksa di sebuah SLB yang sempat mengalami kesulitan buang air kecil karena kondisi toilet yang tidak mendukung kondisinya.",
+      "publishedAt": "Mon, 21 Dec 2026 23:06:42 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
+    },
+    {
+      "title": "BPOM Temukan Pedagang Cuci Gudang Nataru, Jual Parcel Hampir Kedaluwarsa",
+      "url": "https://health.detik.com/berita-detikhealth/d-8808013/bpom-temukan-pedagang-cuci-gudang-nataru-jual-parcel-hampir-kedaluwarsa",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/produk-pangan-sitaan-bpom-1797840125562_169.jpeg?w=360&amp;q=90",
+      "summary": "BPOM RI masih menemukan parsel dengan produk hampir kedaluwarsa menjelang Nataru 2026. Kepala BPOM ingatkan dampak kesehatan dan reputasi pelaku usaha.",
+      "publishedAt": "Mon, 21 Dec 2026 13:01:00 GMT",
       "source": "Detik Health",
       "color": "#e63a2e"
     },
@@ -152,15 +199,6 @@
       "trendRank": 7
     },
     {
-      "title": "BPOM Sita 270 Ribu Pangan Tak Sesuai Ketentuan Jelang Nataru, Ada Milo-KitKat Kedaluwarsa",
-      "url": "https://health.detik.com/berita-detikhealth/d-8807396/bpom-sita-270-ribu-pangan-tak-sesuai-ketentuan-jelang-nataru-ada-milo-kitkat-kedaluwarsa",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/bpom-1797834146776_169.jpeg?w=360&amp;q=90",
-      "summary": "BPOM menyita 274.332 produk pangan tidak memenuhi ketentuan menjelang Natal 2026 dan Tahun Baru 2027. Pengawasan intensif dilakukan untuk melindungi masyarakat.",
-      "publishedAt": "Mon, 21 Dec 2026 07:04:46 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
       "title": "Kronologi China Temukan 3 Kasus MERS, Satu Pasien Meninggal Dunia",
       "url": "https://health.detik.com/berita-detikhealth/d-8807053/kronologi-china-temukan-3-kasus-mers-satu-pasien-meninggal-dunia",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/1363753448-1797826538791_169.jpeg?w=360&amp;q=90",
@@ -168,42 +206,6 @@
       "publishedAt": "Mon, 21 Dec 2026 04:16:05 GMT",
       "source": "Detik Health",
       "color": "#e63a2e"
-    },
-    {
-      "title": "Lagi Tren Aturan Olahraga 3-3-3, Apa Manfaatnya untuk Kebugaran Tubuh?",
-      "url": "https://health.detik.com/kebugaran/d-8806936/lagi-tren-aturan-olahraga-3-3-3-apa-manfaatnya-untuk-kebugaran-tubuh",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2024/01/09/ilustrasi-angkat-beban_169.jpeg?w=360&amp;q=90",
-      "summary": "Aturan olahraga 3-3-3 tengah populer di kalangan pencinta kebugaran. Apa sebenarnya metode ini dan bagaimana manfaatnya bagi tubuh?",
-      "publishedAt": "Mon, 21 Dec 2026 03:18:18 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
-      "title": "Bolehkah Air Mineral Siap Minum Direbus Kembali?",
-      "url": "https://health.detik.com/berita-detikhealth/d-8806514/bolehkah-air-mineral-siap-minum-direbus-kembali",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/20/ilustrasi-air-mineral-1797771338508_169.jpeg?w=360&amp;q=90",
-      "summary": "Air mineral kemasan aman langsung diminum, namun perebusan dapat mengurangi mineral. Ketahui tips aman konsumsi air mineral dari ahli gizi.",
-      "publishedAt": "Mon, 21 Dec 2026 00:05:35 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
-      "title": "6 Langkah Penting Melindungi Diri dari Penyakit Setelah Banjir",
-      "url": "https://kesehatan.liputan6.com/info-sehat/read/8357362/6-langkah-penting-melindungi-diri-dari-penyakit-setelah-banjir",
-      "image": "https://cdn0-production-images-kly.akamaized.net/R4deQyhEtWhar7c8My_YHhegZns=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/3949824/original/047063500_1646188850-misbahul-aulia-38CTbydRZXI-unsplash_Fotor.jpg",
-      "summary": "Kenali 6 langkah melindungi diri dari penyakit akibat banjir agar kesehatan keluarga tetap terjaga.",
-      "publishedAt": "Mon, 21 Dec 2026 00:00:00 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
-    },
-    {
-      "title": "Dokter Ungkap Dampak Duduk Lama dan Perjalanan Jauh terhadap Tulang Belakang - Halaman 2",
-      "url": "https://m.tribunnews.com/kesehatan/7927357/dokter-ungkap-dampak-duduk-lama-dan-perjalanan-jauh-terhadap-tulang-belakang?page=2",
-      "image": "https://asset.tribunnews.com/Dkqi8GvpfQqka_V5Mtz_mrmqDz4=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/ilustrasi-gangguan-tulang-belakang-agustus-2022.jpg",
-      "summary": "Diskusi Disc Replacement Center EMC Healthcare Jakarta, dr. Jephtah Tobing, MD, Sp.OT(K) Spine - Halaman 2",
-      "publishedAt": "Sun, 20 Dec 2026 17:54:00 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
     },
     {
       "title": "Lutut Sakit Saat Bangkit dari Kursi, Bisa Jadi Gejala Awal Pengapuran - Halaman 2",
@@ -220,15 +222,6 @@
       "image": "https://asset.tribunnews.com/5fxPyBhl9ucgDtIbO31c-v77f_A=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/Nikah-Massal-dalam-rangka-Nikah-Fest-2026-kemenag.jpg",
       "summary": "Psikolog menjelaskan bahwa cara seseorang memecahkan masalah dalam hubungan dapat menjadi salah satu tanda kesiapan mental untuk menikah. - Halaman 4",
       "publishedAt": "Sun, 20 Dec 2026 11:34:00 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
-    },
-    {
-      "title": "Punya Resolusi Langsing Pada 2027? Pahami Dulu Cara Tubuh Mengatur Rasa Lapar",
-      "url": "https://www.tribunnews.com/kesehatan/7927241/waspadai-berat-badan-naik-kembali-ahli-sarankan-evaluasi-dokter-untuk-penanganan-obesitas",
-      "image": "https://asset.tribunnews.com/fQEuFZwiO4eMMT_eWxBEWBacEB4=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/5-kebiasaan-makan-yang-dapat-menjaga-tubuh-tetap-langsing-tanpa-perlu-diet-ketat.jpg",
-      "summary": "Studi ACTION APAC tunjukkan 68% obesitas gagal pertahankan berat badan; Dr. Nurul Ratna Mutu",
-      "publishedAt": "Sun, 20 Dec 2026 08:24:15 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400"
     },
@@ -270,7 +263,7 @@
       "source": "Tribunnews.com",
       "color": "#d35400",
       "trending": true,
-      "trendRank": 4
+      "trendRank": 9
     },
     {
       "title": "Bagaimana Cara Orang Tua Mencegah Remaja Bertindak Impulsif? Ini Saran Psikolog",
@@ -279,9 +272,7 @@
       "summary": "Remaja cenderung bertindak impulsif karena emosi dan kemampuan pengendalian dirinya belum sepenuhnya matang.",
       "publishedAt": "Sun, 20 Dec 2026 03:52:00 GMT",
       "source": "Tribunnews.com",
-      "color": "#d35400",
-      "trending": true,
-      "trendRank": 9
+      "color": "#d35400"
     },
     {
       "title": "Haid hingga Menopause, Ini Dampak Perubahan Hormon pada Psoriasis",
@@ -327,6 +318,15 @@
       "publishedAt": "Sat, 19 Dec 2026 02:30:00 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50"
+    },
+    {
+      "title": "Jangan Diabaikan, 5 Rutinitas Pagi Ini Bisa Jaga Ginjal Tetap Sehat",
+      "url": "https://health.detik.com/berita-detikhealth/d-8803976/jangan-diabaikan-5-rutinitas-pagi-ini-bisa-jaga-ginjal-tetap-sehat",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/08/21/ilustrasi-ginjal-1787298236314_169.jpeg?w=360&amp;q=90",
+      "summary": "Rutinitas pagi yang baik dapat mendukung kesehatan ginjal. Mulai hari dengan buang air kecil, minum air, dan sarapan seimbang untuk menjaga fungsi ginjal.",
+      "publishedAt": "Fri, 18 Dec 2026 23:04:52 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
     },
     {
       "title": "Batuk Tak Kunjung Sembuh dan Sering Sesak Napas, Kenali Gejala PPOK",
