@@ -1,7 +1,56 @@
 {
-  "crawledAt": "2026-12-22T05:44:54.933Z",
+  "crawledAt": "2026-12-22T11:04:29.659Z",
   "count": 40,
   "articles": [
+    {
+      "title": "Menghargai Ibu Berarti Peduli Kesehatan Mentalnya",
+      "url": "https://kesehatan.liputan6.com/amp/8358597/menghargai-ibu-berarti-peduli-kesehatan-mentalnya",
+      "image": "https://cdn1-production-images-kly.akamaized.net/vFyZj0xstEfBhSwzDA-soWnOICg=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9424638/original/092689500_1797929796-WhatsApp_Image_2026-12-22_at_09.06.16.jpeg",
+      "summary": "Hari Ibu 2026 menjadi momentum menghargai ibu dengan peduli pada kesehatan mental dan kesejahteraannya.",
+      "publishedAt": "Tue, 22 Dec 2026 10:00:00 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
+    },
+    {
+      "title": "Libur Nataru, Kemenkes Siapkan 2.120 Pos Kesehatan",
+      "url": "https://kesehatan.liputan6.com/info-sehat/read/8358589/libur-nataru-kemenkes-siapkan-2120-pos-kesehatan",
+      "image": "https://cdn1-production-images-kly.akamaized.net/URO2mvN09GAXBXQo6w9x30UmtTM=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/5175575/original/042757300_1743034595-54411698053_29b3b3c554_c.jpg",
+      "summary": "Antisipasi masalah kesehatan di tengah peningkatan mobilitas selama libur Nataru, Kemenkes siapkan pos kesehatan di terminal hingga rest area.",
+      "publishedAt": "Tue, 22 Dec 2026 08:52:15 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 3
+    },
+    {
+      "title": "Indonesian Youth Council for Tactical Changes Ajak Orang Muda Bersuara Hadapi Paparan Rokok di Tempat Umum",
+      "url": "https://www.tempo.co/gaya-hidup/indonesian-youth-council-for-tactical-changes-ajak-orang-muda-bersuara-hadapi-paparan-rokok-di-tempat-umum-2311449",
+      "image": null,
+      "summary": "Indonesian Youth Council for Tactical Changes Ajak Orang Muda Bersuara Hadapi Paparan Rokok di Tempat Umum Tempo.co",
+      "publishedAt": "Tue, 22 Dec 2026 08:20:00 GMT",
+      "source": "Tempo.co",
+      "color": "#2c3e50"
+    },
+    {
+      "title": "Jonathan Frizzy Ditangkap Gegara Etomidate, Seberapa Bahayanya ke Tubuh?",
+      "url": "https://health.detik.com/berita-detikhealth/d-8809159/jonathan-frizzy-ditangkap-gegara-etomidate-seberapa-bahayanya-ke-tubuh",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/08/10/jonathan-frizzy-1786357077078_169.jpeg?w=360&amp;q=90",
+      "summary": "Aktor Jonathan Frizzy alias Ijonk ditangkap polisi karena dugaan penyalahgunaan etomidate. Penangkapan terjadi di Jakarta Selatan.",
+      "publishedAt": "Tue, 22 Dec 2026 08:03:40 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e",
+      "trending": true,
+      "trendRank": 6
+    },
+    {
+      "title": "PP TUNAS, Lapisan Perlindungan Kesehatan Mental Anak di Ruang Digital",
+      "url": "https://kesehatan.liputan6.com/psikologi/read/8358057/pp-tunas-lapisan-perlindungan-kesehatan-mental-anak-di-ruang-digital",
+      "image": "https://cdn1-production-images-kly.akamaized.net/uCtAO5tLpp8WLUcPzRq6c7sezs0=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4092396/original/068296100_1658138375-jason-goodman-BAanEbxe9No-unsplash.jpg",
+      "summary": "Ruang digital bagaikan alam liar dengan beragam risiko bagi anak dan remaja. PP TUNAS, pendampingan orangtua, dan literasi digital menjadi lapisan perlindungan.",
+      "publishedAt": "Tue, 22 Dec 2026 06:26:27 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
+    },
     {
       "title": "PPDS Hospital-Based, Upaya Kemenkes Meratakan Dokter Spesialis hingga Daerah",
       "url": "https://kesehatan.liputan6.com/info-sehat/read/8358365/ppds-hospital-based-upaya-kemenkes-meratakan-dokter-spesialis-hingga-daerah",
@@ -11,7 +60,7 @@
       "source": "Liputan6.com",
       "color": "#e67e22",
       "trending": true,
-      "trendRank": 3
+      "trendRank": 8
     },
     {
       "title": "Kemenkes: Medical City Jadi Langkah Integrasi Layanan dan Riset Kesehatan",
@@ -20,9 +69,7 @@
       "summary": "Kemenkes menilai Medical City dapat mengintegrasikan layanan kesehatan, pendidikan, riset, dan teknologi.",
       "publishedAt": "Tue, 22 Dec 2026 04:16:38 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22",
-      "trending": true,
-      "trendRank": 8
+      "color": "#e67e22"
     },
     {
       "title": "Mengurangi Konsumsi Gula Sejak Usia Dini, Turunkan Risiko Kanker",
@@ -36,24 +83,22 @@
       "trendRank": 5
     },
     {
+      "title": "BPOM Beberkan Tips Aman Memilih Parsel Natal, Waspadai Produk Kedaluwarsa",
+      "url": "https://health.detik.com/berita-detikhealth/d-8808583/bpom-beberkan-tips-aman-memilih-parsel-natal-waspadai-produk-kedaluwarsa",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/produk-pangan-sitaan-bpom-1797840125562_169.jpeg?w=360&amp;q=90",
+      "summary": "BPOM menemukan parsel Natal berisi produk pangan yang hampir kedaluwarsa. Masyarakat diimbau memeriksa kondisi dan masa kedaluwarsa produk sebelum membeli.",
+      "publishedAt": "Tue, 22 Dec 2026 03:11:34 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
       "title": "Foto: Penampakan Pangan Tak Sesuai Ketentuan Sitaan BPOM Jelang Nataru",
       "url": "https://health.detik.com/fotohealth/d-8808185/foto-penampakan-pangan-tak-sesuai-ketentuan-sitaan-bpom-jelang-nataru",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/penampakan-pangan-tak-sesuai-ketentuan-sitaan-bpom-jelang-nataru-1797858271933_169.jpeg?w=360&amp;q=90",
       "summary": "BPOM RI menyita 274.332 produk pangan tidak memenuhi ketentuan (TMK) selama intensifikasi pengawasan menjelang Natal 2026-Tahun Baru 2027. Begini penampakannya.",
       "publishedAt": "Tue, 22 Dec 2026 01:05:10 GMT",
       "source": "Detik Health",
-      "color": "#e63a2e",
-      "trending": true,
-      "trendRank": 6
-    },
-    {
-      "title": "Toilet Sekolah Perlu Ramah Disabilitas, Dukung Kesehatan dan Kemandirian",
-      "url": "https://www.liputan6.com/disabilitas/read/8358062/toilet-sekolah-perlu-ramah-disabilitas-dukung-kesehatan-dan-kemandirian",
-      "image": "https://cdn1-production-images-kly.akamaized.net/ylw9fBqluhh4JsYGZvCZUEtE9i8=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/3155177/original/003087200_1592382009-Tim_Mossholder.jpg",
-      "summary": "Cahyati, murid tunadaksa di sebuah SLB yang sempat mengalami kesulitan buang air kecil karena kondisi toilet yang tidak mendukung kondisinya.",
-      "publishedAt": "Mon, 21 Dec 2026 23:06:42 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
+      "color": "#e63a2e"
     },
     {
       "title": "Kenali AMD, Gangguan Retina yang Berkaitan dengan Pertambahan Usia",
@@ -73,7 +118,9 @@
       "summary": "Kasus MERS di Xinjiang, China, memicu kewaspadaan. Meski risiko masuk ke Indonesia dinilai rendah, kesiapsiagaan kesehatan tetap penting.",
       "publishedAt": "Mon, 21 Dec 2026 11:31:39 GMT",
       "source": "Detik Health",
-      "color": "#e63a2e"
+      "color": "#e63a2e",
+      "trending": true,
+      "trendRank": 1
     },
     {
       "title": "BPJS Kesehatan Dorong Rumah Sakit Terapkan Tiga Shift Cuci Darah",
@@ -105,24 +152,13 @@
       "trendRank": 7
     },
     {
-      "title": "7 Manfaat Berbicara Sendiri bagi Kesehatan Mental, Ternyata Bukan Kebiasaan Aneh",
-      "url": "https://www.liputan6.com/hot/read/8357857/manfaat-berbicara-sendiri",
-      "image": "https://cdn0-production-images-kly.akamaized.net/8akuJMILY4TpQ7ewcA8_V_5YDX0=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/5213158/original/008355000_1746679492-Perempuan_cerdas_dan_percaya_diri.jpg",
-      "summary": "Berbicara sendiri merupakan perilaku alami dan cukup umum terjadi dalam kehidupan sehari-hari.",
-      "publishedAt": "Mon, 21 Dec 2026 08:05:00 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
-    },
-    {
       "title": "BPOM Sita 270 Ribu Pangan Tak Sesuai Ketentuan Jelang Nataru, Ada Milo-KitKat Kedaluwarsa",
       "url": "https://health.detik.com/berita-detikhealth/d-8807396/bpom-sita-270-ribu-pangan-tak-sesuai-ketentuan-jelang-nataru-ada-milo-kitkat-kedaluwarsa",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/bpom-1797834146776_169.jpeg?w=360&amp;q=90",
       "summary": "BPOM menyita 274.332 produk pangan tidak memenuhi ketentuan menjelang Natal 2026 dan Tahun Baru 2027. Pengawasan intensif dilakukan untuk melindungi masyarakat.",
       "publishedAt": "Mon, 21 Dec 2026 07:04:46 GMT",
       "source": "Detik Health",
-      "color": "#e63a2e",
-      "trending": true,
-      "trendRank": 1
+      "color": "#e63a2e"
     },
     {
       "title": "Kronologi China Temukan 3 Kasus MERS, Satu Pasien Meninggal Dunia",
@@ -143,15 +179,6 @@
       "color": "#e63a2e"
     },
     {
-      "title": "Beredar Isu 'Penyakit Misterius' di AS, Pakar Ungkap Fakta Sebenarnya",
-      "url": "https://health.detik.com/berita-detikhealth/d-8806809/beredar-isu-penyakit-misterius-di-as-pakar-ungkap-fakta-sebenarnya",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2023/07/02/ilustrasi-virus-corona_169.jpeg?w=360&amp;q=90",
-      "summary": "Ramai isu penyakit misterius di AS setelah banyak orang jatuh sakit. Pakar menjelaskan kemungkinan penyebabnya dan menegaskan belum ada bukti virus baru.",
-      "publishedAt": "Mon, 21 Dec 2026 01:10:51 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
       "title": "Bolehkah Air Mineral Siap Minum Direbus Kembali?",
       "url": "https://health.detik.com/berita-detikhealth/d-8806514/bolehkah-air-mineral-siap-minum-direbus-kembali",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/20/ilustrasi-air-mineral-1797771338508_169.jpeg?w=360&amp;q=90",
@@ -161,22 +188,22 @@
       "color": "#e63a2e"
     },
     {
-      "title": "3 Asupan Makan yang Dikira Sehat, tapi Bisa Berdampak Buruk bagi Jantung",
-      "url": "https://health.detik.com/berita-detikhealth/d-8806485/3-asupan-makan-yang-dikira-sehat-tapi-bisa-berdampak-buruk-bagi-jantung",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/09/22/ilustrasi-jantung-1790061263892_169.jpeg?w=360&amp;q=90",
-      "summary": "Beberapa makanan sehat seperti yogurt rasa, kopi tanpa filter, dan minyak kelapa bisa berdampak buruk bagi kesehatan jantung. Simak penjelasanny",
-      "publishedAt": "Sun, 20 Dec 2026 23:05:13 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
-      "title": "Waspadai 6 Penyakit Berbahaya yang Berisiko Muncul Setelah Banjir",
-      "url": "https://kesehatan.liputan6.com/info-sehat/read/8357345/waspadai-6-penyakit-berbahaya-yang-berisiko-muncul-setelah-banjir",
-      "image": "https://cdn1-production-images-kly.akamaized.net/DuPxAZPdDnk07Cevnz7g0lrtWeI=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9388406/original/025612700_1793611877-richard-r-wRfCMOcbMTw-unsplash.jpg",
-      "summary": "Waspadai enam penyakit setelah banjir, mulai dari leptospirosis, diare, ISPA, hingga demam berdarah.",
-      "publishedAt": "Sun, 20 Dec 2026 23:00:00 GMT",
+      "title": "6 Langkah Penting Melindungi Diri dari Penyakit Setelah Banjir",
+      "url": "https://kesehatan.liputan6.com/info-sehat/read/8357362/6-langkah-penting-melindungi-diri-dari-penyakit-setelah-banjir",
+      "image": "https://cdn0-production-images-kly.akamaized.net/R4deQyhEtWhar7c8My_YHhegZns=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/3949824/original/047063500_1646188850-misbahul-aulia-38CTbydRZXI-unsplash_Fotor.jpg",
+      "summary": "Kenali 6 langkah melindungi diri dari penyakit akibat banjir agar kesehatan keluarga tetap terjaga.",
+      "publishedAt": "Mon, 21 Dec 2026 00:00:00 GMT",
       "source": "Liputan6.com",
       "color": "#e67e22"
+    },
+    {
+      "title": "Dokter Ungkap Dampak Duduk Lama dan Perjalanan Jauh terhadap Tulang Belakang - Halaman 2",
+      "url": "https://m.tribunnews.com/kesehatan/7927357/dokter-ungkap-dampak-duduk-lama-dan-perjalanan-jauh-terhadap-tulang-belakang?page=2",
+      "image": "https://asset.tribunnews.com/Dkqi8GvpfQqka_V5Mtz_mrmqDz4=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/ilustrasi-gangguan-tulang-belakang-agustus-2022.jpg",
+      "summary": "Diskusi Disc Replacement Center EMC Healthcare Jakarta, dr. Jephtah Tobing, MD, Sp.OT(K) Spine - Halaman 2",
+      "publishedAt": "Sun, 20 Dec 2026 17:54:00 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
     },
     {
       "title": "Lutut Sakit Saat Bangkit dari Kursi, Bisa Jadi Gejala Awal Pengapuran - Halaman 2",
@@ -293,15 +320,6 @@
       "color": "#c0392b"
     },
     {
-      "title": "Cara Mengenali dan Mencegah Penyakit TBC, Kenali Gejala dan Faktor Penyebabnya - Halaman 4",
-      "url": "https://m.tribunnews.com/kesehatan/7926893/cara-mengenali-dan-mencegah-penyakit-tbc-kenali-gejala-dan-faktor-penyebabnya?page=4",
-      "image": "https://asset.tribunnews.com/ZHDQxGv3-BJW3k6XLVeN4yqXDeE=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/ronsen-tbc-899.jpg",
-      "summary": "Penyakit tuberkulosis (TBC) merupakan infeksi akibat bakteri Mycobacterium tuberculosis yang dapat menular, simak cara menangani dan mencegahnya. - Halaman 4",
-      "publishedAt": "Sat, 19 Dec 2026 04:59:00 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
-    },
-    {
       "title": "Apa Saja Perubahan Layanan BPJS Kesehatan dalam Perpres 117?",
       "url": "https://www.tempo.co/politik/apa-saja-perubahan-layanan-bpjs-kesehatan-dalam-perpres-117--2310934",
       "image": null,
@@ -343,24 +361,6 @@
       "image": null,
       "summary": "Nasib Pasien Tuberkulosis Setelah Pemangkasan Dana Asing Tempo.co",
       "publishedAt": "Fri, 18 Dec 2026 08:00:00 GMT",
-      "source": "Tempo.co",
-      "color": "#2c3e50"
-    },
-    {
-      "title": "Penjara Pakistan Kelebihan Kapasitas, Kesehatan Ribuan Tahanan Terancam",
-      "url": "https://www.liputan6.com/global/read/8357789/penjara-pakistan-kelebihan-kapasitas-kesehatan-ribuan-tahanan-terancam",
-      "image": "https://cdn0-production-images-kly.akamaized.net/LUnyNAuAoG-n1Iw8xWoijxjAsvY=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/2358749/original/070880200_1536904477-afpprison.jpg",
-      "summary": "Laporan mengenai kondisi penjara Pakistan disampaikan oleh Human Rights Watch.",
-      "publishedAt": "Thu, 17 Dec 2026 11:05:58 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
-    },
-    {
-      "title": "Mengapa Bayi Perlu Mengenal Makanan Pemicu Alergi Sejak Dini",
-      "url": "https://www.tempo.co/gaya-hidup/makanan-pemicu-alergi-bayi-2310549",
-      "image": null,
-      "summary": "Mengapa Bayi Perlu Mengenal Makanan Pemicu Alergi Sejak Dini Tempo.co",
-      "publishedAt": "Thu, 17 Dec 2026 09:00:00 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50"
     },
