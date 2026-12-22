@@ -1,15 +1,59 @@
 {
-  "crawledAt": "2026-12-21T17:43:02.290Z",
+  "crawledAt": "2026-12-22T05:44:54.933Z",
   "count": 40,
   "articles": [
     {
-      "title": "BPOM Temukan Pedagang Cuci Gudang Nataru, Jual Parcel Hampir Kedaluwarsa",
-      "url": "https://health.detik.com/berita-detikhealth/d-8808013/bpom-temukan-pedagang-cuci-gudang-nataru-jual-parcel-hampir-kedaluwarsa",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/produk-pangan-sitaan-bpom-1797840125562_169.jpeg?w=360&amp;q=90",
-      "summary": "BPOM RI masih menemukan parsel dengan produk hampir kedaluwarsa menjelang Nataru 2026. Kepala BPOM ingatkan dampak kesehatan dan reputasi pelaku usaha.",
-      "publishedAt": "Mon, 21 Dec 2026 13:01:00 GMT",
+      "title": "PPDS Hospital-Based, Upaya Kemenkes Meratakan Dokter Spesialis hingga Daerah",
+      "url": "https://kesehatan.liputan6.com/info-sehat/read/8358365/ppds-hospital-based-upaya-kemenkes-meratakan-dokter-spesialis-hingga-daerah",
+      "image": "https://cdn1-production-images-kly.akamaized.net/dxj2kcrxbLkTmTwrXq4ySsOeHQY=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9424319/original/084634300_1797917735-WhatsApp_Image_2026-12-22_at_12.01.04__1_.jpeg",
+      "summary": "Program PPDS Hospital-Based Kemenkes mendorong pemerataan dokter spesialis hingga ke daerah terpencil.",
+      "publishedAt": "Tue, 22 Dec 2026 05:35:18 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 3
+    },
+    {
+      "title": "Kemenkes: Medical City Jadi Langkah Integrasi Layanan dan Riset Kesehatan",
+      "url": "https://kesehatan.liputan6.com/info-sehat/read/8358300/kemenkes-medical-city-jadi-langkah-integrasi-layanan-dan-riset-kesehatan",
+      "image": "https://cdn1-production-images-kly.akamaized.net/2hA_DNyjqoYwd5w2JxGQURkILo0=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9424231/original/066241500_1797913004-WhatsApp_Image_2026-12-22_at_11.08.21.jpeg",
+      "summary": "Kemenkes menilai Medical City dapat mengintegrasikan layanan kesehatan, pendidikan, riset, dan teknologi.",
+      "publishedAt": "Tue, 22 Dec 2026 04:16:38 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 8
+    },
+    {
+      "title": "Mengurangi Konsumsi Gula Sejak Usia Dini, Turunkan Risiko Kanker",
+      "url": "https://www.tempo.co/internasional/dw/mengurangi-konsumsi-gula-sejak-usia-dini-turunkan-risiko-kanker-12770",
+      "image": null,
+      "summary": "Mengurangi Konsumsi Gula Sejak Usia Dini, Turunkan Risiko Kanker Tempo.co",
+      "publishedAt": "Tue, 22 Dec 2026 03:22:00 GMT",
+      "source": "Tempo.co",
+      "color": "#2c3e50",
+      "trending": true,
+      "trendRank": 5
+    },
+    {
+      "title": "Foto: Penampakan Pangan Tak Sesuai Ketentuan Sitaan BPOM Jelang Nataru",
+      "url": "https://health.detik.com/fotohealth/d-8808185/foto-penampakan-pangan-tak-sesuai-ketentuan-sitaan-bpom-jelang-nataru",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/penampakan-pangan-tak-sesuai-ketentuan-sitaan-bpom-jelang-nataru-1797858271933_169.jpeg?w=360&amp;q=90",
+      "summary": "BPOM RI menyita 274.332 produk pangan tidak memenuhi ketentuan (TMK) selama intensifikasi pengawasan menjelang Natal 2026-Tahun Baru 2027. Begini penampakannya.",
+      "publishedAt": "Tue, 22 Dec 2026 01:05:10 GMT",
       "source": "Detik Health",
-      "color": "#e63a2e"
+      "color": "#e63a2e",
+      "trending": true,
+      "trendRank": 6
+    },
+    {
+      "title": "Toilet Sekolah Perlu Ramah Disabilitas, Dukung Kesehatan dan Kemandirian",
+      "url": "https://www.liputan6.com/disabilitas/read/8358062/toilet-sekolah-perlu-ramah-disabilitas-dukung-kesehatan-dan-kemandirian",
+      "image": "https://cdn1-production-images-kly.akamaized.net/ylw9fBqluhh4JsYGZvCZUEtE9i8=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/3155177/original/003087200_1592382009-Tim_Mossholder.jpg",
+      "summary": "Cahyati, murid tunadaksa di sebuah SLB yang sempat mengalami kesulitan buang air kecil karena kondisi toilet yang tidak mendukung kondisinya.",
+      "publishedAt": "Mon, 21 Dec 2026 23:06:42 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
     },
     {
       "title": "Kenali AMD, Gangguan Retina yang Berkaitan dengan Pertambahan Usia",
@@ -38,9 +82,7 @@
       "summary": "BPJS Kesehatan dorong rumah sakit terapkan tiga shift cuci darah untuk mengurangi antrean pasien JKN.",
       "publishedAt": "Mon, 21 Dec 2026 11:29:31 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22",
-      "trending": true,
-      "trendRank": 3
+      "color": "#e67e22"
     },
     {
       "title": "Menyoal KB Vasektomi, Dijalani Komika Uus untuk Kado Istri",
@@ -58,13 +100,15 @@
       "summary": "Lebih dari empat juta kasus diare akut pada 2026 tidak hanya cermin perilaku hidup bersih yang belum baik. Pemerintah harus gerak cepat. Opini oleh Wahyu Eka",
       "publishedAt": "Mon, 21 Dec 2026 08:45:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b"
+      "color": "#c0392b",
+      "trending": true,
+      "trendRank": 7
     },
     {
       "title": "7 Manfaat Berbicara Sendiri bagi Kesehatan Mental, Ternyata Bukan Kebiasaan Aneh",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43X1o0SEVxTVFRaEQ4NnRzNGNnQ29qMk4tVzloSFNCNGdrQlBMeXdwRDIxY1RpLU5IMTdXdExwRGdjSmQ0d3NXU05iRGZmbUxQbTdVQTVQLVlOc1lMc2xUMm9nLVIzTm52QWZQLVBpWHlRVVFfMWc?oc=5",
-      "image": null,
-      "summary": "7 Manfaat Berbicara Sendiri bagi Kesehatan Mental, Ternyata Bukan Kebiasaan Aneh Liputan6.com",
+      "url": "https://www.liputan6.com/hot/read/8357857/manfaat-berbicara-sendiri",
+      "image": "https://cdn0-production-images-kly.akamaized.net/8akuJMILY4TpQ7ewcA8_V_5YDX0=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/5213158/original/008355000_1746679492-Perempuan_cerdas_dan_percaya_diri.jpg",
+      "summary": "Berbicara sendiri merupakan perilaku alami dan cukup umum terjadi dalam kehidupan sehari-hari.",
       "publishedAt": "Mon, 21 Dec 2026 08:05:00 GMT",
       "source": "Liputan6.com",
       "color": "#e67e22"
@@ -117,15 +161,22 @@
       "color": "#e63a2e"
     },
     {
+      "title": "3 Asupan Makan yang Dikira Sehat, tapi Bisa Berdampak Buruk bagi Jantung",
+      "url": "https://health.detik.com/berita-detikhealth/d-8806485/3-asupan-makan-yang-dikira-sehat-tapi-bisa-berdampak-buruk-bagi-jantung",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/09/22/ilustrasi-jantung-1790061263892_169.jpeg?w=360&amp;q=90",
+      "summary": "Beberapa makanan sehat seperti yogurt rasa, kopi tanpa filter, dan minyak kelapa bisa berdampak buruk bagi kesehatan jantung. Simak penjelasanny",
+      "publishedAt": "Sun, 20 Dec 2026 23:05:13 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
       "title": "Waspadai 6 Penyakit Berbahaya yang Berisiko Muncul Setelah Banjir",
       "url": "https://kesehatan.liputan6.com/info-sehat/read/8357345/waspadai-6-penyakit-berbahaya-yang-berisiko-muncul-setelah-banjir",
       "image": "https://cdn1-production-images-kly.akamaized.net/DuPxAZPdDnk07Cevnz7g0lrtWeI=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9388406/original/025612700_1793611877-richard-r-wRfCMOcbMTw-unsplash.jpg",
       "summary": "Waspadai enam penyakit setelah banjir, mulai dari leptospirosis, diare, ISPA, hingga demam berdarah.",
       "publishedAt": "Sun, 20 Dec 2026 23:00:00 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22",
-      "trending": true,
-      "trendRank": 8
+      "color": "#e67e22"
     },
     {
       "title": "Lutut Sakit Saat Bangkit dari Kursi, Bisa Jadi Gejala Awal Pengapuran - Halaman 2",
@@ -138,21 +189,12 @@
     },
     {
       "title": "KDRT dalam Hubungan, Cerminan Ketidakdewasaan Sebelum Menikah? Ini Kata Psikolog - Halaman 4",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYzB5a0VkZnVwcm9lUV9lYW1lVmNwTE9zcU9XQ01OZVdzQ3dacTlpSEZBS0JEZzZzcUdMbEoxUlBDTm43LWJyRVFyaUJZSTJISTZCenNEZnpmYjJZR1V3bEUwM1I0WkFmRGx3SHFMbkVnX2ZjN0FEMnVoZ085Umx2QnFES2hrZ05FS1FPdGptX2tzb1pXV0FLd2VmcURRMTRZeTU1YWRxa25ja2EtejgwWm1yeGtwOW1wQTNkZWcwaUtEemx1azVR?oc=5",
-      "image": null,
-      "summary": "KDRT dalam Hubungan, Cerminan Ketidakdewasaan Sebelum Menikah? Ini Kata Psikolog - Halaman 4 Tribunnews.com",
+      "url": "https://m.tribunnews.com/kesehatan/7927292/kdrt-dalam-hubungan-cerminan-ketidakdewasaan-sebelum-menikah-ini-kata-psikolog?page=4",
+      "image": "https://asset.tribunnews.com/5fxPyBhl9ucgDtIbO31c-v77f_A=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/Nikah-Massal-dalam-rangka-Nikah-Fest-2026-kemenag.jpg",
+      "summary": "Psikolog menjelaskan bahwa cara seseorang memecahkan masalah dalam hubungan dapat menjadi salah satu tanda kesiapan mental untuk menikah. - Halaman 4",
       "publishedAt": "Sun, 20 Dec 2026 11:34:00 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400"
-    },
-    {
-      "title": "Jangan Sepelekan Jadwal Tidur, Keteraturannya Berpengaruh pada Kesehatan Tubuh",
-      "url": "https://kesehatan.liputan6.com/info-sehat/read/8357021/jangan-sepelekan-jadwal-tidur-keteraturannya-berpengaruh-pada-kesehatan-tubuh",
-      "image": "https://cdn1-production-images-kly.akamaized.net/OlLloOXmhyUrs0k1GDwKgLhPbUA=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/3517826/original/052238900_1626945924-tidur_un.jpg",
-      "summary": "Jadwal tidur teratur bukan sekadar soal durasi. Ketahui dampaknya bagi kesehatan fisik dan mental.",
-      "publishedAt": "Sun, 20 Dec 2026 11:00:00 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
     },
     {
       "title": "Punya Resolusi Langsing Pada 2027? Pahami Dulu Cara Tubuh Mengatur Rasa Lapar",
@@ -170,9 +212,7 @@
       "summary": "Ketahui prosedur odontektomi dan risiko jika ditunda.",
       "publishedAt": "Sun, 20 Dec 2026 07:22:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b",
-      "trending": true,
-      "trendRank": 7
+      "color": "#c0392b"
     },
     {
       "title": "Adik Gubernur Kaltim Jadi Tersangka Korupsi Alat Kesehatan",
@@ -183,7 +223,7 @@
       "source": "Tempo.co",
       "color": "#2c3e50",
       "trending": true,
-      "trendRank": 5
+      "trendRank": 10
     },
     {
       "title": "Latihan Beban Penting untuk Jaga Kekuatan Otot Lansia, Perhatikan Rambunya",
@@ -253,15 +293,6 @@
       "color": "#c0392b"
     },
     {
-      "title": "Alisia Rininta Manfaatkan ChatGPT untuk Dalami Peran Dokter di Cahaya Bidadari",
-      "url": "https://www.liputan6.com/showbiz/read/8357074/alisia-rininta-manfaatkan-chatgpt-untuk-dalami-peran-dokter-di-cahaya-bidadari",
-      "image": "https://cdn1-production-images-kly.akamaized.net/M4YG6648qKhwlhtWzMkYmwt-zyA=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4299318/original/032495000_1674443401-q1.jpg",
-      "summary": "Alisia Rininta manfaatkan ChatGPT untuk mendalami peran dokter di sinetron Cahaya Bidadari. Simak cara Alisia mempelajari istilah medis hingga persiapannya meng",
-      "publishedAt": "Sat, 19 Dec 2026 08:29:58 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
-    },
-    {
       "title": "Cara Mengenali dan Mencegah Penyakit TBC, Kenali Gejala dan Faktor Penyebabnya - Halaman 4",
       "url": "https://m.tribunnews.com/kesehatan/7926893/cara-mengenali-dan-mencegah-penyakit-tbc-kenali-gejala-dan-faktor-penyebabnya?page=4",
       "image": "https://asset.tribunnews.com/ZHDQxGv3-BJW3k6XLVeN4yqXDeE=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/ronsen-tbc-899.jpg",
@@ -277,20 +308,7 @@
       "summary": "Apa Saja Perubahan Layanan BPJS Kesehatan dalam Perpres 117? Tempo.co",
       "publishedAt": "Sat, 19 Dec 2026 02:30:00 GMT",
       "source": "Tempo.co",
-      "color": "#2c3e50",
-      "trending": true,
-      "trendRank": 10
-    },
-    {
-      "title": "Jangan Diabaikan, 5 Rutinitas Pagi Ini Bisa Jaga Ginjal Tetap Sehat",
-      "url": "https://health.detik.com/berita-detikhealth/d-8803976/jangan-diabaikan-5-rutinitas-pagi-ini-bisa-jaga-ginjal-tetap-sehat",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/08/21/ilustrasi-ginjal-1787298236314_169.jpeg?w=360&amp;q=90",
-      "summary": "Rutinitas pagi yang baik dapat mendukung kesehatan ginjal. Mulai hari dengan buang air kecil, minum air, dan sarapan seimbang untuk menjaga fungsi ginjal.",
-      "publishedAt": "Fri, 18 Dec 2026 23:04:52 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e",
-      "trending": true,
-      "trendRank": 6
+      "color": "#2c3e50"
     },
     {
       "title": "Batuk Tak Kunjung Sembuh dan Sering Sesak Napas, Kenali Gejala PPOK",
@@ -329,15 +347,6 @@
       "color": "#2c3e50"
     },
     {
-      "title": "Duduk Perkara Eks Dokter PSIS Terseret Dugaan Pencemaran Nama",
-      "url": "https://www.liputan6.com/regional/read/8356394/duduk-perkara-eks-dokter-psis-terseret-dugaan-pencemaran-nama",
-      "image": "https://cdn0-production-images-kly.akamaized.net/5sWd7CbmR4kjugvyGTo_xZLNCm8=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9421935/original/006465800_1797565546-IMG-20261218-WA3514.jpg",
-      "summary": "Ratusan konten dari mantan dokter PSIS Semarang Mufida Rizqiyani dipersoalkan karena dugaan pencemaran nama baik.",
-      "publishedAt": "Fri, 18 Dec 2026 03:45:48 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
-    },
-    {
       "title": "Penjara Pakistan Kelebihan Kapasitas, Kesehatan Ribuan Tahanan Terancam",
       "url": "https://www.liputan6.com/global/read/8357789/penjara-pakistan-kelebihan-kapasitas-kesehatan-ribuan-tahanan-terancam",
       "image": "https://cdn0-production-images-kly.akamaized.net/LUnyNAuAoG-n1Iw8xWoijxjAsvY=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/2358749/original/070880200_1536904477-afpprison.jpg",
@@ -370,15 +379,6 @@
       "image": null,
       "summary": "BPOM Gelar Uji Cepat Makanan di Pusat Perbelanjaan Tempo.co",
       "publishedAt": "Wed, 16 Dec 2026 04:10:00 GMT",
-      "source": "Tempo.co",
-      "color": "#2c3e50"
-    },
-    {
-      "title": "Buat Apa Prabowo Minta Ada 3.000 Klinik Gigi Keliling",
-      "url": "https://www.tempo.co/politik/prabowo-3-000-klinik-gigi-keliling-2310333",
-      "image": null,
-      "summary": "Buat Apa Prabowo Minta Ada 3.000 Klinik Gigi Keliling Tempo.co",
-      "publishedAt": "Wed, 16 Dec 2026 03:30:00 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50"
     }
