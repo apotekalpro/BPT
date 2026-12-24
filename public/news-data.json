@@ -1,24 +1,37 @@
 {
-  "crawledAt": "2026-12-23T15:38:20.442Z",
+  "crawledAt": "2026-12-24T05:02:58.632Z",
   "count": 40,
   "articles": [
     {
-      "title": "Tak Hanya Pikun, Dokter Ungkap Gejala Tak Terduga Alzheimer Dini",
-      "url": "https://health.kompas.com/read/26L23221500668/tak-hanya-pikun-dokter-ungkap-gejala-tak-terduga-alzheimer-dini",
-      "image": "https://asset.kompas.com/crops/cQP06oedD_X760kB9XJFhxJW_2s=/0x0:1000x667/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2022/12/02/6389a3c33001d.jpg",
-      "summary": "Riset menemukan sejumlah keluhan kesehatan tak terduga kerap muncul lima tahun sebelum seseorang didiagnosis Alzheimer dini. Perlukah kamu panik?",
-      "publishedAt": "Wed, 23 Dec 2026 15:15:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
+      "title": "Produk Alat Kesehatan RI Tembus Pasar Afrika",
+      "url": "https://www.liputan6.com/bisnis/read/8359566/produk-alat-kesehatan-ri-tembus-pasar-afrika",
+      "image": "https://cdn1-production-images-kly.akamaized.net/0NFkYrDanosMeka0zfKUpNuft9k=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9425867/original/017252800_1798076382-WhatsApp_Image_2026-12-23_at_22.45.56.jpeg",
+      "summary": "Pasar Afrika mulai dibidik produsen alat kesehatan Indonesia. Nigeria menjadi negara tujuan ekspor ketiga produk Stardec DecaPlast.",
+      "publishedAt": "Thu, 24 Dec 2026 02:06:09 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
     },
     {
-      "title": "Hati-hati, Obat Diet GLP-1 seperti Ozempic Dikaitkan dengan Stroke Mata",
-      "url": "https://health.kompas.com/read/26L23214330368/hati-hati-obat-diet-glp-1-seperti-ozempic-dikaitkan-dengan-stroke-mata",
-      "image": "https://asset.kompas.com/crops/iqSpUwbDSHeyojEDX3C6Zqg6jog=/0x43:1616x1120/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/08/29/6a92a4efb9da3.png",
-      "summary": "Obat GLP-1 seperti Ozempic dikaitkan dengan risiko gangguan penglihatan langka",
-      "publishedAt": "Wed, 23 Dec 2026 14:43:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
+      "title": "Bagaimana Jam Kerja Berlebih Dapat Mengganggu Kesehatan",
+      "url": "https://www.tempo.co/politik/jam-kerja-berlebih-amran-sulaiman-kesehatan-dan-keselamatan-kerja--2311752",
+      "image": null,
+      "summary": "Bagaimana Jam Kerja Berlebih Dapat Mengganggu Kesehatan Tempo.co",
+      "publishedAt": "Thu, 24 Dec 2026 01:30:00 GMT",
+      "source": "Tempo.co",
+      "color": "#2c3e50",
+      "trending": true,
+      "trendRank": 3
+    },
+    {
+      "title": "Etomidate dalam Vape Jonathan Frizzy, Ini Risiko Serius bagi Kesehatan",
+      "url": "https://kesehatan.liputan6.com/info-sehat/read/8359188/etomidate-dalam-vape-jonathan-frizzy-ini-risiko-serius-bagi-kesehatan",
+      "image": "https://cdn0-production-images-kly.akamaized.net/guIcjNbZI4CA3Nenwwcx5eIDeyM=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9424885/original/009121300_1797945766-IMG-20261222-WA0148.jpg",
+      "summary": "Kenali bahaya etomidate dalam vape yang dikonsumsi Jonathan Frizzy, mulai dari koma hingga syok adrenal.",
+      "publishedAt": "Wed, 23 Dec 2026 23:00:00 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 2
     },
     {
       "title": "Jonathan Frizzy Jalani Pemeriksaan Kesehatan Usai Ditangkap Polisi",
@@ -48,6 +61,15 @@
       "color": "#e67e22"
     },
     {
+      "title": "Libur Nataru, Awas Pola Makan Tak Terjaga Picu Hipertensi",
+      "url": "https://kesehatan.liputan6.com/info-sehat/read/8359300/libur-nataru-awas-pola-makan-tak-terjaga-picu-hipertensi",
+      "image": "https://cdn1-production-images-kly.akamaized.net/3HdI1UIs43Psz8OkoAtuV6EM9vk=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9425612/original/031582700_1798017549-Cuplikan_layar_2026-12-23_155823.jpg",
+      "summary": "Masyarakat diimbau tetap memperhatikan jenis serta jumlah makanan yang dikonsumsi agar kesehatan tetap terjaga sepanjang libur Nataru.",
+      "publishedAt": "Wed, 23 Dec 2026 13:00:00 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
+    },
+    {
       "title": "Perpres JKN Terbaru Berlaku, Iuran BPJS Kesehatan Dipastikan Tidak Naik",
       "url": "https://kesehatan.liputan6.com/info-sehat/read/8359365/perpres-jkn-terbaru-berlaku-iuran-bpjs-kesehatan-dipastikan-tidak-naik",
       "image": "https://cdn0-production-images-kly.akamaized.net/0o_ku_JdSD5R5wLUnAY0EBhyseg=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/3167349/original/049156100_1593592165-20200701-Iuran-BPJS-Kesehatan-Resmi-Naik--ANGGA-4.jpg",
@@ -56,7 +78,7 @@
       "source": "Liputan6.com",
       "color": "#e67e22",
       "trending": true,
-      "trendRank": 3
+      "trendRank": 5
     },
     {
       "title": "Semakin Tinggi SPF, Sunscreen Semakin Baik? Dokter Kulit Jelaskan Faktanya",
@@ -67,16 +89,16 @@
       "source": "Detik Health",
       "color": "#e63a2e",
       "trending": true,
-      "trendRank": 6
+      "trendRank": 1
     },
     {
-      "title": "Jangan Panik! Ini Langkah Pertolongan Pertama saat Rekan Pendakian Mengalami Hipotermia - Halaman 4",
-      "url": "https://m.tribunnews.com/kesehatan/7928493/jangan-panik-ini-langkah-pertolongan-pertama-saat-rekan-pendakian-mengalami-hipotermia?page=4",
-      "image": "https://asset.tribunnews.com/rujh84oAXrbKd0freQDqi3zJ4ko=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/ilustrasi-hipotermia.jpg",
-      "summary": "Risiko hipotermia tidak hanya mengancam pendaki yang melakukan perjalanan seorang diri, tetapi juga mereka yang mendaki bersama rombongan. - Halaman 4",
-      "publishedAt": "Wed, 23 Dec 2026 06:02:00 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
+      "title": "WHO Soroti Pentingnya Layanan Kesehatan Inklusif bagi Penyandang Disabilitas",
+      "url": "https://www.liputan6.com/disabilitas/read/8358751/who-soroti-pentingnya-layanan-kesehatan-inklusif-bagi-penyandang-disabilitas",
+      "image": "https://cdn1-production-images-kly.akamaized.net/WKqo7kSAyoBIS1DJePFAqTwq2Ow=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4293775/original/035472500_1673947594-jon-tyson-O7ke8N4kTpQ-unsplash.jpg",
+      "summary": "Penyandang disabilitas juga perlu memperoleh layanan yang aksesibel.",
+      "publishedAt": "Wed, 23 Dec 2026 05:04:41 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
     },
     {
       "title": "BPOM Temukan Pangan Siap Saji Terindikasi Bahan Berbahaya Jelang Nataru, Ada Formalin",
@@ -85,29 +107,18 @@
       "summary": "BPOM menemukan pangan siap saji terindikasi mengandung bahan berbahaya, termasuk formalin, boraks, dan rhodamin B menjelang Nataru 2026.",
       "publishedAt": "Wed, 23 Dec 2026 04:14:20 GMT",
       "source": "Detik Health",
-      "color": "#e63a2e"
+      "color": "#e63a2e",
+      "trending": true,
+      "trendRank": 4
     },
     {
       "title": "Dokter Ingatkan Bahaya Menunda Operasi Katarak hingga Kondisi Matang",
-      "url": "https://kesehatan.liputan6.com/info-sehat/read/8358734/dokter-ingatkan-bahaya-menunda-operasi-katarak-hingga-kondisi-matang",
-      "image": "https://cdn1-production-images-kly.akamaized.net/8cPohWjhbCFIFfC2V_pPLQ-v0xo=/0x0:4076x2296/1200x675/filters:quality(75):strip_icc():format(jpeg):watermark(kly-media-production/assets/images/watermarks/liputan6/watermark-color-landscape-new.png,1100,20,0)/kly-media-production/medias/9424793/original/086274300_1797938557-WhatsApp_Image_2026-12-22_at_6.16.43_PM.jpeg",
-      "summary": "Operasi katarak tak perlu menunggu matang. Kenali tanda, waktu tepat, dan teknologi operasi katarak modern.",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ3otUXUyRWgxU2FFRWM3VzVTTlFtaHg1SExGMHlMS2lWZTM4ZUozanB4QTF6eDB3ajd5c0lWYTk5d3h6UWw5U1o2MnliVnliSlh3blRYVUhWMVFHUDc1VzFrdnFvcGhlZnJ0MDdJaENMN3hYdXktWDlYRFd3RWl4U1lpc0tmVm9zQzk1a0FMVG9IQzZHMWRDWHN3SlExZHVxVkFHcTdXamJPcUNrR2otRnhoSGlmVTItTDFaZ3ZwYVbSAbABQVVfeXFMT1ZyRWpYTVZndkdEeXF6V2s2R19TdldwQkh2Ukx3dXY5WDJQcHVURUx0OGVfZGNrT29ZOGdncFp5RGpsMzZlb2xMclE0eWxOQkZFVWRnNzFZSWdnMW03NFMtdFZDa0hpX3pNbXlhT0ZscmhNd1cxM20yZHdPcm43bFBoVklnY05Zd2E3eE5ZcWRpQ2w2dU03anJTOTJvSHhWWk1ZVDh3WWxOZmQ5NlVWNXA?oc=5",
+      "image": null,
+      "summary": "Dokter Ingatkan Bahaya Menunda Operasi Katarak hingga Kondisi Matang Liputan6.com",
       "publishedAt": "Wed, 23 Dec 2026 04:00:00 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22",
-      "trending": true,
-      "trendRank": 8
-    },
-    {
-      "title": "Ingin Terus Buang Air Kecil tapi Sedikit dan Sakit? Waspadai Anyang-anyangan",
-      "url": "https://health.kompas.com/read/26L23101500868/ingin-terus-buang-air-kecil-tapi-sedikit-dan-sakit-waspadai-anyang-anyangan?source=wp_terkini",
-      "image": "https://asset.kompas.com/crops/sVHBWYSdbTusYdgS18Fbe-9OWMo=/0x0:1402x935/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/07/28/6a6841960d96c.png",
-      "summary": "Sering ingin buang air kecil tapi sedikit dan nyeri? Simak penyebab, bahaya, dan cara mengatasi anyang-anyangan kata dokter.",
-      "publishedAt": "Wed, 23 Dec 2026 03:15:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b",
-      "trending": true,
-      "trendRank": 2
+      "color": "#e67e22"
     },
     {
       "title": "Dokter Diego Maradona Divonis 10 Tahun Penjara terkait Kematian Sang Legenda",
@@ -119,15 +130,13 @@
       "color": "#e63a2e"
     },
     {
-      "title": "Tak Hanya Cek Penglihatan, Pemeriksaan Mata Bisa Ungkap Tanda Diabetes dan Hipertensi",
-      "url": "https://health.kompas.com/read/26L23082500268/tak-hanya-cek-penglihatan-pemeriksaan-mata-bisa-ungkap-tanda-diabetes-dan?source=wp_terkini",
-      "image": "https://asset.kompas.com/crops/V2L47iQF7SFknWAGLOaFmPS-i8Y=/6x0:1458x968/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/07/22/6a6034eadee5c.jpg",
-      "summary": "Pemeriksaan mata menyeluruh dapat membantu menemukan tanda diabetes hingga hipertensi melalui perubahan pada pembuluh darah retina.\n",
-      "publishedAt": "Wed, 23 Dec 2026 01:25:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b",
-      "trending": true,
-      "trendRank": 7
+      "title": "Dokter Tirta Boyong Anak-Anaknya Liburan ke Jepang karena Nilai Rapor Bagus",
+      "url": "https://www.liputan6.com/showbiz/read/8358960/dokter-tirta-boyong-anak-anaknya-liburan-ke-jepang-karena-nilai-rapor-bagus",
+      "image": "https://cdn0-production-images-kly.akamaized.net/6MdzPueF1_zXltaY-cXzQCWym7w=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9425084/original/071655200_1797993776-KLdr.tirta_1797945918_4057758640701704491_181380634.jpg",
+      "summary": "Dokter Tirta memberi hadiah berupa jalan-jalan ke Jepang untuk kedua anaknya. Intip potret-potretnya di sini.",
+      "publishedAt": "Wed, 23 Dec 2026 02:42:56 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
     },
     {
       "title": "Viral Hasil MRI Pasien RSHS Diduga Tertukar, Kemenkes Angkat Bicara",
@@ -136,20 +145,16 @@
       "summary": "Kasus tertukarnya hasil pemeriksaan MRI pasien di Rumah Sakit Hasan Sadikin (RSHS) Bandung menjadi sorotan di media sosial. Ini kata Kemenkes RI.",
       "publishedAt": "Wed, 23 Dec 2026 01:03:18 GMT",
       "source": "Detik Health",
-      "color": "#e63a2e",
-      "trending": true,
-      "trendRank": 1
+      "color": "#e63a2e"
     },
     {
-      "title": "Bukan Hanya Menstruasi, Kenali Tanda Awal Pubertas pada Anak Perempuan",
-      "url": "https://www.tribunnews.com/kesehatan/7928334/bukan-hanya-menstruasi-kenali-tanda-awal-pubertas-pada-anak-perempuan",
-      "image": "https://asset.tribunnews.com/4lIJyYRmGTXhKTYQlvvP8CpqI5I=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/ibu-dan-anak-perempuan-bermain-salju.jpg",
-      "summary": "Orang tua perlu memperhatikan perubahan tubuh anak, seperti rambut dan bentuk tubuh, untuk deteksi dini pubertas anak perempuan.",
-      "publishedAt": "Tue, 22 Dec 2026 23:49:01 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400",
-      "trending": true,
-      "trendRank": 9
+      "title": "Bukan Cuma Bikin Lapar, Skip Sarapan Juga Bisa Picu Lonjakan Gula Darah",
+      "url": "https://health.detik.com/berita-detikhealth/d-8809782/bukan-cuma-bikin-lapar-skip-sarapan-juga-bisa-picu-lonjakan-gula-darah",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2025/07/09/ilustrasi-sarapan-1752067522841_169.jpeg?w=360&amp;q=90",
+      "summary": "Melewatkan sarapan dapat berdampak buruk pada kadar gula darah, meningkatkan rasa lapar, dan risiko hipoglikemia. Ahli gizi merekomendasikan sarapan sehat.",
+      "publishedAt": "Tue, 22 Dec 2026 23:05:39 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
     },
     {
       "title": "Timbangan Mandek Tapi Celana Longgar? Ini Batas Lingkar Perut Aman Buat Pria dan Wanita",
@@ -159,33 +164,6 @@
       "publishedAt": "Tue, 22 Dec 2026 22:05:23 GMT",
       "source": "Detik Health",
       "color": "#e63a2e"
-    },
-    {
-      "title": "Sudah Berjemur, Mengapa Tubuh Masih Bisa Kekurangan Vitamin D?",
-      "url": "https://health.kompas.com/read/26L22233000468/sudah-berjemur-mengapa-tubuh-masih-bisa-kekurangan-vitamin-d-?source=personalisasi",
-      "image": "https://asset.kompas.com/crops/4To9tejbzYer7R4eMf88rNBTKos=/444x400:5612x3845/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2025/05/13/6822de927f996.jpg",
-      "summary": "Berjemur memang membantu tubuh menghasilkan vitamin D, tetapi ada proses lain agar vitamin tersebut bisa digunakan oleh tubuh. ",
-      "publishedAt": "Tue, 22 Dec 2026 16:30:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
-    },
-    {
-      "title": "Musim Hujan dan Banjir, Simak Tips Merawat Kaki agar Bebas Infeksi",
-      "url": "https://health.kompas.com/read/26L22230026968/musim-hujan-dan-banjir-simak-tips-merawat-kaki-agar-bebas-infeksi",
-      "image": "https://asset.kompas.com/crops/qcog9ahJqDG0aKZzuVJJKsvWfnQ=/146x158:1426x1011/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/02/18/69959f0b28afc.jpg",
-      "summary": "Genangan banjir dan sepatu lembap memicu jamur hingga infeksi bakteri. Berikut cara merawat kaki saat musim hujan.",
-      "publishedAt": "Tue, 22 Dec 2026 16:00:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
-    },
-    {
-      "title": "Psikolog: Keluarga Tak Perlu Ibu dan Istri Sempurna, Cukup Bahagia - Halaman 2",
-      "url": "https://jateng.tribunnews.com/kesehatan/1276533/psikolog-keluarga-tak-perlu-ibu-dan-istri-sempurna-cukup-bahagia?page=2",
-      "image": "https://asset.tribunnews.com/mQoqxLbB5MuLdJfkul0QKM52BEE=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jateng/foto/bank/originals/20261222_oktariana.jpg",
-      "summary": "Seorang anak, suami dan keluarga sedianya tidak memerlukan ibu maupun istri sempurna, tetapi sosok yang bahagia dan selalu ada. - Halaman 2",
-      "publishedAt": "Tue, 22 Dec 2026 10:33:44 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
     },
     {
       "title": "Menghargai Ibu Berarti Peduli Kesehatan Mentalnya",
@@ -224,15 +202,6 @@
       "color": "#e63a2e"
     },
     {
-      "title": "Sering Merasa Gemuk, Jelek, atau Kurang Menarik? Bisa Jadi Mengalami Gangguan Citra Tubuh - Halaman 3",
-      "url": "https://m.tribunnews.com/kesehatan/7928018/sering-merasa-gemuk-jelek-atau-kurang-menarik-bisa-jadi-mengalami-gangguan-citra-tubuh?page=3",
-      "image": "https://asset.tribunnews.com/3nML2A9gZ5ihRZ5Rf3kYMWXqPJs=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/electric-jakarta-marathon-2019-di-stadion-utama-gelora-bung-karno.jpg",
-      "summary": "Mengenal citra tubuh penting agar seseorang dapat mengenali penilaian negatif terhadap dirinya dan membangun kepercayaan diri yang lebih sehat. - Halaman 3",
-      "publishedAt": "Tue, 22 Dec 2026 06:31:00 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
-    },
-    {
       "title": "PPDS Hospital-Based, Upaya Kemenkes Meratakan Dokter Spesialis hingga Daerah",
       "url": "https://kesehatan.liputan6.com/info-sehat/read/8358365/ppds-hospital-based-upaya-kemenkes-meratakan-dokter-spesialis-hingga-daerah",
       "image": "https://cdn1-production-images-kly.akamaized.net/dxj2kcrxbLkTmTwrXq4ySsOeHQY=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9424319/original/084634300_1797917735-WhatsApp_Image_2026-12-22_at_12.01.04__1_.jpeg",
@@ -240,17 +209,6 @@
       "publishedAt": "Tue, 22 Dec 2026 05:35:18 GMT",
       "source": "Liputan6.com",
       "color": "#e67e22"
-    },
-    {
-      "title": "Tak Cukup Seremonial, Hari Ibu Jadi Momentum Upaya Bendung Risiko HIV dan IMS dari Rumah",
-      "url": "https://www.tribunnews.com/kesehatan/7927990/tak-cukup-seremonial-hari-ibu-jadi-momentum-upaya-bendung-risiko-hiv-dan-ims-dari-rumah",
-      "image": "https://asset.tribunnews.com/p8b_5H--j57TqIwCEq_nIxSD8XI=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/Diana-Widyasari-GIF-2fs.jpg",
-      "summary": "Gerakan Indonesia berFitrah dorong orang tua perketat pendampingan anak jelang Hari Ibu 2026 demi",
-      "publishedAt": "Tue, 22 Dec 2026 05:15:00 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400",
-      "trending": true,
-      "trendRank": 4
     },
     {
       "title": "Cara Unik Pemain Liverpool Jaga Kewarasan di Medsos, Sat-set Blokir Haters",
@@ -262,15 +220,24 @@
       "color": "#e63a2e"
     },
     {
+      "title": "Kemenkes: Medical City Jadi Langkah Integrasi Layanan dan Riset Kesehatan",
+      "url": "https://kesehatan.liputan6.com/info-sehat/read/8358300/kemenkes-medical-city-jadi-langkah-integrasi-layanan-dan-riset-kesehatan",
+      "image": "https://cdn1-production-images-kly.akamaized.net/2hA_DNyjqoYwd5w2JxGQURkILo0=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9424231/original/066241500_1797913004-WhatsApp_Image_2026-12-22_at_11.08.21.jpeg",
+      "summary": "Kemenkes menilai Medical City dapat mengintegrasikan layanan kesehatan, pendidikan, riset, dan teknologi.",
+      "publishedAt": "Tue, 22 Dec 2026 04:16:38 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
+    },
+    {
       "title": "Mengurangi Konsumsi Gula Sejak Usia Dini, Turunkan Risiko Kanker",
-      "url": "https://www.tempo.co/internasional/dw/mengurangi-konsumsi-gula-sejak-usia-dini-turunkan-risiko-kanker-12770",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTTFhM05NV2VIcE1xaDFmZmhHRm9kTDZOWjZIV2FULVhCQjR1b080b1Q1U185RkpteDZROU5OZE1IYjhPaEZOcW13UWtoSXhodkVOSWNiNF9WRVRpNGZ3Y1QyRFNBZ216VnpEdzhxTTQ4QWk3T1NtaWFKV0RtRmt4VkpQbGNONFg0ZkR1S1FyTS1iNmhGSi14SWRKeHZfVjVRZXFqTTBIcmtSdk0?oc=5",
       "image": null,
       "summary": "Mengurangi Konsumsi Gula Sejak Usia Dini, Turunkan Risiko Kanker Tempo.co",
       "publishedAt": "Tue, 22 Dec 2026 03:22:00 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50",
       "trending": true,
-      "trendRank": 5
+      "trendRank": 6
     },
     {
       "title": "BPOM Beberkan Tips Aman Memilih Parsel Natal, Waspadai Produk Kedaluwarsa",
@@ -282,49 +249,58 @@
       "color": "#e63a2e"
     },
     {
-      "title": "Tentang Etomidate, Obat Bius dalam Vape yang Seret Jonathan Frizzy ke Penjara - Halaman 4",
-      "url": "https://m.tribunnews.com/kesehatan/7927839/tentang-etomidate-obat-bius-dalam-vape-yang-seret-jonathan-frizzy-ke-penjara?page=4",
-      "image": "https://asset.tribunnews.com/5F8OwFi8p-d916vDHtMdvyBlGA0=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/penangkapan-tersangka-barang-bukti-catridge-vape-isi-cairan-obat-bius-Etomidate.jpg",
-      "summary": "Jonathan Frizzy alias Ijonk kembali ditangkap polisi karena kasus dugaan penyalahgunaan etomidate pada Desember 2026. Zat apa itu? - Halaman 4",
-      "publishedAt": "Mon, 21 Dec 2026 23:26:51 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
+      "title": "BPJS Kesehatan Pastikan Peserta JKN Bisa Berobat di Luar Domisili Saat Libur Nataru",
+      "url": "https://health.detik.com/berita-detikhealth/d-8808511/bpjs-kesehatan-pastikan-peserta-jkn-bisa-berobat-di-luar-domisili-saat-libur-nataru",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2018/06/08/d57e8094-e6d7-4a10-bffb-789d2e8741cc_169.jpeg?w=360&amp;q=90",
+      "summary": "BPJS Kesehatan memastikan Peserta JKN tetap bisa mengakses layanan kesehatan di luar kota selama libur Nataru sesuai ketentuan yang berlaku.",
+      "publishedAt": "Tue, 22 Dec 2026 02:05:33 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
     },
     {
-      "title": "Kenali AMD, Gangguan Retina yang Berkaitan dengan Pertambahan Usia",
-      "url": "https://health.kompas.com/read/26L21193810168/kenali-amd-gangguan-retina-yang-berkaitan-dengan-pertambahan-usia?source=personalisasi",
-      "image": "https://asset.kompas.com/crops/l6rlKq1Mlq5ZhGTezj8nriBjIyM=/0x89:1200x689/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/12/20/6b2793243bb97.jpg",
-      "summary": "AMD merupakan gangguan retina yang berkaitan dengan pertambahan usia dan dapat mengancam penglihatan.",
-      "publishedAt": "Mon, 21 Dec 2026 12:38:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
+      "title": "Foto: Penampakan Pangan Tak Sesuai Ketentuan Sitaan BPOM Jelang Nataru",
+      "url": "https://health.detik.com/fotohealth/d-8808185/foto-penampakan-pangan-tak-sesuai-ketentuan-sitaan-bpom-jelang-nataru",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/penampakan-pangan-tak-sesuai-ketentuan-sitaan-bpom-jelang-nataru-1797858271933_169.jpeg?w=360&amp;q=90",
+      "summary": "BPOM RI menyita 274.332 produk pangan tidak memenuhi ketentuan (TMK) selama intensifikasi pengawasan menjelang Natal 2026-Tahun Baru 2027. Begini penampakannya.",
+      "publishedAt": "Tue, 22 Dec 2026 01:05:10 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
     },
     {
-      "title": "Krisis Iklim Meningkatkan Angka Diare",
-      "url": "https://health.kompas.com/read/26L21154500168/krisis-iklim-meningkatkan-angka-diare?source=terkini_artikel",
-      "image": "https://asset.kompas.com/crops/mBQ5rxt4NasvPMC-Sbgw3iyK_DI=/56x0:536x320/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2023/02/06/63e0f1de336fe.jpeg",
-      "summary": "Lebih dari empat juta kasus diare akut pada 2026 tidak hanya cermin perilaku hidup bersih yang belum baik. Pemerintah harus gerak cepat. Opini oleh Wahyu Eka",
-      "publishedAt": "Mon, 21 Dec 2026 08:45:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
+      "title": "Toilet Sekolah Perlu Ramah Disabilitas, Dukung Kesehatan dan Kemandirian",
+      "url": "https://www.liputan6.com/disabilitas/read/8358062/toilet-sekolah-perlu-ramah-disabilitas-dukung-kesehatan-dan-kemandirian",
+      "image": "https://cdn1-production-images-kly.akamaized.net/ylw9fBqluhh4JsYGZvCZUEtE9i8=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/3155177/original/003087200_1592382009-Tim_Mossholder.jpg",
+      "summary": "Cahyati, murid tunadaksa di sebuah SLB yang sempat mengalami kesulitan buang air kecil karena kondisi toilet yang tidak mendukung kondisinya.",
+      "publishedAt": "Mon, 21 Dec 2026 23:06:42 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
     },
     {
-      "title": "Korea Akan Legalkan Telemedisin, Pasien Bisa Konsultasi dengan Dokter dari Rumah",
-      "url": "https://www.tribunnews.com/kesehatan/7927533/korea-akan-legalkan-telemedisin-pasien-bisa-konsultasi-dengan-dokter-dari-rumah",
-      "image": "https://asset.tribunnews.com/zmi3siBJ02lRgU6cli6oTs1TXIg=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/Telemedisin-Korea.jpg",
-      "summary": "Pemerintah Korsel akan melegalkan layanan kesehatan jarak jauh (telemedisin) yang memungkinkan pasien berkonsultasi dengan dokter dari rumah.",
-      "publishedAt": "Mon, 21 Dec 2026 06:52:25 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
+      "title": "BPOM Temukan Pedagang Cuci Gudang Nataru, Jual Parcel Hampir Kedaluwarsa",
+      "url": "https://health.detik.com/berita-detikhealth/d-8808013/bpom-temukan-pedagang-cuci-gudang-nataru-jual-parcel-hampir-kedaluwarsa",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/produk-pangan-sitaan-bpom-1797840125562_169.jpeg?w=360&amp;q=90",
+      "summary": "BPOM RI masih menemukan parsel dengan produk hampir kedaluwarsa menjelang Nataru 2026. Kepala BPOM ingatkan dampak kesehatan dan reputasi pelaku usaha.",
+      "publishedAt": "Mon, 21 Dec 2026 13:01:00 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
     },
     {
-      "title": "Lutut Sakit Saat Bangkit dari Kursi, Bisa Jadi Gejala Awal Pengapuran - Halaman 2",
-      "url": "https://m.tribunnews.com/kesehatan/7927349/lutut-sakit-saat-bangkit-dari-kursi-bisa-jadi-gejala-awal-pengapuran?page=2",
-      "image": "https://asset.tribunnews.com/S6UmHlww1JC04GqiVsmnDsJxmyQ=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/lutut-bunyi.jpg",
-      "summary": "Lutut sakit saat bangkit dari kursi? Kenali gejala awal pengapuran sendi dan dampaknya bagi aktivitas harian Anda. - Halaman 2",
-      "publishedAt": "Sun, 20 Dec 2026 15:56:12 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
+      "title": "Heboh Kematian Akibat MERS di China, Seberapa Besar Risikonya ke RI?",
+      "url": "https://health.detik.com/berita-detikhealth/d-8808006/heboh-kematian-akibat-mers-di-china-seberapa-besar-risikonya-ke-ri",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/19/810874280-1797652199903_169.jpeg?w=360&amp;q=90",
+      "summary": "Kasus MERS di Xinjiang, China, memicu kewaspadaan. Meski risiko masuk ke Indonesia dinilai rendah, kesiapsiagaan kesehatan tetap penting.",
+      "publishedAt": "Mon, 21 Dec 2026 11:31:39 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
+      "title": "Menyoal KB Vasektomi, Dijalani Komika Uus untuk Kado Istri",
+      "url": "https://health.detik.com/berita-detikhealth/d-8807815/menyoal-kb-vasektomi-dijalani-komika-uus-untuk-kado-istri",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/20/uus-1797737369834_169.jpeg?w=360&amp;q=90",
+      "summary": "Komika Uus memberikan kado vasektomi untuk ulang tahun istrinya, Kartika Wijaksana. Hal ini agar istrinya tidak lagi terganggu secara fisik akibat KB.",
+      "publishedAt": "Mon, 21 Dec 2026 10:11:36 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
     },
     {
       "title": "Ternyata Tramadol Picu Masalah Gula Darah",
@@ -333,15 +309,22 @@
       "summary": "Ternyata Tramadol Picu Masalah Gula Darah Tempo.co",
       "publishedAt": "Sun, 20 Dec 2026 08:00:00 GMT",
       "source": "Tempo.co",
-      "color": "#2c3e50",
-      "trending": true,
-      "trendRank": 10
+      "color": "#2c3e50"
     },
     {
       "title": "Ubi Jalar dan Beras Hitam Bisa Jadi Sereal Instan Sehat",
       "url": "https://www.tempo.co/arsip/ubi-jalar-dan-beras-hitam-bisa-jadi-sereal-instan-sehat-nbsp--1346995",
       "image": null,
       "summary": "Ubi Jalar dan Beras Hitam Bisa Jadi Sereal Instan Sehat Tempo.co",
+      "publishedAt": "Sun, 20 Dec 2026 08:00:00 GMT",
+      "source": "Tempo.co",
+      "color": "#2c3e50"
+    },
+    {
+      "title": "Menteri Susi Dukung Harga Rokok Naik, Ini Alasannya",
+      "url": "https://www.tempo.co/ekonomi/menteri-susi-dukung-harga-rokok-naik-ini-alasannya-nbsp--1339327",
+      "image": null,
+      "summary": "Menteri Susi Dukung Harga Rokok Naik, Ini Alasannya Tempo.co",
       "publishedAt": "Sun, 20 Dec 2026 08:00:00 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50"
@@ -363,6 +346,15 @@
       "publishedAt": "Sat, 19 Dec 2026 02:30:00 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50"
+    },
+    {
+      "title": "Jangan Diabaikan, 5 Rutinitas Pagi Ini Bisa Jaga Ginjal Tetap Sehat",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTXZwZC1xanV3OHZMcmhhandHaTJQWlFVRWc2ajNpOTRCYzVDWlpLNnVMakg1M1U4NlFtOHQyM2xES3IxX2hseVdjNDNtbHpXR0FWemNvVTdQb0FPMUVSWjZWWkFxUF85bGxNMEFoekQ2a081OGcyU0dDalNRdk9pZXlieXJUSldEdkVvUnhQMm9QaUhQQWxibVltNS0tbnBwM2p0TmFSekltdTZLRnc0SVJBZHBDUXFIaV94StIBwgFBVV95cUxPUll4M0xZVXBwMzVKZTBpcElPdTFSZms1cEtBWnNIQmtQUmF0aVJVd2RPTnJ6d1ZHdHJndnJmall1UmhyamVKdzZqc2hkbEFqYWNKTVVHYktUQV9MTlFmLWY0MWx4c2NpdUJqb3BQSFo2TDFxUHlCSlE0TE5LUExTcVo0LTZKc0JDenZPbjREVTZuNjcwS2RDVEJtVHVwY1R2ZWlxcGhqZVQ0Y3ZfbVIwbUpIa2lCSU9YQ0R0SUxsak1wZw?oc=5",
+      "image": null,
+      "summary": "Jangan Diabaikan, 5 Rutinitas Pagi Ini Bisa Jaga Ginjal Tetap Sehat detikHealth",
+      "publishedAt": "Fri, 18 Dec 2026 23:04:52 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
     },
     {
       "title": "Shamonda: Virus Ternak Sapi Kini Terdeteksi Menginfeksi Manusia",
