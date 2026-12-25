@@ -1,7 +1,27 @@
 {
-  "crawledAt": "2026-12-25T04:51:11.196Z",
+  "crawledAt": "2026-12-25T11:23:09.797Z",
   "count": 40,
   "articles": [
+    {
+      "title": "Terlalu Minder dengan Bentuk Tubuh? Waspadai Dampaknya bagi Mental dan Prestasi",
+      "url": "https://www.tribunnews.com/kesehatan/7929285/terlalu-minder-dengan-bentuk-tubuh-waspadai-dampaknya-bagi-mental-dan-prestasi",
+      "image": "https://asset.tribunnews.com/IxtkdLLrgR0UIHW2h0RmuWQaM4s=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/Yoga-Dalam-Air-di-Hari-Kesehatan-Nasional_20251117_164215.jpg",
+      "summary": "Gangguan citra tubuh perlu diperhatikan karena berpotensi memengaruhi kesehatan mental, kemampuan berkomunikasi hingga prestasi belajar seseorang.",
+      "publishedAt": "Fri, 25 Dec 2026 03:46:00 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
+    },
+    {
+      "title": "Tantangan Hitung Kalori di Era AI: Kemudahan Vs Akurasi",
+      "url": "https://health.detik.com/diet/d-8813003/tantangan-hitung-kalori-di-era-ai-kemudahan-vs-akurasi",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/25/2262895399-1798154948176_169.jpeg?w=360&amp;q=90",
+      "summary": "Menghitung kalori makanan kini semakin praktis. Jika sebelumnya pengguna perlu mencari satu per satu jenis makanan di aplikasi, kini dibantu AI. Mudah banget!",
+      "publishedAt": "Fri, 25 Dec 2026 02:05:07 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e",
+      "trending": true,
+      "trendRank": 1
+    },
     {
       "title": "Perpres Terbaru: Peserta BPJS Tetap Terlindungi 30 Hari Setelah PBI Dinonaktifkan",
       "url": "https://health.detik.com/berita-detikhealth/d-8813034/perpres-terbaru-peserta-bpjs-tetap-terlindungi-30-hari-setelah-pbi-dinonaktifkan",
@@ -11,7 +31,16 @@
       "source": "Detik Health",
       "color": "#e63a2e",
       "trending": true,
-      "trendRank": 1
+      "trendRank": 6
+    },
+    {
+      "title": "Evolusi Tren Diet Hitung Kalori, Catat Manual hingga Dibantu AI",
+      "url": "https://health.detik.com/diet/d-8812996/evolusi-tren-diet-hitung-kalori-catat-manual-hingga-dibantu-ai",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/25/671152634-1798155981721_169.jpeg?w=360&amp;q=90",
+      "summary": "Kebiasaan menghitung kalori semakin populer seiring meningkatnya kesadaran menjaga berat badan dan mengatur pola makan. Metodenya berkembang dari masa ke masa.",
+      "publishedAt": "Fri, 25 Dec 2026 00:08:38 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
     },
     {
       "title": "Mengenal Tamiflu, Obat Antivirus Flu yang Bisa Diberikan kepada Anak",
@@ -42,7 +71,7 @@
       "source": "Tribunnews.com",
       "color": "#d35400",
       "trending": true,
-      "trendRank": 9
+      "trendRank": 4
     },
     {
       "title": "Fogging Saja Tak Cukup, Pencegahan DBD Kini Sasar Lingkungan Warga - Halaman 2",
@@ -73,7 +102,7 @@
       "source": "Tribunnews.com",
       "color": "#d35400",
       "trending": true,
-      "trendRank": 4
+      "trendRank": 9
     },
     {
       "title": "Sering Berkedip yang Sulit Dikendalikan, Bisa Jadi Gejala Tic Disorder",
@@ -91,7 +120,9 @@
       "summary": "Pasar Afrika mulai dibidik produsen alat kesehatan Indonesia. Nigeria menjadi negara tujuan ekspor ketiga produk Stardec DecaPlast.",
       "publishedAt": "Thu, 24 Dec 2026 02:06:09 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22"
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 8
     },
     {
       "title": "Bagaimana Jam Kerja Berlebih Dapat Mengganggu Kesehatan",
@@ -171,14 +202,12 @@
     },
     {
       "title": "Perpres JKN Terbaru Berlaku, Iuran BPJS Kesehatan Dipastikan Tidak Naik",
-      "url": "https://kesehatan.liputan6.com/info-sehat/read/8359365/perpres-jkn-terbaru-berlaku-iuran-bpjs-kesehatan-dipastikan-tidak-naik",
-      "image": "https://cdn0-production-images-kly.akamaized.net/0o_ku_JdSD5R5wLUnAY0EBhyseg=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/3167349/original/049156100_1593592165-20200701-Iuran-BPJS-Kesehatan-Resmi-Naik--ANGGA-4.jpg",
-      "summary": "Perpres JKN terbaru berlaku sejak Desember 2026. Iuran BPJS Kesehatan dipastikan tidak naik.",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYlhvYndnSV8xVFFEOVJLSUZBZEFnVWN3LWxTenFEa0h6WjdGVUpxbzJrM2ZtMnk3V284cHV0Q2c3djRnZE5qS05IcWI5b005elp3SUQyTlFhNHBqbDhLY284ZjUwcHIwRjNZNUlTTFJqLV9pM21PM1RzR3ozLXNWdVBia3FVd2tfdl9scTdVSVY2SFVtSHpfTENCVnNTRUtzamJMSC1ZZkRUQm9USzR0WlRMMlBaeVByQzBQSWtDc1U1dnfSAbMBQVVfeXFMTzBLa0VZaGViU1JrZ0x3a3JrWEtnX3NpX3Z6Vkg5WDBlT19ZX3BPek5sWVluMGlzQlJ0d3l6d2YtR2Y5VkZ3Z2IyZ0x0NnlYWHpnRWhtcFNuOTdUd21ZNTlocmpqRkxaZUVaWjNob19vYmpaVTlfYlg5QUgzcURtTUZvb21iOVQxa3MzdktIZWw5YjdnLTBvaWs1NmllNFlhUjRQN0x5TUF1UjRDS3MtZHFCbm8?oc=5",
+      "image": null,
+      "summary": "Perpres JKN Terbaru Berlaku, Iuran BPJS Kesehatan Dipastikan Tidak Naik Liputan6.com",
       "publishedAt": "Wed, 23 Dec 2026 11:00:00 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22",
-      "trending": true,
-      "trendRank": 8
+      "color": "#e67e22"
     },
     {
       "title": "Jangan Panik! Ini Langkah Pertolongan Pertama saat Rekan Pendakian Mengalami Hipotermia - Halaman 4",
@@ -232,9 +261,7 @@
       "summary": "Dokter pribadi Diego Maradona, Leopoldo Luque, dijatuhi hukuman 10 tahun penjara atas keterlibatannya dalam kematian legenda sepakbola Argentina tersebut.",
       "publishedAt": "Wed, 23 Dec 2026 03:03:24 GMT",
       "source": "Detik Health",
-      "color": "#e63a2e",
-      "trending": true,
-      "trendRank": 6
+      "color": "#e63a2e"
     },
     {
       "title": "Tak Hanya Cek Penglihatan, Pemeriksaan Mata Bisa Ungkap Tanda Diabetes dan Hipertensi",
@@ -282,15 +309,6 @@
       "color": "#e63a2e"
     },
     {
-      "title": "Sering Merasa Gemuk, Jelek, atau Kurang Menarik? Bisa Jadi Mengalami Gangguan Citra Tubuh - Halaman 3",
-      "url": "https://m.tribunnews.com/kesehatan/7928018/sering-merasa-gemuk-jelek-atau-kurang-menarik-bisa-jadi-mengalami-gangguan-citra-tubuh?page=3",
-      "image": "https://asset.tribunnews.com/3nML2A9gZ5ihRZ5Rf3kYMWXqPJs=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/electric-jakarta-marathon-2019-di-stadion-utama-gelora-bung-karno.jpg",
-      "summary": "Mengenal citra tubuh penting agar seseorang dapat mengenali penilaian negatif terhadap dirinya dan membangun kepercayaan diri yang lebih sehat. - Halaman 3",
-      "publishedAt": "Tue, 22 Dec 2026 06:31:00 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
-    },
-    {
       "title": "Tak Cukup Seremonial, Hari Ibu Jadi Momentum Upaya Bendung Risiko HIV dan IMS dari Rumah",
       "url": "https://www.tribunnews.com/kesehatan/7927990/tak-cukup-seremonial-hari-ibu-jadi-momentum-upaya-bendung-risiko-hiv-dan-ims-dari-rumah",
       "image": "https://asset.tribunnews.com/p8b_5H--j57TqIwCEq_nIxSD8XI=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/Diana-Widyasari-GIF-2fs.jpg",
@@ -320,26 +338,8 @@
       "color": "#e63a2e"
     },
     {
-      "title": "BPJS Kesehatan Pastikan Peserta JKN Bisa Berobat di Luar Domisili Saat Libur Nataru",
-      "url": "https://health.detik.com/berita-detikhealth/d-8808511/bpjs-kesehatan-pastikan-peserta-jkn-bisa-berobat-di-luar-domisili-saat-libur-nataru",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2018/06/08/d57e8094-e6d7-4a10-bffb-789d2e8741cc_169.jpeg?w=360&amp;q=90",
-      "summary": "BPJS Kesehatan memastikan Peserta JKN tetap bisa mengakses layanan kesehatan di luar kota selama libur Nataru sesuai ketentuan yang berlaku.",
-      "publishedAt": "Tue, 22 Dec 2026 02:05:33 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
-      "title": "Foto: Penampakan Pangan Tak Sesuai Ketentuan Sitaan BPOM Jelang Nataru",
-      "url": "https://health.detik.com/fotohealth/d-8808185/foto-penampakan-pangan-tak-sesuai-ketentuan-sitaan-bpom-jelang-nataru",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/penampakan-pangan-tak-sesuai-ketentuan-sitaan-bpom-jelang-nataru-1797858271933_169.jpeg?w=360&amp;q=90",
-      "summary": "BPOM RI menyita 274.332 produk pangan tidak memenuhi ketentuan (TMK) selama intensifikasi pengawasan menjelang Natal 2026-Tahun Baru 2027. Begini penampakannya.",
-      "publishedAt": "Tue, 22 Dec 2026 01:05:10 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
       "title": "Ternyata Tramadol Picu Masalah Gula Darah",
-      "url": "https://www.tempo.co/arsip/ternyata-tramadol-picu-masalah-gula-darah-1482849",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb3dyZVpDQUc2eVNkQk1pamZSeXUyTXppZ2MyOU1wSjRSTjFuOW5UNlNocFd3Vl9oeUFKTHVaSXpVVHRvc0p6OWN2TTBzNmRpTFcxSVhzbEJ2c0tBNk00WFN3eXJOVF9jSGZlREZtclNXSlpKMGQ4dHhOeUdTX29wd253?oc=5",
       "image": null,
       "summary": "Ternyata Tramadol Picu Masalah Gula Darah Tempo.co",
       "publishedAt": "Sun, 20 Dec 2026 08:00:00 GMT",
