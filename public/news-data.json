@@ -1,7 +1,40 @@
 {
-  "crawledAt": "2026-12-25T11:23:09.797Z",
+  "crawledAt": "2026-12-25T15:34:08.371Z",
   "count": 40,
   "articles": [
+    {
+      "title": "Studi Ungkap Otak Perempuan Lebih Tangguh Hadapi Kerusakan Awal Alzheimer",
+      "url": "https://health.kompas.com/read/26L25214100268/studi-ungkap-otak-perempuan-lebih-tangguh-hadapi-kerusakan-awal-alzheimer",
+      "image": "https://asset.kompas.com/crops/N2YnEhhNnvp5mDfLR0blOiRRahE=/0x0:5184x3456/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/08/05/6a734e3edc022.jpg",
+      "summary": "Studi mengungkap, otak perempuan lebih tangguh menghadapi kerusakan akibat Alzheimer. Ironisnya, ini justru menyamarkan risiko Alzheimer sejak dini.",
+      "publishedAt": "Fri, 25 Dec 2026 14:41:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b",
+      "trending": true,
+      "trendRank": 7
+    },
+    {
+      "title": "Kaki Bengkak Saat Perjalanan Jauh, Waspada Bahaya Trombosis Vena Dalam",
+      "url": "https://health.kompas.com/read/26L25205500568/kaki-bengkak-saat-perjalanan-jauh-waspada-bahaya-trombosis-vena-dalam",
+      "image": "https://asset.kompas.com/crops/dw2QNy1qwGq4s1QbQiCYHBPYQl8=/0x125:1500x1125/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/12/24/6b2cc38f0a4e8.jpg",
+      "summary": "Kaki bengkak sebelah saat perjalanan jauh? Waspadai Trombosis Vena Dalam dan bahaya emboli paru. Ini penjelasan dokter selengkapnya.",
+      "publishedAt": "Fri, 25 Dec 2026 13:55:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b",
+      "trending": true,
+      "trendRank": 2
+    },
+    {
+      "title": "Diabetes hingga Hipertensi Bisa Tingkatkan Risiko Demensia Vaskular, Ini Penjelasan Dokter",
+      "url": "https://www.tribunnews.com/kesehatan/7929410/diabetes-hingga-hipertensi-bisa-tingkatkan-risiko-demensia-vaskular-ini-penjelasan-dokter",
+      "image": "https://asset.tribunnews.com/1UbBYf0tfEeDzqFzibliqEiyskM=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/demensia.jpg",
+      "summary": "Diabetes, hipertensi, dan kolesterol tinggi dapat meningkatkan risiko demensia vaskular akibat gangguan pembuluh darah yang memengaruhi fungsi otak.",
+      "publishedAt": "Fri, 25 Dec 2026 08:52:00 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400",
+      "trending": true,
+      "trendRank": 4
+    },
     {
       "title": "Terlalu Minder dengan Bentuk Tubuh? Waspadai Dampaknya bagi Mental dan Prestasi",
       "url": "https://www.tribunnews.com/kesehatan/7929285/terlalu-minder-dengan-bentuk-tubuh-waspadai-dampaknya-bagi-mental-dan-prestasi",
@@ -20,7 +53,7 @@
       "source": "Detik Health",
       "color": "#e63a2e",
       "trending": true,
-      "trendRank": 1
+      "trendRank": 6
     },
     {
       "title": "Perpres Terbaru: Peserta BPJS Tetap Terlindungi 30 Hari Setelah PBI Dinonaktifkan",
@@ -31,7 +64,7 @@
       "source": "Detik Health",
       "color": "#e63a2e",
       "trending": true,
-      "trendRank": 6
+      "trendRank": 1
     },
     {
       "title": "Evolusi Tren Diet Hitung Kalori, Catat Manual hingga Dibantu AI",
@@ -58,9 +91,7 @@
       "summary": "Tiga warga Batam disebut mengajukan euthanasia. Apa itu, dan bagaimana aturan hukumnya di Indonesia?",
       "publishedAt": "Thu, 24 Dec 2026 11:00:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b",
-      "trending": true,
-      "trendRank": 7
+      "color": "#c0392b"
     },
     {
       "title": "Faktor Keturunan Bisa Pengaruhi Risiko Demensia, Dokter Ungkap Hal yang Perlu Diperhatikan",
@@ -71,7 +102,7 @@
       "source": "Tribunnews.com",
       "color": "#d35400",
       "trending": true,
-      "trendRank": 4
+      "trendRank": 9
     },
     {
       "title": "Fogging Saja Tak Cukup, Pencegahan DBD Kini Sasar Lingkungan Warga - Halaman 2",
@@ -89,9 +120,16 @@
       "summary": "Etomidate merupakan obat bius yang disalahgunakan melalui vape. Kenali fungsi medis, bahaya bagi kesehatan, dan status hukumnya di Indonesia.",
       "publishedAt": "Thu, 24 Dec 2026 06:05:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b",
-      "trending": true,
-      "trendRank": 2
+      "color": "#c0392b"
+    },
+    {
+      "title": "Kata Dokter Gizi soal Tren 'Cut-Off' Sugar, Pemula Wajib Tahu",
+      "url": "https://health.detik.com/diet/d-8811642/kata-dokter-gizi-soal-tren-cut-off-sugar-pemula-wajib-tahu",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2025/09/05/ilustrasi-minuman-manis-detikhealth-1757059634429_169.jpeg?w=360&amp;q=90",
+      "summary": "Menjelang pergantian tahun, banyak orang mulai menyusun resolusi diet. Salah satu cara yang banyak dipilih adalah cut-off sugar atau menyetop gula 100 persen.",
+      "publishedAt": "Thu, 24 Dec 2026 04:09:15 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
     },
     {
       "title": "Sering Minder karena Bentuk Tubuh? Waspadai Tanda Gangguan Citra Tubuh",
@@ -100,9 +138,7 @@
       "summary": "Menurut psikolog salah satu tanda yang dapat dikenali dari gangguan citra tubuh adalah munculnya perasaan minder atau tidak percaya diri.",
       "publishedAt": "Thu, 24 Dec 2026 04:04:00 GMT",
       "source": "Tribunnews.com",
-      "color": "#d35400",
-      "trending": true,
-      "trendRank": 9
+      "color": "#d35400"
     },
     {
       "title": "Sering Berkedip yang Sulit Dikendalikan, Bisa Jadi Gejala Tic Disorder",
@@ -202,9 +238,9 @@
     },
     {
       "title": "Perpres JKN Terbaru Berlaku, Iuran BPJS Kesehatan Dipastikan Tidak Naik",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYlhvYndnSV8xVFFEOVJLSUZBZEFnVWN3LWxTenFEa0h6WjdGVUpxbzJrM2ZtMnk3V284cHV0Q2c3djRnZE5qS05IcWI5b005elp3SUQyTlFhNHBqbDhLY284ZjUwcHIwRjNZNUlTTFJqLV9pM21PM1RzR3ozLXNWdVBia3FVd2tfdl9scTdVSVY2SFVtSHpfTENCVnNTRUtzamJMSC1ZZkRUQm9USzR0WlRMMlBaeVByQzBQSWtDc1U1dnfSAbMBQVVfeXFMTzBLa0VZaGViU1JrZ0x3a3JrWEtnX3NpX3Z6Vkg5WDBlT19ZX3BPek5sWVluMGlzQlJ0d3l6d2YtR2Y5VkZ3Z2IyZ0x0NnlYWHpnRWhtcFNuOTdUd21ZNTlocmpqRkxaZUVaWjNob19vYmpaVTlfYlg5QUgzcURtTUZvb21iOVQxa3MzdktIZWw5YjdnLTBvaWs1NmllNFlhUjRQN0x5TUF1UjRDS3MtZHFCbm8?oc=5",
-      "image": null,
-      "summary": "Perpres JKN Terbaru Berlaku, Iuran BPJS Kesehatan Dipastikan Tidak Naik Liputan6.com",
+      "url": "https://kesehatan.liputan6.com/info-sehat/read/8359365/perpres-jkn-terbaru-berlaku-iuran-bpjs-kesehatan-dipastikan-tidak-naik",
+      "image": "https://cdn0-production-images-kly.akamaized.net/0o_ku_JdSD5R5wLUnAY0EBhyseg=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/3167349/original/049156100_1593592165-20200701-Iuran-BPJS-Kesehatan-Resmi-Naik--ANGGA-4.jpg",
+      "summary": "Perpres JKN terbaru berlaku sejak Desember 2026. Iuran BPJS Kesehatan dipastikan tidak naik.",
       "publishedAt": "Wed, 23 Dec 2026 11:00:00 GMT",
       "source": "Liputan6.com",
       "color": "#e67e22"
@@ -246,15 +282,6 @@
       "color": "#2c3e50"
     },
     {
-      "title": "Ingin Terus Buang Air Kecil tapi Sedikit dan Sakit? Waspadai Anyang-anyangan",
-      "url": "https://health.kompas.com/read/26L23101500868/ingin-terus-buang-air-kecil-tapi-sedikit-dan-sakit-waspadai-anyang-anyangan?source=wp_terkini",
-      "image": "https://asset.kompas.com/crops/sVHBWYSdbTusYdgS18Fbe-9OWMo=/0x0:1402x935/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/07/28/6a6841960d96c.png",
-      "summary": "Sering ingin buang air kecil tapi sedikit dan nyeri? Simak penyebab, bahaya, dan cara mengatasi anyang-anyangan kata dokter.",
-      "publishedAt": "Wed, 23 Dec 2026 03:15:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
-    },
-    {
       "title": "Dokter Diego Maradona Divonis 10 Tahun Penjara terkait Kematian Sang Legenda",
       "url": "https://health.detik.com/kebugaran/d-8810308/dokter-diego-maradona-divonis-10-tahun-penjara-terkait-kematian-sang-legenda",
       "image": "https://akcdn.detik.net.id/community/media/visual/2023/05/26/diego-maradona-ke-jakartadiego-maradona-ke-indonesiadiego-maradona_169.jpeg?w=360&amp;q=90",
@@ -262,15 +289,6 @@
       "publishedAt": "Wed, 23 Dec 2026 03:03:24 GMT",
       "source": "Detik Health",
       "color": "#e63a2e"
-    },
-    {
-      "title": "Tak Hanya Cek Penglihatan, Pemeriksaan Mata Bisa Ungkap Tanda Diabetes dan Hipertensi",
-      "url": "https://health.kompas.com/read/26L23082500268/tak-hanya-cek-penglihatan-pemeriksaan-mata-bisa-ungkap-tanda-diabetes-dan?source=wp_terkini",
-      "image": "https://asset.kompas.com/crops/V2L47iQF7SFknWAGLOaFmPS-i8Y=/6x0:1458x968/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/07/22/6a6034eadee5c.jpg",
-      "summary": "Pemeriksaan mata menyeluruh dapat membantu menemukan tanda diabetes hingga hipertensi melalui perubahan pada pembuluh darah retina.\n",
-      "publishedAt": "Wed, 23 Dec 2026 01:25:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
     },
     {
       "title": "Bukan Hanya Menstruasi, Kenali Tanda Awal Pubertas pada Anak Perempuan",
@@ -289,15 +307,6 @@
       "publishedAt": "Tue, 22 Dec 2026 23:05:39 GMT",
       "source": "Detik Health",
       "color": "#e63a2e"
-    },
-    {
-      "title": "Psikolog: Keluarga Tak Perlu Ibu dan Istri Sempurna, Cukup Bahagia - Halaman 2",
-      "url": "https://jateng.tribunnews.com/kesehatan/1276533/psikolog-keluarga-tak-perlu-ibu-dan-istri-sempurna-cukup-bahagia?page=2",
-      "image": "https://asset.tribunnews.com/mQoqxLbB5MuLdJfkul0QKM52BEE=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jateng/foto/bank/originals/20261222_oktariana.jpg",
-      "summary": "Seorang anak, suami dan keluarga sedianya tidak memerlukan ibu maupun istri sempurna, tetapi sosok yang bahagia dan selalu ada. - Halaman 2",
-      "publishedAt": "Tue, 22 Dec 2026 10:33:44 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
     },
     {
       "title": "Jonathan Frizzy Ditangkap Gegara Etomidate, Seberapa Bahayanya ke Tubuh?",
@@ -329,17 +338,8 @@
       "trendRank": 10
     },
     {
-      "title": "BPOM Beberkan Tips Aman Memilih Parsel Natal, Waspadai Produk Kedaluwarsa",
-      "url": "https://health.detik.com/berita-detikhealth/d-8808583/bpom-beberkan-tips-aman-memilih-parsel-natal-waspadai-produk-kedaluwarsa",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/produk-pangan-sitaan-bpom-1797840125562_169.jpeg?w=360&amp;q=90",
-      "summary": "BPOM menemukan parsel Natal berisi produk pangan yang hampir kedaluwarsa. Masyarakat diimbau memeriksa kondisi dan masa kedaluwarsa produk sebelum membeli.",
-      "publishedAt": "Tue, 22 Dec 2026 03:11:34 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
       "title": "Ternyata Tramadol Picu Masalah Gula Darah",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb3dyZVpDQUc2eVNkQk1pamZSeXUyTXppZ2MyOU1wSjRSTjFuOW5UNlNocFd3Vl9oeUFKTHVaSXpVVHRvc0p6OWN2TTBzNmRpTFcxSVhzbEJ2c0tBNk00WFN3eXJOVF9jSGZlREZtclNXSlpKMGQ4dHhOeUdTX29wd253?oc=5",
+      "url": "https://www.tempo.co/arsip/ternyata-tramadol-picu-masalah-gula-darah-1482849",
       "image": null,
       "summary": "Ternyata Tramadol Picu Masalah Gula Darah Tempo.co",
       "publishedAt": "Sun, 20 Dec 2026 08:00:00 GMT",
