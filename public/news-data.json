@@ -1,10 +1,61 @@
 {
-  "crawledAt": "2026-12-25T15:34:08.371Z",
+  "crawledAt": "2026-12-26T04:48:04.871Z",
   "count": 40,
   "articles": [
     {
+      "title": "Mengenal Gizi Berbagai Jenis Nasi: Beda Warna, Beda Manfaat bagi Tubuh - Halaman 2",
+      "url": "https://jogja.tribunnews.com/kesehatan/1231362/mengenal-gizi-berbagai-jenis-nasi-beda-warna-beda-manfaat-bagi-tubuh?page=2",
+      "image": "https://asset.tribunnews.com/vhGZR-mEWW0EeFE9Y9l7NLU1SO4=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/gzns.jpg",
+      "summary": "Nasi menjadi makanan pokok utama yang tak terpisahkan dari pola makan harian masyarakat Indonesia. - Halaman 2",
+      "publishedAt": "Sat, 26 Dec 2026 01:47:11 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
+    },
+    {
+      "title": "Daftar Camilan Sehat yang Disarankan Dokter Gizi Saat Bepergian",
+      "url": "https://kesehatan.liputan6.com/diet-dan-kebugaran/read/8359477/daftar-camilan-sehat-yang-disarankan-dokter-gizi-saat-bepergian",
+      "image": "https://cdn1-production-images-kly.akamaized.net/xsqXm3yZmTch9plLhZdBU2Nb_YI=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/5239930/original/032166500_1748858527-medium-shot-healthy-woman-eating-car.jpg",
+      "summary": "Saat perjalanan liburan perhatikan asupan kalori yang masuk agar berat badan tak naik.",
+      "publishedAt": "Sat, 26 Dec 2026 01:00:08 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 3
+    },
+    {
+      "title": "Libur Nataru Bisa Bikin Berat Badan Naik, Ini Saran Dokter Gizi",
+      "url": "https://kesehatan.liputan6.com/diet-dan-kebugaran/read/8359462/libur-nataru-bisa-bikin-berat-badan-naik-ini-saran-dokter-gizi",
+      "image": "https://cdn1-production-images-kly.akamaized.net/2Psj4TwNlFYOJzClbdxhs9CkgI4=/793x552:4018x2369/1200x675/filters:quality(75):strip_icc():format(jpeg):watermark(kly-media-production/assets/images/watermarks/liputan6/watermark-color-landscape-new.png,1100,20,0)/kly-media-production/medias/9416083/original/011017200_1796818999-WhatsApp_Image_2026-12-09_at_19.19.12.jpeg",
+      "summary": "Selama libur Nataru lakukan ini biar timbangan tetap stabil.",
+      "publishedAt": "Fri, 25 Dec 2026 23:00:13 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 8
+    },
+    {
+      "title": "3 Kasus MERS Terdeteksi di China, WHO Temukan Kemiripan dengan Virus pada Unta di Kazakhstan",
+      "url": "https://www.tribunnews.com/kesehatan/7929538/3-kasus-mers-terdeteksi-di-china-who-temukan-kemiripan-dengan-virus-pada-unta-di-kazakhstan",
+      "image": "https://asset.tribunnews.com/p1NICnwDXR0D4SNcyBc-lnM6McU=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/merschina11111.jpg",
+      "summary": "Tiga pasien MERS di Xinjiang terkonfirmasi terinfeksi virus, sumber penularan masih diselidiki.",
+      "publishedAt": "Fri, 25 Dec 2026 17:51:31 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400",
+      "trending": true,
+      "trendRank": 4
+    },
+    {
+      "title": "Benarkah Suplemen Bisa Menambah Tinggi Badan Anak? Ini Penjelasan Dokter",
+      "url": "https://www.tribunnews.com/kesehatan/7929537/benarkah-suplemen-bisa-menambah-tinggi-badan-anak-ini-penjelasan-dokter",
+      "image": "https://asset.tribunnews.com/8Fe_Ln4E7o-SL1N7f4RyoSUx0eo=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/ukur-tinggi-badan-anak.jpg",
+      "summary": "Prof. Dr. Jose L. Batubara jelaskan tinggi badan anak bergantung pada asupan gizi, bukan suplemen peninggi badan.",
+      "publishedAt": "Fri, 25 Dec 2026 17:15:00 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
+    },
+    {
       "title": "Studi Ungkap Otak Perempuan Lebih Tangguh Hadapi Kerusakan Awal Alzheimer",
-      "url": "https://health.kompas.com/read/26L25214100268/studi-ungkap-otak-perempuan-lebih-tangguh-hadapi-kerusakan-awal-alzheimer",
+      "url": "https://health.kompas.com/read/26L25214100268/studi-ungkap-otak-perempuan-lebih-tangguh-hadapi-kerusakan-awal-alzheimer?source=wp_terkini",
       "image": "https://asset.kompas.com/crops/N2YnEhhNnvp5mDfLR0blOiRRahE=/0x0:5184x3456/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/08/05/6a734e3edc022.jpg",
       "summary": "Studi mengungkap, otak perempuan lebih tangguh menghadapi kerusakan akibat Alzheimer. Ironisnya, ini justru menyamarkan risiko Alzheimer sejak dini.",
       "publishedAt": "Fri, 25 Dec 2026 14:41:00 GMT",
@@ -15,7 +66,7 @@
     },
     {
       "title": "Kaki Bengkak Saat Perjalanan Jauh, Waspada Bahaya Trombosis Vena Dalam",
-      "url": "https://health.kompas.com/read/26L25205500568/kaki-bengkak-saat-perjalanan-jauh-waspada-bahaya-trombosis-vena-dalam",
+      "url": "https://health.kompas.com/read/26L25205500568/kaki-bengkak-saat-perjalanan-jauh-waspada-bahaya-trombosis-vena-dalam?source=wp_terkini",
       "image": "https://asset.kompas.com/crops/dw2QNy1qwGq4s1QbQiCYHBPYQl8=/0x125:1500x1125/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/12/24/6b2cc38f0a4e8.jpg",
       "summary": "Kaki bengkak sebelah saat perjalanan jauh? Waspadai Trombosis Vena Dalam dan bahaya emboli paru. Ini penjelasan dokter selengkapnya.",
       "publishedAt": "Fri, 25 Dec 2026 13:55:00 GMT",
@@ -31,9 +82,18 @@
       "summary": "Diabetes, hipertensi, dan kolesterol tinggi dapat meningkatkan risiko demensia vaskular akibat gangguan pembuluh darah yang memengaruhi fungsi otak.",
       "publishedAt": "Fri, 25 Dec 2026 08:52:00 GMT",
       "source": "Tribunnews.com",
+      "color": "#d35400"
+    },
+    {
+      "title": "Virus MERS-CoV di China 99,8 Persen Identik dengan Virus pada Unta Kazakhstan, WHO Turun Tangan",
+      "url": "https://www.tribunnews.com/kesehatan/7929403/virus-mers-cov-di-china-998-persen-identik-dengan-virus-pada-unta-kazakhstan-who-turun-tangan",
+      "image": "https://asset.tribunnews.com/p1NICnwDXR0D4SNcyBc-lnM6McU=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/merschina11111.jpg",
+      "summary": "Hasil investigasi di China serta di Kazakhstan selanjutnya akan menjadi bagian penting dalam memperbarui pemahaman mengenai jalur penyebaran MERS-CoV.",
+      "publishedAt": "Fri, 25 Dec 2026 08:36:00 GMT",
+      "source": "Tribunnews.com",
       "color": "#d35400",
       "trending": true,
-      "trendRank": 4
+      "trendRank": 9
     },
     {
       "title": "Terlalu Minder dengan Bentuk Tubuh? Waspadai Dampaknya bagi Mental dan Prestasi",
@@ -62,9 +122,7 @@
       "summary": "Peserta BPJS Kesehatan PBI yang dinonaktifkan tetap dilindungi selama 30 hari. Perpres 117/2026 memudahkan peralihan ke peserta mandiri tanpa terputus manfaat.",
       "publishedAt": "Fri, 25 Dec 2026 01:04:27 GMT",
       "source": "Detik Health",
-      "color": "#e63a2e",
-      "trending": true,
-      "trendRank": 1
+      "color": "#e63a2e"
     },
     {
       "title": "Evolusi Tren Diet Hitung Kalori, Catat Manual hingga Dibantu AI",
@@ -74,6 +132,17 @@
       "publishedAt": "Fri, 25 Dec 2026 00:08:38 GMT",
       "source": "Detik Health",
       "color": "#e63a2e"
+    },
+    {
+      "title": "Heboh soal Etomidate, Ini Sejarah Penggunaannya di Dunia Kedokteran",
+      "url": "https://health.detik.com/berita-detikhealth/d-8812932/heboh-soal-etomidate-ini-sejarah-penggunaannya-di-dunia-kedokteran",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2023/02/01/ilustrasi-vaksin-1_169.jpeg?w=360&amp;q=90",
+      "summary": "Etomidate menjadi sorotan setelah ditemukan dalam urine Steven, bos showroom yang tewas. Obat ini digunakan sebagai anestesi, kini disalahgunakan dalam vape.",
+      "publishedAt": "Thu, 24 Dec 2026 23:03:48 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e",
+      "trending": true,
+      "trendRank": 1
     },
     {
       "title": "Mengenal Tamiflu, Obat Antivirus Flu yang Bisa Diberikan kepada Anak",
@@ -100,17 +169,6 @@
       "summary": "Faktor genetik dapat meningkatkan risiko demensia, tetapi pola hidup dan kondisi kesehatan turut memengaruhi perkembangan penyakit tersebut.",
       "publishedAt": "Thu, 24 Dec 2026 10:51:00 GMT",
       "source": "Tribunnews.com",
-      "color": "#d35400",
-      "trending": true,
-      "trendRank": 9
-    },
-    {
-      "title": "Fogging Saja Tak Cukup, Pencegahan DBD Kini Sasar Lingkungan Warga - Halaman 2",
-      "url": "https://m.tribunnews.com/kesehatan/7929060/fogging-saja-tak-cukup-pencegahan-dbd-kini-sasar-lingkungan-warga?page=2",
-      "image": "https://asset.tribunnews.com/kdoquuUyCY2HCVoXyxQoTKSV58E=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/kader-jumantik-dbd.jpg",
-      "summary": "Fogging tak cukup untuk mencegah DBD. Simak upaya yang menyasar lingkungan warga dan melibatkan masyarakat di Jakarta. - Halaman 2",
-      "publishedAt": "Thu, 24 Dec 2026 09:38:16 GMT",
-      "source": "Tribunnews.com",
       "color": "#d35400"
     },
     {
@@ -121,15 +179,6 @@
       "publishedAt": "Thu, 24 Dec 2026 06:05:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b"
-    },
-    {
-      "title": "Kata Dokter Gizi soal Tren 'Cut-Off' Sugar, Pemula Wajib Tahu",
-      "url": "https://health.detik.com/diet/d-8811642/kata-dokter-gizi-soal-tren-cut-off-sugar-pemula-wajib-tahu",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2025/09/05/ilustrasi-minuman-manis-detikhealth-1757059634429_169.jpeg?w=360&amp;q=90",
-      "summary": "Menjelang pergantian tahun, banyak orang mulai menyusun resolusi diet. Salah satu cara yang banyak dipilih adalah cut-off sugar atau menyetop gula 100 persen.",
-      "publishedAt": "Thu, 24 Dec 2026 04:09:15 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
     },
     {
       "title": "Sering Minder karena Bentuk Tubuh? Waspadai Tanda Gangguan Citra Tubuh",
@@ -156,9 +205,7 @@
       "summary": "Pasar Afrika mulai dibidik produsen alat kesehatan Indonesia. Nigeria menjadi negara tujuan ekspor ketiga produk Stardec DecaPlast.",
       "publishedAt": "Thu, 24 Dec 2026 02:06:09 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22",
-      "trending": true,
-      "trendRank": 8
+      "color": "#e67e22"
     },
     {
       "title": "Bagaimana Jam Kerja Berlebih Dapat Mengganggu Kesehatan",
@@ -187,9 +234,7 @@
       "summary": "Kenali bahaya etomidate dalam vape yang dikonsumsi Jonathan Frizzy, mulai dari koma hingga syok adrenal.",
       "publishedAt": "Wed, 23 Dec 2026 23:00:00 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22",
-      "trending": true,
-      "trendRank": 3
+      "color": "#e67e22"
     },
     {
       "title": "Tak Hanya Pikun, Dokter Ungkap Gejala Tak Terduga Alzheimer Dini",
@@ -208,15 +253,6 @@
       "publishedAt": "Wed, 23 Dec 2026 14:43:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b"
-    },
-    {
-      "title": "Jonathan Frizzy Jalani Pemeriksaan Kesehatan Usai Ditangkap Polisi",
-      "url": "https://enamplus.liputan6.com/tv/read/8359488/jonathan-frizzy-jalani-pemeriksaan-kesehatan-usai-ditangkap-polisi",
-      "image": "https://cdn0-production-images-kly.akamaized.net/yYkUP5dPp1N-jI_-laMuaG-FFBw=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/thumbnails/9425822/original/018128300_1798035564-pg23-kesehatan-ijonk-7842e1.jpg",
-      "summary": "Aktor Jonathan Frizzy, alias Ijonk, menjalani pemeriksaan kesehatan setelah ditangkap penyidik Polres Metro Jakarta Barat. Kemunculan Ijonk pun diikuti cecaran pertanyaan dari para pemburu berita.",
-      "publishedAt": "Wed, 23 Dec 2026 14:25:00 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
     },
     {
       "title": "Dokter Forensik Beberkan Sebab Kematian Bos Showroom Mobil di Rumah Enji",
@@ -246,15 +282,6 @@
       "color": "#e67e22"
     },
     {
-      "title": "Jangan Panik! Ini Langkah Pertolongan Pertama saat Rekan Pendakian Mengalami Hipotermia - Halaman 4",
-      "url": "https://m.tribunnews.com/kesehatan/7928493/jangan-panik-ini-langkah-pertolongan-pertama-saat-rekan-pendakian-mengalami-hipotermia?page=4",
-      "image": "https://asset.tribunnews.com/rujh84oAXrbKd0freQDqi3zJ4ko=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/ilustrasi-hipotermia.jpg",
-      "summary": "Risiko hipotermia tidak hanya mengancam pendaki yang melakukan perjalanan seorang diri, tetapi juga mereka yang mendaki bersama rombongan. - Halaman 4",
-      "publishedAt": "Wed, 23 Dec 2026 06:02:00 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
-    },
-    {
       "title": "BPOM Temukan Pangan Siap Saji Terindikasi Bahan Berbahaya Jelang Nataru, Ada Formalin",
       "url": "https://health.detik.com/berita-detikhealth/d-8810404/bpom-temukan-pangan-siap-saji-terindikasi-bahan-berbahaya-jelang-nataru-ada-formalin",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/penampakan-pangan-tak-sesuai-ketentuan-sitaan-bpom-jelang-nataru-1797858271933_169.jpeg?w=360&amp;q=90",
@@ -262,15 +289,6 @@
       "publishedAt": "Wed, 23 Dec 2026 04:14:20 GMT",
       "source": "Detik Health",
       "color": "#e63a2e"
-    },
-    {
-      "title": "Dokter Ingatkan Bahaya Menunda Operasi Katarak hingga Kondisi Matang",
-      "url": "https://kesehatan.liputan6.com/info-sehat/read/8358734/dokter-ingatkan-bahaya-menunda-operasi-katarak-hingga-kondisi-matang",
-      "image": "https://cdn1-production-images-kly.akamaized.net/8cPohWjhbCFIFfC2V_pPLQ-v0xo=/0x0:4076x2296/1200x675/filters:quality(75):strip_icc():format(jpeg):watermark(kly-media-production/assets/images/watermarks/liputan6/watermark-color-landscape-new.png,1100,20,0)/kly-media-production/medias/9424793/original/086274300_1797938557-WhatsApp_Image_2026-12-22_at_6.16.43_PM.jpeg",
-      "summary": "Operasi katarak tak perlu menunggu matang. Kenali tanda, waktu tepat, dan teknologi operasi katarak modern.",
-      "publishedAt": "Wed, 23 Dec 2026 04:00:00 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
     },
     {
       "title": "Jawab Tantangan Satu Dekade, BPJS Ketenagakerjaan Gandeng CIMB Niaga Hadirkan Terobosan Akses Pelindungan bagi PMI di Malaysia",
@@ -291,13 +309,13 @@
       "color": "#e63a2e"
     },
     {
-      "title": "Bukan Hanya Menstruasi, Kenali Tanda Awal Pubertas pada Anak Perempuan",
-      "url": "https://www.tribunnews.com/kesehatan/7928334/bukan-hanya-menstruasi-kenali-tanda-awal-pubertas-pada-anak-perempuan",
-      "image": "https://asset.tribunnews.com/4lIJyYRmGTXhKTYQlvvP8CpqI5I=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/ibu-dan-anak-perempuan-bermain-salju.jpg",
-      "summary": "Orang tua perlu memperhatikan perubahan tubuh anak, seperti rambut dan bentuk tubuh, untuk deteksi dini pubertas anak perempuan.",
-      "publishedAt": "Tue, 22 Dec 2026 23:49:01 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
+      "title": "Viral Hasil MRI Pasien RSHS Diduga Tertukar, Kemenkes Angkat Bicara",
+      "url": "https://health.detik.com/berita-detikhealth/d-8810197/viral-hasil-mri-pasien-rshs-diduga-tertukar-kemenkes-angkat-bicara",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/23/2266939436-1797987717402_169.jpeg?w=360&amp;q=90",
+      "summary": "Kasus tertukarnya hasil pemeriksaan MRI pasien di Rumah Sakit Hasan Sadikin (RSHS) Bandung menjadi sorotan di media sosial. Ini kata Kemenkes RI.",
+      "publishedAt": "Wed, 23 Dec 2026 01:03:18 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
     },
     {
       "title": "Bukan Cuma Bikin Lapar, Skip Sarapan Juga Bisa Picu Lonjakan Gula Darah",
@@ -309,22 +327,13 @@
       "color": "#e63a2e"
     },
     {
-      "title": "Jonathan Frizzy Ditangkap Gegara Etomidate, Seberapa Bahayanya ke Tubuh?",
-      "url": "https://health.detik.com/berita-detikhealth/d-8809159/jonathan-frizzy-ditangkap-gegara-etomidate-seberapa-bahayanya-ke-tubuh",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/08/10/jonathan-frizzy-1786357077078_169.jpeg?w=360&amp;q=90",
-      "summary": "Aktor Jonathan Frizzy alias Ijonk ditangkap polisi karena dugaan penyalahgunaan etomidate. Penangkapan terjadi di Jakarta Selatan.",
-      "publishedAt": "Tue, 22 Dec 2026 08:03:40 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
-      "title": "Tak Cukup Seremonial, Hari Ibu Jadi Momentum Upaya Bendung Risiko HIV dan IMS dari Rumah",
-      "url": "https://www.tribunnews.com/kesehatan/7927990/tak-cukup-seremonial-hari-ibu-jadi-momentum-upaya-bendung-risiko-hiv-dan-ims-dari-rumah",
-      "image": "https://asset.tribunnews.com/p8b_5H--j57TqIwCEq_nIxSD8XI=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/Diana-Widyasari-GIF-2fs.jpg",
-      "summary": "Gerakan Indonesia berFitrah dorong orang tua perketat pendampingan anak jelang Hari Ibu 2026 demi",
-      "publishedAt": "Tue, 22 Dec 2026 05:15:00 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
+      "title": "Indonesian Youth Council for Tactical Changes Ajak Orang Muda Bersuara Hadapi Paparan Rokok di Tempat Umum",
+      "url": "https://www.tempo.co/gaya-hidup/indonesian-youth-council-for-tactical-changes-ajak-orang-muda-bersuara-hadapi-paparan-rokok-di-tempat-umum-2311449",
+      "image": null,
+      "summary": "Indonesian Youth Council for Tactical Changes Ajak Orang Muda Bersuara Hadapi Paparan Rokok di Tempat Umum Tempo.co",
+      "publishedAt": "Tue, 22 Dec 2026 08:20:00 GMT",
+      "source": "Tempo.co",
+      "color": "#2c3e50"
     },
     {
       "title": "Mengurangi Konsumsi Gula Sejak Usia Dini, Turunkan Risiko Kanker",
@@ -370,15 +379,6 @@
       "image": null,
       "summary": "Adik Gubernur Kaltim Jadi Tersangka Korupsi Alat Kesehatan Tempo.co",
       "publishedAt": "Sun, 20 Dec 2026 06:18:00 GMT",
-      "source": "Tempo.co",
-      "color": "#2c3e50"
-    },
-    {
-      "title": "Apa Saja Perubahan Layanan BPJS Kesehatan dalam Perpres 117?",
-      "url": "https://www.tempo.co/politik/apa-saja-perubahan-layanan-bpjs-kesehatan-dalam-perpres-117--2310934",
-      "image": null,
-      "summary": "Apa Saja Perubahan Layanan BPJS Kesehatan dalam Perpres 117? Tempo.co",
-      "publishedAt": "Sat, 19 Dec 2026 02:30:00 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50"
     }
