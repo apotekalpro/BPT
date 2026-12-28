@@ -1,7 +1,16 @@
 {
-  "crawledAt": "2026-12-28T12:52:58.039Z",
+  "crawledAt": "2026-12-28T18:46:29.156Z",
   "count": 40,
   "articles": [
+    {
+      "title": "Bukan Sekadar Turun Berat Badan, Resolusi Kesehatan yang Lebih Penting",
+      "url": "https://www.liputan6.com/lifestyle/read/8360991/bukan-sekadar-turun-berat-badan-resolusi-kesehatan-yang-lebih-penting",
+      "image": "https://cdn0-production-images-kly.akamaized.net/cR2ozn9jo98AFSOr_njOAbSLb4E=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/5509812/original/065009100_1771762775-IMG-20260222-WA0021.jpg",
+      "summary": "Kenali kebiasaan sederhana yang dapat dijadikan resolusi tahun baru untuk menjaga kesehatan tubuh dan pikiran sepanjang tahun.",
+      "publishedAt": "Mon, 28 Dec 2026 13:00:39 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
+    },
     {
       "title": "Rutin Olahraga Bantu Tingkatkan Daya Ingat dan Jaga Kesehatan Otak",
       "url": "https://kesehatan.liputan6.com/diet-dan-kebugaran/read/8361264/rutin-olahraga-bantu-tingkatkan-daya-ingat-dan-jaga-kesehatan-otak",
@@ -20,7 +29,9 @@
       "summary": "Sudut bibir yang terus pecah-pecah ternyata bisa menjadi tanda peradangan akibat iritasi atau infeksi jamur.",
       "publishedAt": "Mon, 28 Dec 2026 11:45:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b"
+      "color": "#c0392b",
+      "trending": true,
+      "trendRank": 7
     },
     {
       "title": "Unik, Dokter Gigi di Meksiko Terima Pembayaran Pakai Kartu Pokemon",
@@ -38,9 +49,18 @@
       "summary": "Persiapkan maraton 2027 dengan mengenali kemampuan tubuh, menentukan target waktu realistis, dan menghindari risiko cedera.",
       "publishedAt": "Mon, 28 Dec 2026 10:22:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b",
+      "color": "#c0392b"
+    },
+    {
+      "title": "BGN Tambah 1.500 SPPG Baru untuk MBG di Awal 2027",
+      "url": "https://health.detik.com/berita-detikhealth/d-8817177/bgn-tambah-1-500-sppg-baru-untuk-mbg-di-awal-2027",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2025/09/30/ilustrasi-makan-siang-gratis-1759218011364_169.jpeg?w=360&amp;q=90",
+      "summary": "BGN mengaktifkan 1.500 Satuan Pelayanan Pemenuhan Gizi baru untuk program Makan Bergizi Gratis pada 2027, fokus pada wilayah 3T dan pondok pesantren.",
+      "publishedAt": "Mon, 28 Dec 2026 10:02:59 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e",
       "trending": true,
-      "trendRank": 7
+      "trendRank": 1
     },
     {
       "title": "4 Tips Menjaga Sirkulasi Darah Tetap Lancar Selama Perjalanan Liburan Akhir Tahun",
@@ -151,7 +171,7 @@
     },
     {
       "title": "Dokter Ungkap 5 Kebiasaan yang Bisa Merusak Gigi, Termasuk Kebiasaan Minum Manis",
-      "url": "https://health.kompas.com/read/26L27212853868/dokter-ungkap-5-kebiasaan-yang-bisa-merusak-gigi-termasuk-kebiasaan-minum-manis",
+      "url": "https://health.kompas.com/read/26L27212853868/dokter-ungkap-5-kebiasaan-yang-bisa-merusak-gigi-termasuk-kebiasaan-minum-manis?source=wp_terkini",
       "image": "https://asset.kompas.com/crops/Hjjt-kUOqt310hfgoJLl_Z5ZjpU=/0x745:1920x2025/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2025/06/16/68500b103963b.jpg",
       "summary": "Masalah gigi jarang muncul dalam semalam. Simak lima kebiasaan harian yang diam-diam merusak gigi.",
       "publishedAt": "Sun, 27 Dec 2026 14:28:00 GMT",
@@ -188,29 +208,27 @@
     {
       "title": "Viral Kalaizon Berujung Operasi, Amankah Pakai Bulu Mata Palsu?",
       "url": "https://health.detik.com/berita-detikhealth/d-8815437/viral-kalaizon-berujung-operasi-amankah-pakai-bulu-mata-palsu",
-      "image": "https://awsimages.detik.net.id/api/wm/2026/12/27/1138580464-1798349232295_169.jpeg?w=1200",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/27/1138580464-1798349232295_169.jpeg?w=360&amp;q=90",
       "summary": "Unggahan soal kalazion akibat penggunaan cluster lashes ramai dibagikan di socmed. Seorang menceritakan pengalamannya operasi mata karena masalah tersebut.",
       "publishedAt": "Sun, 27 Dec 2026 08:09:53 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e",
-      "trending": true,
-      "trendRank": 1
-    },
-    {
-      "title": "Apa Bedanya Makan Banyak karena Eating Disorder Vs Memang Doyan?",
-      "url": "https://health.detik.com/berita-detikhealth/d-8815553/apa-bedanya-makan-banyak-karena-eating-disorder-vs-memang-doyan",
-      "image": "https://awsimages.detik.net.id/api/wm/2022/12/29/makan-bareng-teman-ternyata-membuat-wanita-mengasup-kalori-lebih-banyak-1_169.jpeg?w=1200",
-      "summary": "Makan berlebihan dapat menjadi salah satu tanda eating disorder. Namun, apa ya bedanya makan banyak tapi karena memang doyan?",
-      "publishedAt": "Sun, 27 Dec 2026 07:15:24 GMT",
       "source": "Detik Health",
       "color": "#e63a2e",
       "trending": true,
       "trendRank": 6
     },
     {
+      "title": "Apa Bedanya Makan Banyak karena Eating Disorder Vs Memang Doyan?",
+      "url": "https://health.detik.com/berita-detikhealth/d-8815553/apa-bedanya-makan-banyak-karena-eating-disorder-vs-memang-doyan",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2022/12/29/makan-bareng-teman-ternyata-membuat-wanita-mengasup-kalori-lebih-banyak-1_169.jpeg?w=360&amp;q=90",
+      "summary": "Makan berlebihan dapat menjadi salah satu tanda eating disorder. Namun, apa ya bedanya makan banyak tapi karena memang doyan?",
+      "publishedAt": "Sun, 27 Dec 2026 07:15:24 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
       "title": "Kenali Tanda-tanda Post-Holiday Blues, Banyak Dialami saat Liburan Berakhir",
       "url": "https://health.detik.com/berita-detikhealth/d-8815094/kenali-tanda-tanda-post-holiday-blues-banyak-dialami-saat-liburan-berakhir",
-      "image": "https://awsimages.detik.net.id/api/wm/2024/03/13/1502270689_169.jpeg?w=1200",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2024/03/13/1502270689_169.jpeg?w=360&amp;q=90",
       "summary": "Sesuai namanya, post holiday blues sering muncul di hari-hari pertama masuk kerja seusai libur panjang berakhir. Apa saja tanda-tanda yang bisa dikenali?",
       "publishedAt": "Sun, 27 Dec 2026 05:09:07 GMT",
       "source": "Detik Health",
@@ -219,7 +237,7 @@
     {
       "title": "Viral Tren Minum Air Hangat, Benarkah Bikin Sehat?",
       "url": "https://health.detik.com/berita-detikhealth/d-8815091/viral-tren-minum-air-hangat-benarkah-bikin-sehat",
-      "image": "https://awsimages.detik.net.id/api/wm/2024/03/12/1224357776_169.jpeg?w=1200",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2024/03/12/1224357776_169.jpeg?w=360&amp;q=90",
       "summary": "Sempat terpikir ada di suhu berapa minum air dikatakan lebih sehat? Apakah minum air dingin tak sama khasiatnya?",
       "publishedAt": "Sun, 27 Dec 2026 04:09:12 GMT",
       "source": "Detik Health",
@@ -239,18 +257,9 @@
     {
       "title": "Kopi Tak Selalu Efektif Usir Kantuk, Tak Disarankan Jadi Andalan saat Berkendara",
       "url": "https://health.detik.com/berita-detikhealth/d-8815089/kopi-tak-selalu-efektif-usir-kantuk-tak-disarankan-jadi-andalan-saat-berkendara",
-      "image": "https://awsimages.detik.net.id/api/wm/2025/03/31/1754004169-1743416748208_169.jpeg?w=1200",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2025/03/31/1754004169-1743416748208_169.jpeg?w=360&amp;q=90",
       "summary": "Banyak orang mengandalkan secangkir kopi untuk menangkal kantuk saat menempuh perjalanan jauh. Namun sebenarnya cara ini belum tentu efektif.",
       "publishedAt": "Sun, 27 Dec 2026 03:09:42 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
-      "title": "Cerita Wanita 'Hibernasi' Tiap Musim Dingin, Ahli Ungkap Temuan Tak Biasa",
-      "url": "https://health.detik.com/berita-detikhealth/d-8815087/cerita-wanita-hibernasi-tiap-musim-dingin-ahli-ungkap-temuan-tak-biasa",
-      "image": "https://awsimages.detik.net.id/api/wm/2025/06/20/1217363137-1750429974430_169.jpeg?w=1200",
-      "summary": "Fenomena hibernasi umumnya dialami sejumlah hewan untuk bertahan hidup saat musim dingin. Namun seorang wanita dilaporkan mengalaminya.",
-      "publishedAt": "Sun, 27 Dec 2026 02:09:48 GMT",
       "source": "Detik Health",
       "color": "#e63a2e"
     },
@@ -264,9 +273,18 @@
       "color": "#e67e22"
     },
     {
+      "title": "Kenali Alternatif Karbohidrat Selain Nasi untuk Perkarya Rasa di Piringmu",
+      "url": "https://jogja.tribunnews.com/kesehatan/1231393/kenali-alternatif-karbohidrat-selain-nasi-untuk-perkarya-rasa-di-piringmu",
+      "image": "https://asset.tribunnews.com/nKYsXNSpN-OccM1w3lW0OHhYSOM=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/singkong-goreng-renyah.jpg",
+      "summary": "Meragamkan jenis makanan adalah upaya memamahi hak atas pangan, mengusahakan keberlanjutan pangan, dan upaya mencapai kedaulatan pangan.",
+      "publishedAt": "Sat, 26 Dec 2026 11:47:09 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
+    },
+    {
       "title": "Mata Gelap dan Kliyengan Saat Berdiri? Bisa Jadi Tanda Tensi Drop Mendadak",
       "url": "https://health.detik.com/berita-detikhealth/d-8814762/mata-gelap-dan-kliyengan-saat-berdiri-bisa-jadi-tanda-tensi-drop-mendadak",
-      "image": "https://awsimages.detik.net.id/api/wm/2024/11/06/ilustrasi-stroke-vertigo-atau-pusing_169.jpeg?w=1200",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2024/11/06/ilustrasi-stroke-vertigo-atau-pusing_169.jpeg?w=360&amp;q=90",
       "summary": "Pernah merasakan mata tiba-tiba gelap dan kliyengan saat berdiri? Perlu diwaspadai, bisa jadi itu tanda tensi darahmu dalam kondisi drop mendadak.",
       "publishedAt": "Sat, 26 Dec 2026 11:04:54 GMT",
       "source": "Detik Health",
@@ -275,7 +293,7 @@
     {
       "title": "Polisi Sebut Enji Positif Amphetamine-Methamphetamine, Kenali Bahayanya ke Tubuh",
       "url": "https://health.detik.com/berita-detikhealth/d-8814723/polisi-sebut-enji-positif-amphetamine-methamphetamine-kenali-bahayanya-ke-tubuh",
-      "image": "https://awsimages.detik.net.id/api/wm/2026/12/21/potret-enji-dihadirkan-dalam-olah-tkp-kasus-kematian-pengusaha-di-depok-1797833872495_169.jpeg?w=1200",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/potret-enji-dihadirkan-dalam-olah-tkp-kasus-kematian-pengusaha-di-depok-1797833872495_169.jpeg?w=360&amp;q=90",
       "summary": "Polisi mengungkapkan Henry Baskoro Hendarso atau Enji menjalani tes urine. Hasilnya, ditemukan adanya zat amphetamine dan methamphetamine di tubuhnya.",
       "publishedAt": "Sat, 26 Dec 2026 10:33:13 GMT",
       "source": "Detik Health",
@@ -316,24 +334,6 @@
       "image": "https://asset.tribunnews.com/eYeAoHwQ7rfJixaMwbXKZ5La1Q8=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/Cuaca-hujan-deras-2323.jpg",
       "summary": "Musim hujan tidak hanya membuat pakaian lebih sulit kering, tetapi juga dapat meningkatkan risiko munculnya berbagai masalah kesehatan kulit. - Halaman 4",
       "publishedAt": "Sat, 26 Dec 2026 04:39:00 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
-    },
-    {
-      "title": "Daftar Camilan Sehat yang Disarankan Dokter Gizi Saat Bepergian",
-      "url": "https://kesehatan.liputan6.com/diet-dan-kebugaran/read/8359477/daftar-camilan-sehat-yang-disarankan-dokter-gizi-saat-bepergian",
-      "image": "https://cdn1-production-images-kly.akamaized.net/xsqXm3yZmTch9plLhZdBU2Nb_YI=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/5239930/original/032166500_1748858527-medium-shot-healthy-woman-eating-car.jpg",
-      "summary": "Saat perjalanan liburan perhatikan asupan kalori yang masuk agar berat badan tak naik.",
-      "publishedAt": "Sat, 26 Dec 2026 01:00:08 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
-    },
-    {
-      "title": "Sakit Gigi Tak Kunjung Hilang meski Sudah Dicabut, Dokter Ungkap Kemungkinan Gangguan Saraf Wajah - Halaman 3",
-      "url": "https://m.tribunnews.com/kesehatan/7929543/sakit-gigi-tak-kunjung-hilang-meski-sudah-dicabut-dokter-ungkap-kemungkinan-gangguan-saraf-wajah?page=3",
-      "image": "https://asset.tribunnews.com/bBJW47fjAcLHG_OYqr8q371oN84=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/11-Cara-Alami-Mengatasi-Sakit-Gigi-dari-Air-Garam-hingga-Daun-Jambu.jpg",
-      "summary": "Trigeminal neuralgia menyebabkan nyeri hebat di wajah dan mulut, berbeda dengan sakit gigi biasa. - Halaman 3",
-      "publishedAt": "Fri, 25 Dec 2026 19:40:00 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400"
     },
