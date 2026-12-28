@@ -1,28 +1,106 @@
 {
-  "crawledAt": "2026-12-27T15:12:06.159Z",
+  "crawledAt": "2026-12-28T04:58:50.616Z",
   "count": 40,
   "articles": [
     {
-      "title": "Tekanan Darah Tiba-Tiba Meningkat, Waspadai Kemungkinan Gangguan Ginjal",
-      "url": "https://health.kompas.com/read/26L27220100868/tekanan-darah-tiba-tiba-meningkat-waspadai-kemungkinan-gangguan-ginjal",
-      "image": "https://asset.kompas.com/crops/PZ0Zr0W9MpmT8U3I0e-RuKTSyGE=/0x0:1220x813/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2021/10/04/615abd631e9bc.jpg",
-      "summary": "Tekanan darah yang mendadak meningkat setelah sebelumnya normal bisa menjadi tanda awal gangguan ginjal.",
-      "publishedAt": "Sun, 27 Dec 2026 15:01:00 GMT",
+      "title": "Pubertas Dini Anak Ada 2 Jenis, Sumber Hormonnya Berbeda",
+      "url": "https://health.kompas.com/read/26L28113831668/pubertas-dini-anak-ada-2-jenis-sumber-hormonnya-berbeda",
+      "image": "https://asset.kompas.com/crops/VqxQDgyqiGsdkpE3PktxIcsHm-c=/0x0:780x390/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2013/09/16/1110166shutterstock-148300019780x390.jpg",
+      "summary": "Tanda pubertas dini bisa tampak serupa, tetapi sumber hormonnya berbeda. Simak penjelasan dokter endokrinologi anak.",
+      "publishedAt": "Mon, 28 Dec 2026 04:38:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b",
+      "trending": true,
+      "trendRank": 7
+    },
+    {
+      "title": "120 Nasihat Islami tentang Menjaga Hati dari Rasa Iri dan Dengki agar Tenang dan Terhindar Penyakit Batin",
+      "url": "https://www.liputan6.com/islami/read/8360727/120-nasihat-islami-tentang-menjaga-hati-dari-rasa-iri-dan-dengki-agar-tenang-dan-terhindar-penyakit-batin",
+      "image": "https://cdn0-production-images-kly.akamaized.net/PqZ_Qrwj9BaVmOc3jpLG-zYu8uE=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/3360466/original/061604200_1611722074-the-dancing-rain-N1xBagwnR1E-unsplash.jpg",
+      "summary": "Dalam situasi seperti ini, nasihat Islami tentang menjaga hati dari rasa iri dan dengki.",
+      "publishedAt": "Mon, 28 Dec 2026 02:00:57 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
+    },
+    {
+      "title": "Pasien Diabetes Mau Liburan? Dokter: Jangan Bawa Obat Pas-pasan",
+      "url": "https://kesehatan.liputan6.com/obat-obatan/read/8360675/pasien-diabetes-mau-liburan-dokter-jangan-bawa-obat-pas-pasan",
+      "image": "https://cdn1-production-images-kly.akamaized.net/PaEJx6d-GVhQBXh3Sm84UEA2c3M=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9414394/original/018179800_1796640118-WhatsApp_Image_2026-12-07_at_1.53.17_PM.jpeg",
+      "summary": "Obat ketinggalan di hotel sebelumnya, pasien diabetes disarankan bawa persediaan obat sekitar 50 persen lebih banyak dari kebutuhan selama perjalanan.",
+      "publishedAt": "Mon, 28 Dec 2026 02:00:53 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 3
+    },
+    {
+      "title": "Seperti Apa Perubahan Sistem Rawat Inap KRIS BPJS pada 2027?",
+      "url": "https://www.tempo.co/politik/seperti-apa-perubahan-sistem-rawat-inap-kris-bpjs-pada-2027--2312244",
+      "image": null,
+      "summary": "Seperti Apa Perubahan Sistem Rawat Inap KRIS BPJS pada 2027? Tempo.co",
+      "publishedAt": "Mon, 28 Dec 2026 01:57:00 GMT",
+      "source": "Tempo.co",
+      "color": "#2c3e50",
+      "trending": true,
+      "trendRank": 5
+    },
+    {
+      "title": "Hamil Anak Kedua, Jennifer Coppen Pilih Istirahat dan Tunda Pekerjaan demi Kesehatan",
+      "url": "https://wow.tribunnews.com/kesehatan/422923/hamil-anak-kedua-jennifer-coppen-pilih-istirahat-dan-tunda-pekerjaan-demi-kesehatan",
+      "image": "https://asset.tribunnews.com/FHk6i_OyRNiuBaYviOCnRpKlRdk=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/wow/foto/bank/originals/TIMNAS-JUARA-Jennifer-Coppen-bahagia-usai-menyaksikan-sang-suami-Justin-Hubner-berlaga.jpg",
+      "summary": "Jennifer Coppen memilih membatasi aktivitas dan menunda pekerjaan demi menjaga kehamilan anak keduanya yang memasuki bulan keempat.",
+      "publishedAt": "Mon, 28 Dec 2026 00:53:03 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
+    },
+    {
+      "title": "Kasus MERS Muncul Lagi, Jemaah Umrah Wajib Waspada Tanpa Panik, Ini Panduan Agar Ibadah Aman",
+      "url": "https://www.tribunnews.com/kesehatan/7930040/kasus-mers-muncul-lagi-jemaah-umrah-wajib-waspada-tanpa-panik-ini-panduan-agar-ibadah-aman",
+      "image": "https://asset.tribunnews.com/t8-MDAeM34Uxg2-kSf0sIRcrvnE=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/Ancaman-Penyakitnya-MERS-Cov-di-Arab-Saudi_20250516_115600.jpg",
+      "summary": "MERS kembali enjadi perhatian khusus bagi jemaah umrah dan masyarakat yang melakukan perjalanan ke Timur Tengah.",
+      "publishedAt": "Sun, 27 Dec 2026 23:53:45 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400",
+      "trending": true,
+      "trendRank": 4
+    },
+    {
+      "title": "Perjalanan Jauh Bikin Kaki Bengkak, Kenali Gejala Trombosis Vena Dalam",
+      "url": "https://health.kompas.com/read/26L27230700768/perjalanan-jauh-bikin-kaki-bengkak-kenali-gejala-trombosis-vena-dalam",
+      "image": "https://asset.kompas.com/crops/dw2QNy1qwGq4s1QbQiCYHBPYQl8=/0x125:1500x1125/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/12/24/6b2cc38f0a4e8.jpg",
+      "summary": "Kaki bengkak saat perjalanan jauh? Kenali 4 gejala Trombosis Vena Dalam dan tanda darurat emboli paru menurut penjelasan dokter.",
+      "publishedAt": "Sun, 27 Dec 2026 16:07:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b"
+    },
+    {
+      "title": "Jari Kaku dan Nyeri Tak Selalu karena Radang Sendi, Bisa Jadi Trigger Finger",
+      "url": "https://health.kompas.com/read/26L27222200668/jari-kaku-dan-nyeri-tak-selalu-karena-radang-sendi-bisa-jadi-trigger-finger?source=wp_terkini",
+      "image": "https://asset.kompas.com/crops/x5KNTjymuQ0BwwX7lN5RArxIvyA=/0x31:1344x927/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/12/27/6b30bfae6f44b.png",
+      "summary": "Dokter ungkap penyebab trigger finger, perbedaannya dengan radang sendi, hingga cara mengatasinya.",
+      "publishedAt": "Sun, 27 Dec 2026 15:22:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b",
       "trending": true,
       "trendRank": 2
     },
     {
+      "title": "Tekanan Darah Tiba-Tiba Meningkat, Waspadai Kemungkinan Gangguan Ginjal",
+      "url": "https://health.kompas.com/read/26L27220100868/tekanan-darah-tiba-tiba-meningkat-waspadai-kemungkinan-gangguan-ginjal?source=wp_terkini",
+      "image": "https://asset.kompas.com/crops/PZ0Zr0W9MpmT8U3I0e-RuKTSyGE=/0x0:1220x813/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2021/10/04/615abd631e9bc.jpg",
+      "summary": "Tekanan darah yang mendadak meningkat setelah sebelumnya normal bisa menjadi tanda awal gangguan ginjal.",
+      "publishedAt": "Sun, 27 Dec 2026 15:01:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b"
+    },
+    {
       "title": "Dokter Ungkap 5 Kebiasaan yang Bisa Merusak Gigi, Termasuk Kebiasaan Minum Manis",
-      "url": "https://health.kompas.com/read/26L27212853868/dokter-ungkap-5-kebiasaan-yang-bisa-merusak-gigi-termasuk-kebiasaan-minum-manis",
+      "url": "https://health.kompas.com/read/26L27212853868/dokter-ungkap-5-kebiasaan-yang-bisa-merusak-gigi-termasuk-kebiasaan-minum-manis?source=wp_terkini",
       "image": "https://asset.kompas.com/crops/Hjjt-kUOqt310hfgoJLl_Z5ZjpU=/0x745:1920x2025/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2025/06/16/68500b103963b.jpg",
       "summary": "Masalah gigi jarang muncul dalam semalam. Simak lima kebiasaan harian yang diam-diam merusak gigi.",
       "publishedAt": "Sun, 27 Dec 2026 14:28:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b",
-      "trending": true,
-      "trendRank": 7
+      "color": "#c0392b"
     },
     {
       "title": "6 Faktor yang Bisa Ganggu Kualitas Tidur, Bukan Cicilan Rumah",
@@ -91,7 +169,7 @@
       "source": "Tribunnews.com",
       "color": "#d35400",
       "trending": true,
-      "trendRank": 4
+      "trendRank": 9
     },
     {
       "title": "Kopi Tak Selalu Efektif Usir Kantuk, Tak Disarankan Jadi Andalan saat Berkendara",
@@ -120,7 +198,7 @@
       "source": "Liputan6.com",
       "color": "#e67e22",
       "trending": true,
-      "trendRank": 3
+      "trendRank": 8
     },
     {
       "title": "Wabah Campak di Swiss, 73 Orang Dikarantina Termasuk 9 Bayi",
@@ -139,15 +217,6 @@
       "publishedAt": "Sat, 26 Dec 2026 12:41:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b"
-    },
-    {
-      "title": "Kenali Alternatif Karbohidrat Selain Nasi untuk Perkarya Rasa di Piringmu",
-      "url": "https://jogja.tribunnews.com/kesehatan/1231393/kenali-alternatif-karbohidrat-selain-nasi-untuk-perkarya-rasa-di-piringmu",
-      "image": "https://asset.tribunnews.com/nKYsXNSpN-OccM1w3lW0OHhYSOM=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/singkong-goreng-renyah.jpg",
-      "summary": "Meragamkan jenis makanan adalah upaya memamahi hak atas pangan, mengusahakan keberlanjutan pangan, dan upaya mencapai kedaulatan pangan.",
-      "publishedAt": "Sat, 26 Dec 2026 11:47:09 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
     },
     {
       "title": "Mata Gelap dan Kliyengan Saat Berdiri? Bisa Jadi Tanda Tensi Drop Mendadak",
@@ -169,7 +238,7 @@
     },
     {
       "title": "Stroke Mata Bisa Dialami Sejak Usia 25 Tahun, Ini Faktor Risikonya",
-      "url": "https://health.kompas.com/read/26L26162000068/stroke-mata-bisa-dialami-sejak-usia-25-tahun-ini-faktor-risikonya",
+      "url": "https://health.kompas.com/read/26L26162000068/stroke-mata-bisa-dialami-sejak-usia-25-tahun-ini-faktor-risikonya?source=wp_terkini",
       "image": "https://asset.kompas.com/crops/QycUMjlx0hZBD0jVnkk9DrvpTPQ=/300x50:900x450/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/12/21/6b29139a4cd0f.png",
       "summary": "Penglihatan tiba-tiba hilang bukan hal yang bisa ditunggu. Bisa jadi ada pembuluh darah di retina yang tersumbat.",
       "publishedAt": "Sat, 26 Dec 2026 09:20:00 GMT",
@@ -185,7 +254,7 @@
       "source": "Tempo.co",
       "color": "#2c3e50",
       "trending": true,
-      "trendRank": 5
+      "trendRank": 10
     },
     {
       "title": "Pembesaran Payudara pada Anak Belum Tentu Tanda Pubertas Dini",
@@ -203,9 +272,7 @@
       "summary": "Cek kondisi dalam 1x24 jam saat diare. Jika alami kondisi berikut segera ke IGD atau dokter.",
       "publishedAt": "Sat, 26 Dec 2026 07:00:21 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22",
-      "trending": true,
-      "trendRank": 8
+      "color": "#e67e22"
     },
     {
       "title": "Alasan Kemenkes Periksa Medsos Pelamar CPNS 2026",
@@ -235,15 +302,6 @@
       "color": "#d35400"
     },
     {
-      "title": "Daftar Camilan Sehat yang Disarankan Dokter Gizi Saat Bepergian",
-      "url": "https://kesehatan.liputan6.com/diet-dan-kebugaran/read/8359477/daftar-camilan-sehat-yang-disarankan-dokter-gizi-saat-bepergian",
-      "image": "https://cdn1-production-images-kly.akamaized.net/xsqXm3yZmTch9plLhZdBU2Nb_YI=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/5239930/original/032166500_1748858527-medium-shot-healthy-woman-eating-car.jpg",
-      "summary": "Saat perjalanan liburan perhatikan asupan kalori yang masuk agar berat badan tak naik.",
-      "publishedAt": "Sat, 26 Dec 2026 01:00:08 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
-    },
-    {
       "title": "Libur Nataru Bisa Bikin Berat Badan Naik, Ini Saran Dokter Gizi",
       "url": "https://kesehatan.liputan6.com/diet-dan-kebugaran/read/8359462/libur-nataru-bisa-bikin-berat-badan-naik-ini-saran-dokter-gizi",
       "image": "https://cdn1-production-images-kly.akamaized.net/2Psj4TwNlFYOJzClbdxhs9CkgI4=/793x552:4018x2369/1200x675/filters:quality(75):strip_icc():format(jpeg):watermark(kly-media-production/assets/images/watermarks/liputan6/watermark-color-landscape-new.png,1100,20,0)/kly-media-production/medias/9416083/original/011017200_1796818999-WhatsApp_Image_2026-12-09_at_19.19.12.jpeg",
@@ -268,35 +326,6 @@
       "summary": "Tiga pasien MERS di Xinjiang terkonfirmasi terinfeksi virus, sumber penularan masih diselidiki.",
       "publishedAt": "Fri, 25 Dec 2026 17:51:31 GMT",
       "source": "Tribunnews.com",
-      "color": "#d35400",
-      "trending": true,
-      "trendRank": 9
-    },
-    {
-      "title": "Studi Ungkap Otak Perempuan Lebih Tangguh Hadapi Kerusakan Awal Alzheimer",
-      "url": "https://health.kompas.com/read/26L25214100268/studi-ungkap-otak-perempuan-lebih-tangguh-hadapi-kerusakan-awal-alzheimer?source=wp_terkini",
-      "image": "https://asset.kompas.com/crops/N2YnEhhNnvp5mDfLR0blOiRRahE=/0x0:5184x3456/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/08/05/6a734e3edc022.jpg",
-      "summary": "Studi mengungkap, otak perempuan lebih tangguh menghadapi kerusakan akibat Alzheimer. Ironisnya, ini justru menyamarkan risiko Alzheimer sejak dini.",
-      "publishedAt": "Fri, 25 Dec 2026 14:41:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
-    },
-    {
-      "title": "Kaki Bengkak Saat Perjalanan Jauh, Waspada Bahaya Trombosis Vena Dalam",
-      "url": "https://health.kompas.com/read/26L25205500568/kaki-bengkak-saat-perjalanan-jauh-waspada-bahaya-trombosis-vena-dalam?source=wp_terkini",
-      "image": "https://asset.kompas.com/crops/dw2QNy1qwGq4s1QbQiCYHBPYQl8=/0x125:1500x1125/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/12/24/6b2cc38f0a4e8.jpg",
-      "summary": "Kaki bengkak sebelah saat perjalanan jauh? Waspadai Trombosis Vena Dalam dan bahaya emboli paru. Ini penjelasan dokter selengkapnya.",
-      "publishedAt": "Fri, 25 Dec 2026 13:55:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
-    },
-    {
-      "title": "Diabetes hingga Hipertensi Bisa Tingkatkan Risiko Demensia Vaskular, Ini Penjelasan Dokter",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOXd4NURhczVUSG1hSjAxcmN6bEpkU19GaWFjVEZVRjgtUHRFUVZxYk9pa2VtR0tTQnZwbzR6Tk1MQ1NzaDlDZExZUDFkRlNQcjFsNUNuVmVIUWZ5OVdIWFJqZkd4aE43WjdJd3ZaQlBNcG9IUjVPV2YxMTNGMEI5MFdhZi1qd2kzLThPR0t3ZHNFbDlkMjVLNklhUU9yeDJlY1BxNGpIak9nXzV6U1BlRDRxLTdkRExOTG9GZ1kzdzhhdGFTM2gwNWJLUGZUV2M?oc=5",
-      "image": null,
-      "summary": "Diabetes hingga Hipertensi Bisa Tingkatkan Risiko Demensia Vaskular, Ini Penjelasan Dokter Tribunnews.com",
-      "publishedAt": "Fri, 25 Dec 2026 08:52:00 GMT",
-      "source": "Tribunnews.com",
       "color": "#d35400"
     },
     {
@@ -318,42 +347,13 @@
       "color": "#e63a2e"
     },
     {
-      "title": "Perpres Terbaru: Peserta BPJS Tetap Terlindungi 30 Hari Setelah PBI Dinonaktifkan",
-      "url": "https://health.detik.com/berita-detikhealth/d-8813034/perpres-terbaru-peserta-bpjs-tetap-terlindungi-30-hari-setelah-pbi-dinonaktifkan",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2024/06/15/ilustrasi-peserta-bpjs-kesehatan_169.jpeg?w=360&amp;q=90",
-      "summary": "Peserta BPJS Kesehatan PBI yang dinonaktifkan tetap dilindungi selama 30 hari. Perpres 117/2026 memudahkan peralihan ke peserta mandiri tanpa terputus manfaat.",
-      "publishedAt": "Fri, 25 Dec 2026 01:04:27 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
-      "title": "Ramai Kasus Warga Batam, Apa Itu Euthanasia dan Apakah Legal di Indonesia?",
-      "url": "https://health.kompas.com/read/26L24180030068/ramai-kasus-warga-batam-apa-itu-euthanasia-dan-apakah-legal-di-indonesia",
-      "image": "https://asset.kompas.com/crops/bL81RD8Q5mi09sWs65ubNkuyDkQ=/202x0:1231x686/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/12/23/6b2ba55d6eff9.jpg",
-      "summary": "Tiga warga Batam disebut mengajukan euthanasia. Apa itu, dan bagaimana aturan hukumnya di Indonesia?",
-      "publishedAt": "Thu, 24 Dec 2026 11:00:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
-    },
-    {
       "title": "Bagaimana Jam Kerja Berlebih Dapat Mengganggu Kesehatan",
       "url": "https://www.tempo.co/politik/jam-kerja-berlebih-amran-sulaiman-kesehatan-dan-keselamatan-kerja--2311752",
       "image": null,
       "summary": "Bagaimana Jam Kerja Berlebih Dapat Mengganggu Kesehatan Tempo.co",
       "publishedAt": "Thu, 24 Dec 2026 01:30:00 GMT",
       "source": "Tempo.co",
-      "color": "#2c3e50",
-      "trending": true,
-      "trendRank": 10
-    },
-    {
-      "title": "Etomidate dalam Vape Jonathan Frizzy, Ini Risiko Serius bagi Kesehatan",
-      "url": "https://kesehatan.liputan6.com/info-sehat/read/8359188/etomidate-dalam-vape-jonathan-frizzy-ini-risiko-serius-bagi-kesehatan",
-      "image": "https://cdn0-production-images-kly.akamaized.net/guIcjNbZI4CA3Nenwwcx5eIDeyM=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9424885/original/009121300_1797945766-IMG-20261222-WA0148.jpg",
-      "summary": "Kenali bahaya etomidate dalam vape yang dikonsumsi Jonathan Frizzy, mulai dari koma hingga syok adrenal.",
-      "publishedAt": "Wed, 23 Dec 2026 23:00:00 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
+      "color": "#2c3e50"
     },
     {
       "title": "Jawab Tantangan Satu Dekade, BPJS Ketenagakerjaan Gandeng CIMB Niaga Hadirkan Terobosan Akses Pelindungan bagi PMI di Malaysia",
