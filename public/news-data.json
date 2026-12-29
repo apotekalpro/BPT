@@ -1,7 +1,45 @@
 {
-  "crawledAt": "2026-12-28T18:46:29.156Z",
+  "crawledAt": "2026-12-29T06:04:41.080Z",
   "count": 40,
   "articles": [
+    {
+      "title": "Kurang Tidur Berkaitan dengan Penurunan Harapan Hidup, Ini Faktanya",
+      "url": "https://kesehatan.liputan6.com/kesehatan/read/8361295/kurang-tidur-berkaitan-dengan-penurunan-harapan-hidup-ini-faktanya",
+      "image": "https://cdn0-production-images-kly.akamaized.net/uzJUOJLflTZ2IdLktDen7itwAIA=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9417489/original/029872300_1796970635-beautiful-young-woman-covering-her-eyes.jpg",
+      "summary": "Kurang tidur berkaitan dengan penurunan harapan hidup dan peningkatan risiko penyakit kronis. Simak durasi tidur ideal untuk menjaga kesehatan.",
+      "publishedAt": "Tue, 29 Dec 2026 03:00:00 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
+    },
+    {
+      "title": "Konser BTS di Jakarta jadi 'kemenangan' Army dan peluang bagi pelaku usaha – 'Ini bukan rapor kesehatan ekonomi, warga berusaha keras sendiri'",
+      "url": "https://www.tempo.co/internasional/bbc/konser-bts-di-jakarta-jadi-kemenangan-army-dan-peluang-bagi-pelaku-usaha-%E2%80%93-ini-bukan-rapor-kesehatan-ekonomi-warga-berusaha-keras-sendiri-12636",
+      "image": null,
+      "summary": "Konser BTS di Jakarta jadi 'kemenangan' Army dan peluang bagi pelaku usaha – 'Ini bukan rapor kesehatan ekonomi, warga berusaha keras sendiri' Tempo.co",
+      "publishedAt": "Tue, 29 Dec 2026 00:40:00 GMT",
+      "source": "Tempo.co",
+      "color": "#2c3e50"
+    },
+    {
+      "title": "Ayah dan Ibu Punya Diabetes, Benarkah Anak Bakal Menerima 'Warisan', Idap Penyakit Sama?",
+      "url": "https://www.tribunnews.com/kesehatan/7930399/ayah-dan-ibu-punya-diabetes-benarkah-anak-bakal-menerima-warisan-idap-penyakit-sama",
+      "image": "https://asset.tribunnews.com/t8plONFbD8A-IwXqHFJZ5o_S_A8=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/PENYEBAB-DIABETES-Pakai-Insulin.jpg",
+      "summary": "Ketika ayah dan ibu memiliki riwayat diabetes, anak mungkin mulai khawatir akan mengalami penyakit yang sama di kemudian hari.",
+      "publishedAt": "Mon, 28 Dec 2026 21:50:06 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400",
+      "trending": true,
+      "trendRank": 9
+    },
+    {
+      "title": "Konsumsi Asam Folat Saat Hamil, tapi Belum Tentu Cukup? Kenali Pengaruh Genetik",
+      "url": "https://www.tribunnews.com/kesehatan/7930394/konsumsi-asam-folat-saat-hamil-tapi-belum-tentu-cukup-kenali-pengaruh-genetik",
+      "image": "https://asset.tribunnews.com/e80iMmq2r2ND0dlooytVkGWX_EU=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/makanan-tinggi-asam-folat.jpg",
+      "summary": "Kekurangan asam folat dapat meningkatkan risiko cacat tabung saraf janin atau spina bifida.",
+      "publishedAt": "Mon, 28 Dec 2026 18:30:23 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
+    },
     {
       "title": "Bukan Sekadar Turun Berat Badan, Resolusi Kesehatan yang Lebih Penting",
       "url": "https://www.liputan6.com/lifestyle/read/8360991/bukan-sekadar-turun-berat-badan-resolusi-kesehatan-yang-lebih-penting",
@@ -10,6 +48,17 @@
       "publishedAt": "Mon, 28 Dec 2026 13:00:39 GMT",
       "source": "Liputan6.com",
       "color": "#e67e22"
+    },
+    {
+      "title": "BMKG Peringatkan Hujan Lebat di Wilayah RI Besok, Cek Daftarnya",
+      "url": "https://health.detik.com/berita-detikhealth/d-8817394/bmkg-peringatkan-hujan-lebat-di-wilayah-ri-besok-cek-daftarnya",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/10/14/ilustrasi-hujan-1791967214313_169.jpeg?w=360&amp;q=90",
+      "summary": "BMKG mengingatkan potensi hujan lebat di Indonesia pada 29 Desember 2026. 429 Zona Musim telah memasuki musim hujan. Waspada di sejumlah provinsi.",
+      "publishedAt": "Mon, 28 Dec 2026 12:03:33 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e",
+      "trending": true,
+      "trendRank": 1
     },
     {
       "title": "Rutin Olahraga Bantu Tingkatkan Daya Ingat dan Jaga Kesehatan Otak",
@@ -24,7 +73,7 @@
     },
     {
       "title": "Sudut Bibir Pecah-pecah Tak Kunjung Sembuh? Bisa Jadi Ada Jamur",
-      "url": "https://health.kompas.com/read/26L28184500068/sudut-bibir-pecah-pecah-tak-kunjung-sembuh-bisa-jadi-ada-jamur",
+      "url": "https://health.kompas.com/read/26L28184500068/sudut-bibir-pecah-pecah-tak-kunjung-sembuh-bisa-jadi-ada-jamur?source=terkini_artikel",
       "image": "https://asset.kompas.com/crops/p3ZavE-B-hkgCiYDQw9jTZGfZic=/120x80:1080x720/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/12/28/6b31e09841d48.png",
       "summary": "Sudut bibir yang terus pecah-pecah ternyata bisa menjadi tanda peradangan akibat iritasi atau infeksi jamur.",
       "publishedAt": "Mon, 28 Dec 2026 11:45:00 GMT",
@@ -60,7 +109,7 @@
       "source": "Detik Health",
       "color": "#e63a2e",
       "trending": true,
-      "trendRank": 1
+      "trendRank": 6
     },
     {
       "title": "4 Tips Menjaga Sirkulasi Darah Tetap Lancar Selama Perjalanan Liburan Akhir Tahun",
@@ -69,7 +118,27 @@
       "summary": "Liburan diwarnai perjalanan jauh yang meningkatkan risiko trombosis vena dalam. Simak empat cara menjaga sirkulasi darah tetap lancar!",
       "publishedAt": "Mon, 28 Dec 2026 08:21:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b"
+      "color": "#c0392b",
+      "trending": true,
+      "trendRank": 2
+    },
+    {
+      "title": "Benarkah Pakaian Tertentu Bikin Keringat Lebih Bau? Begini Kata Dermatolog",
+      "url": "https://health.detik.com/berita-detikhealth/d-8816859/benarkah-pakaian-tertentu-bikin-keringat-lebih-bau-begini-kata-dermatolog",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2024/03/13/1785806447_169.jpeg?w=360&amp;q=90",
+      "summary": "Pemilihan pakaian memengaruhi bau badan. Bahan yang menyerap keringat penting, dan kebersihan tubuh setelah aktivitas juga perlu diperhatikan.",
+      "publishedAt": "Mon, 28 Dec 2026 08:07:21 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
+      "title": "Kisah Manusia Terjangkung di Dunia, Saat Tubuh Tak Berhenti Tumbuh",
+      "url": "https://health.detik.com/berita-detikhealth/d-8816591/kisah-manusia-terjangkung-di-dunia-saat-tubuh-tak-berhenti-tumbuh",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2022/11/22/kisah-tragis-kematian-pria-tertinggi-dunia-di-usia-22-tahun-6_169.jpeg?w=360&amp;q=90",
+      "summary": "Robert Wadlow tercatat sebagai manusia paling jangkung di dunia sepanjang sejarah, tingginya 2,72 meter. Ia mengalami kondisi langka pada kelenjar pituitari.",
+      "publishedAt": "Mon, 28 Dec 2026 07:09:37 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
     },
     {
       "title": "Mengapa Kolesterol Tetap Tinggi meski Sudah Diet? Ini Penjelasan Dokter - Halaman 3",
@@ -81,15 +150,49 @@
       "color": "#d35400"
     },
     {
+      "title": "Sering Merasa Overthinking, Kapan Harus Konsultasi ke Psikiater?",
+      "url": "https://health.detik.com/berita-detikhealth/d-8816625/sering-merasa-overthinking-kapan-harus-konsultasi-ke-psikiater",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/08/20/ilustrasi-perempuan-overthinking-1787208622952_169.jpeg?w=360&amp;q=90",
+      "summary": "Dokter spesialis jiwa menjelaskan cara mengatasi overthinking. Penting untuk memetakan kondisi dan mengalihkan fokus agar tidak mengganggu aktivitas harian.",
+      "publishedAt": "Mon, 28 Dec 2026 06:07:46 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
+      "title": "Bea-Cukai Ungkap 11.752 Cartridge Rokok Elektronik Mengandung Etomidate di Pekanbaru",
+      "url": "https://www.tempo.co/hukum/bea-cukai-ungkap-11-752-cartridge-rokok-elektronik-mengandung-etomidate-di-pekanbaru-2312295",
+      "image": null,
+      "summary": "Bea-Cukai Ungkap 11.752 Cartridge Rokok Elektronik Mengandung Etomidate di Pekanbaru Tempo.co",
+      "publishedAt": "Mon, 28 Dec 2026 06:02:00 GMT",
+      "source": "Tempo.co",
+      "color": "#2c3e50"
+    },
+    {
+      "title": "Sering Duduk Membungkuk dan Miring Bisa Picu Pegal Berkepanjangan, Ini Penjelasan Dokter - Halaman 2",
+      "url": "https://m.tribunnews.com/kesehatan/7930142/sering-duduk-membungkuk-dan-miring-bisa-picu-pegal-berkepanjangan-ini-penjelasan-dokter?page=2",
+      "image": "https://asset.tribunnews.com/iXISJYLlgAtmdE9zAAofyWsCuxk=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/ilustrasi-milenial-ilustrasi-pekerja-kantoran.jpg",
+      "summary": "Dokter sebut posisi duduk yang tidak ergonomis dapat membuat otot bekerja lebih keras hingga memicu pegal berkepanjangan. - Halaman 2",
+      "publishedAt": "Mon, 28 Dec 2026 05:03:00 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
+    },
+    {
+      "title": "Jelang Libur Akhir Tahun, Kemenkes Siapkan 2.120 Pos Kesehatan di Bandara-Rest Area",
+      "url": "https://health.detik.com/berita-detikhealth/d-8816477/jelang-libur-akhir-tahun-kemenkes-siapkan-2-120-pos-kesehatan-di-bandara-rest-area",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/22/pemeriksaan-kesehatan-sopir-angkutan-umum-digencarkan-jelang-libur-nataru-1797917076818_169.jpeg?w=360&amp;q=90",
+      "summary": "Kemenkes RI siapkan 2.120 pos kesehatan untuk libur Natal 2026 dan Tahun Baru 2027. Layanan medis tersedia di berbagai titik, termasuk bandara-rest area.",
+      "publishedAt": "Mon, 28 Dec 2026 04:46:58 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
       "title": "Pubertas Dini Anak Ada 2 Jenis, Sumber Hormonnya Berbeda",
       "url": "https://health.kompas.com/read/26L28113831668/pubertas-dini-anak-ada-2-jenis-sumber-hormonnya-berbeda?source=wp_terkini",
       "image": "https://asset.kompas.com/crops/VqxQDgyqiGsdkpE3PktxIcsHm-c=/0x0:780x390/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2013/09/16/1110166shutterstock-148300019780x390.jpg",
       "summary": "Tanda pubertas dini bisa tampak serupa, tetapi sumber hormonnya berbeda. Simak penjelasan dokter endokrinologi anak.",
       "publishedAt": "Mon, 28 Dec 2026 04:38:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b",
-      "trending": true,
-      "trendRank": 2
+      "color": "#c0392b"
     },
     {
       "title": "120 Nasihat Islami tentang Menjaga Hati dari Rasa Iri dan Dengki agar Tenang dan Terhindar Penyakit Batin",
@@ -179,6 +282,15 @@
       "color": "#c0392b"
     },
     {
+      "title": "Pantang Menyerah! Separuh Tubuh Pria Ini Diamputasi, tapi Tetap Aktif Olahraga-Diving",
+      "url": "https://health.detik.com/true-story/d-8815872/pantang-menyerah-separuh-tubuh-pria-ini-diamputasi-tapi-tetap-aktif-olahraga-diving",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/27/loren-schauers-1798360790307_169.jpeg?w=360&amp;q=90",
+      "summary": "Loren Schauers harus menjalani operasi besar yang membuat setengah bagian tubuhnya diamputasi akibat kecelakaan. Namun, itu tak membuatnya menyerah!",
+      "publishedAt": "Sun, 27 Dec 2026 12:02:39 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
       "title": "6 Faktor yang Bisa Ganggu Kualitas Tidur, Bukan Cicilan Rumah",
       "url": "https://kesehatan.liputan6.com/info-sehat/read/8360415/6-faktor-yang-bisa-ganggu-kualitas-tidur-bukan-cicilan-rumah",
       "image": "https://cdn0-production-images-kly.akamaized.net/M1LXGiXDHqZrB4xOaieVDkOaOjA=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9380802/original/083209000_1792738882-slaapwijsheid-nl-mHWmTL_EtLQ-unsplash.jpg",
@@ -198,7 +310,7 @@
     },
     {
       "title": "Salah sayatan bisa membuat seseorang kehilangan kemampuan berbahasa – Bagaimana ahli bedah otak menjaga kemampuan bicara pasien?",
-      "url": "https://www.tempo.co/internasional/bbc/salah-sayatan-bisa-membuat-seseorang-kehilangan-kemampuan-berbahasa-%E2%80%93-bagaimana-ahli-bedah-otak-menjaga-kemampuan-bicara-pasien-12632",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNd0JlWGdwWFIxc2pXTnozUmNZUFc4NHIzczlYMG5JTkd5NjBENUxIX3FCbmNPR0VsS2dVV1ZvaW9WeFEzdnQydklFbldUQk93cTd1UGUya3NyNHZXWWRxeUh2WVByZHRiSFVZMFJNZ2FxQ2tzTXlRMDBncDJfalRoZEJWNFUxY1E4RDRrYkFOTTNGMGFtUURiMnNsM0dxLWlSblJiUWtiZE5IYlRWdVh0N002NGtLNjZ4THlLLTBsLTRLOEpmSFZtVEI5b0U3RlJZc0hBa2tLbW12VkI1ZUtOd0ZBNXN1ZXdhMEc3dlF1aktOOURhT3dsMFF4SFgwME5wX1NUYU91Tkk5Y0Nv?oc=5",
       "image": null,
       "summary": "Salah sayatan bisa membuat seseorang kehilangan kemampuan berbahasa – Bagaimana ahli bedah otak menjaga kemampuan bicara pasien? Tempo.co",
       "publishedAt": "Sun, 27 Dec 2026 09:55:00 GMT",
@@ -212,35 +324,6 @@
       "summary": "Unggahan soal kalazion akibat penggunaan cluster lashes ramai dibagikan di socmed. Seorang menceritakan pengalamannya operasi mata karena masalah tersebut.",
       "publishedAt": "Sun, 27 Dec 2026 08:09:53 GMT",
       "source": "Detik Health",
-      "color": "#e63a2e",
-      "trending": true,
-      "trendRank": 6
-    },
-    {
-      "title": "Apa Bedanya Makan Banyak karena Eating Disorder Vs Memang Doyan?",
-      "url": "https://health.detik.com/berita-detikhealth/d-8815553/apa-bedanya-makan-banyak-karena-eating-disorder-vs-memang-doyan",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2022/12/29/makan-bareng-teman-ternyata-membuat-wanita-mengasup-kalori-lebih-banyak-1_169.jpeg?w=360&amp;q=90",
-      "summary": "Makan berlebihan dapat menjadi salah satu tanda eating disorder. Namun, apa ya bedanya makan banyak tapi karena memang doyan?",
-      "publishedAt": "Sun, 27 Dec 2026 07:15:24 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
-      "title": "Kenali Tanda-tanda Post-Holiday Blues, Banyak Dialami saat Liburan Berakhir",
-      "url": "https://health.detik.com/berita-detikhealth/d-8815094/kenali-tanda-tanda-post-holiday-blues-banyak-dialami-saat-liburan-berakhir",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2024/03/13/1502270689_169.jpeg?w=360&amp;q=90",
-      "summary": "Sesuai namanya, post holiday blues sering muncul di hari-hari pertama masuk kerja seusai libur panjang berakhir. Apa saja tanda-tanda yang bisa dikenali?",
-      "publishedAt": "Sun, 27 Dec 2026 05:09:07 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
-      "title": "Viral Tren Minum Air Hangat, Benarkah Bikin Sehat?",
-      "url": "https://health.detik.com/berita-detikhealth/d-8815091/viral-tren-minum-air-hangat-benarkah-bikin-sehat",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2024/03/12/1224357776_169.jpeg?w=360&amp;q=90",
-      "summary": "Sempat terpikir ada di suhu berapa minum air dikatakan lebih sehat? Apakah minum air dingin tak sama khasiatnya?",
-      "publishedAt": "Sun, 27 Dec 2026 04:09:12 GMT",
-      "source": "Detik Health",
       "color": "#e63a2e"
     },
     {
@@ -250,18 +333,7 @@
       "summary": "Psikolog menekankan pentingnya pendampingan korban dan pelaku bullying serta keterlibatan orang tua untuk mencegah perundungan berulang.",
       "publishedAt": "Sun, 27 Dec 2026 03:45:00 GMT",
       "source": "Tribunnews.com",
-      "color": "#d35400",
-      "trending": true,
-      "trendRank": 9
-    },
-    {
-      "title": "Kopi Tak Selalu Efektif Usir Kantuk, Tak Disarankan Jadi Andalan saat Berkendara",
-      "url": "https://health.detik.com/berita-detikhealth/d-8815089/kopi-tak-selalu-efektif-usir-kantuk-tak-disarankan-jadi-andalan-saat-berkendara",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2025/03/31/1754004169-1743416748208_169.jpeg?w=360&amp;q=90",
-      "summary": "Banyak orang mengandalkan secangkir kopi untuk menangkal kantuk saat menempuh perjalanan jauh. Namun sebenarnya cara ini belum tentu efektif.",
-      "publishedAt": "Sun, 27 Dec 2026 03:09:42 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
+      "color": "#d35400"
     },
     {
       "title": "Akses Digital Sesuai Usia Bantu Lindungi Kesehatan Mental Anak",
@@ -271,33 +343,6 @@
       "publishedAt": "Sun, 27 Dec 2026 01:01:32 GMT",
       "source": "Liputan6.com",
       "color": "#e67e22"
-    },
-    {
-      "title": "Kenali Alternatif Karbohidrat Selain Nasi untuk Perkarya Rasa di Piringmu",
-      "url": "https://jogja.tribunnews.com/kesehatan/1231393/kenali-alternatif-karbohidrat-selain-nasi-untuk-perkarya-rasa-di-piringmu",
-      "image": "https://asset.tribunnews.com/nKYsXNSpN-OccM1w3lW0OHhYSOM=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jogja/foto/bank/originals/singkong-goreng-renyah.jpg",
-      "summary": "Meragamkan jenis makanan adalah upaya memamahi hak atas pangan, mengusahakan keberlanjutan pangan, dan upaya mencapai kedaulatan pangan.",
-      "publishedAt": "Sat, 26 Dec 2026 11:47:09 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
-    },
-    {
-      "title": "Mata Gelap dan Kliyengan Saat Berdiri? Bisa Jadi Tanda Tensi Drop Mendadak",
-      "url": "https://health.detik.com/berita-detikhealth/d-8814762/mata-gelap-dan-kliyengan-saat-berdiri-bisa-jadi-tanda-tensi-drop-mendadak",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2024/11/06/ilustrasi-stroke-vertigo-atau-pusing_169.jpeg?w=360&amp;q=90",
-      "summary": "Pernah merasakan mata tiba-tiba gelap dan kliyengan saat berdiri? Perlu diwaspadai, bisa jadi itu tanda tensi darahmu dalam kondisi drop mendadak.",
-      "publishedAt": "Sat, 26 Dec 2026 11:04:54 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
-      "title": "Polisi Sebut Enji Positif Amphetamine-Methamphetamine, Kenali Bahayanya ke Tubuh",
-      "url": "https://health.detik.com/berita-detikhealth/d-8814723/polisi-sebut-enji-positif-amphetamine-methamphetamine-kenali-bahayanya-ke-tubuh",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/potret-enji-dihadirkan-dalam-olah-tkp-kasus-kematian-pengusaha-di-depok-1797833872495_169.jpeg?w=360&amp;q=90",
-      "summary": "Polisi mengungkapkan Henry Baskoro Hendarso atau Enji menjalani tes urine. Hasilnya, ditemukan adanya zat amphetamine dan methamphetamine di tubuhnya.",
-      "publishedAt": "Sat, 26 Dec 2026 10:33:13 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
     },
     {
       "title": "Sumber penularan virus MERS di China masih menjadi misteri – 'Perlu ditangani dengan sangat hati-hati'",
@@ -311,40 +356,13 @@
       "trendRank": 10
     },
     {
-      "title": "Wisata Kuliner Saat Liburan Berujung Diare, Kenali Tanda Harus ke Dokter",
-      "url": "https://kesehatan.liputan6.com/info-sehat/read/8360323/wisata-kuliner-saat-liburan-berujung-diare-kenali-tanda-harus-ke-dokter",
-      "image": "https://cdn0-production-images-kly.akamaized.net/lA2gU-7IBArU1SppYRcGT95E434=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4308837/original/035709300_1675154336-Untitled_design-2.jpg",
-      "summary": "Cek kondisi dalam 1x24 jam saat diare. Jika alami kondisi berikut segera ke IGD atau dokter.",
-      "publishedAt": "Sat, 26 Dec 2026 07:00:21 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
-    },
-    {
       "title": "Alasan Kemenkes Periksa Medsos Pelamar CPNS 2026",
-      "url": "https://www.tempo.co/politik/alasan-kemenkes-periksa-medsos-pelamar-cpns-2026-2312045",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdzRtS3ItMmd5TXpldy1TeFBXZ0RUeGdIZklKdTBOdlJfSXVtYUtpbG85R3ktMWhhUTZMMTBEeGM0aG9zMlRHdjA5dkVTTjNERjVtX3JTcUF2YkxCVk92LVFqQl9mTERUQktDZWY0UHlobkNfenR3aDFYdU52MDhvQnowbHBmUndSZ09WaGln?oc=5",
       "image": null,
       "summary": "Alasan Kemenkes Periksa Medsos Pelamar CPNS 2026 Tempo.co",
       "publishedAt": "Sat, 26 Dec 2026 06:40:00 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50"
-    },
-    {
-      "title": "Musim Hujan Bikin Kulit Rentan Infeksi, Dokter Ungkap Bahaya Pakaian Lembap - Halaman 4",
-      "url": "https://m.tribunnews.com/kesehatan/7929613/musim-hujan-bikin-kulit-rentan-infeksi-dokter-ungkap-bahaya-pakaian-lembap?page=4",
-      "image": "https://asset.tribunnews.com/eYeAoHwQ7rfJixaMwbXKZ5La1Q8=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/Cuaca-hujan-deras-2323.jpg",
-      "summary": "Musim hujan tidak hanya membuat pakaian lebih sulit kering, tetapi juga dapat meningkatkan risiko munculnya berbagai masalah kesehatan kulit. - Halaman 4",
-      "publishedAt": "Sat, 26 Dec 2026 04:39:00 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
-    },
-    {
-      "title": "3 Kasus MERS Terdeteksi di China, WHO Temukan Kemiripan dengan Virus pada Unta di Kazakhstan",
-      "url": "https://www.tribunnews.com/kesehatan/7929538/3-kasus-mers-terdeteksi-di-china-who-temukan-kemiripan-dengan-virus-pada-unta-di-kazakhstan",
-      "image": "https://asset.tribunnews.com/p1NICnwDXR0D4SNcyBc-lnM6McU=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/merschina11111.jpg",
-      "summary": "Tiga pasien MERS di Xinjiang terkonfirmasi terinfeksi virus, sumber penularan masih diselidiki.",
-      "publishedAt": "Fri, 25 Dec 2026 17:51:31 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
     },
     {
       "title": "Bagaimana Jam Kerja Berlebih Dapat Mengganggu Kesehatan",
@@ -356,29 +374,11 @@
       "color": "#2c3e50"
     },
     {
-      "title": "Jawab Tantangan Satu Dekade, BPJS Ketenagakerjaan Gandeng CIMB Niaga Hadirkan Terobosan Akses Pelindungan bagi PMI di Malaysia",
-      "url": "https://www.tempo.co/politik/jawab-tantangan-satu-dekade-bpjs-ketenagakerjaan-gandeng-cimb-niaga-hadirkan-terobosan-akses-pelindungan-bagi-pmi-di-malaysia-2311629",
-      "image": null,
-      "summary": "Jawab Tantangan Satu Dekade, BPJS Ketenagakerjaan Gandeng CIMB Niaga Hadirkan Terobosan Akses Pelindungan bagi PMI di Malaysia Tempo.co",
-      "publishedAt": "Wed, 23 Dec 2026 03:38:00 GMT",
-      "source": "Tempo.co",
-      "color": "#2c3e50"
-    },
-    {
       "title": "Indonesian Youth Council for Tactical Changes Ajak Orang Muda Bersuara Hadapi Paparan Rokok di Tempat Umum",
       "url": "https://www.tempo.co/gaya-hidup/indonesian-youth-council-for-tactical-changes-ajak-orang-muda-bersuara-hadapi-paparan-rokok-di-tempat-umum-2311449",
       "image": null,
       "summary": "Indonesian Youth Council for Tactical Changes Ajak Orang Muda Bersuara Hadapi Paparan Rokok di Tempat Umum Tempo.co",
       "publishedAt": "Tue, 22 Dec 2026 08:20:00 GMT",
-      "source": "Tempo.co",
-      "color": "#2c3e50"
-    },
-    {
-      "title": "Mengurangi Konsumsi Gula Sejak Usia Dini, Turunkan Risiko Kanker",
-      "url": "https://www.tempo.co/internasional/dw/mengurangi-konsumsi-gula-sejak-usia-dini-turunkan-risiko-kanker-12770",
-      "image": null,
-      "summary": "Mengurangi Konsumsi Gula Sejak Usia Dini, Turunkan Risiko Kanker Tempo.co",
-      "publishedAt": "Tue, 22 Dec 2026 03:22:00 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50"
     }
