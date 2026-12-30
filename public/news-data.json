@@ -1,7 +1,40 @@
 {
-  "crawledAt": "2026-12-30T05:10:04.371Z",
+  "crawledAt": "2026-12-30T11:37:54.115Z",
   "count": 40,
   "articles": [
+    {
+      "title": "8 Manfaat Jus Wortel dan Jeruk bagi Kesehatan Tubuh",
+      "url": "https://kesehatan.liputan6.com/info-sehat/read/8361697/8-manfaat-jus-wortel-dan-jeruk-bagi-kesehatan-tubuh",
+      "image": "https://cdn1-production-images-kly.akamaized.net/lQ7SuKaHM9eA2hM-ddygwMigqDM=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4562803/original/027879600_1693820807-josh-millgate-Ddenqo3Fx9Y-unsplash.jpg",
+      "summary": "Jus wortel dan jeruk kaya vitamin serta antioksidan yang membantu menjaga kesehatan tubuh setiap hari.",
+      "publishedAt": "Wed, 30 Dec 2026 10:00:00 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 3
+    },
+    {
+      "title": "Tren Hiking untuk Healing, Ini Manfaat Alam bagi Kesehatan Tubuh dan Pikiran",
+      "url": "https://www.liputan6.com/lifestyle/read/8358558/tren-hiking-untuk-healing-ini-manfaat-alam-bagi-kesehatan-tubuh-dan-pikiran",
+      "image": "https://cdn1-production-images-kly.akamaized.net/4W4lPxhDLKtXokcwVD1MKgLhC3Y=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/3255691/original/075926700_1601602751-art-of-hoping-OE88GEKiJ94-unsplash.jpg",
+      "summary": "Paparan alam saat hiking bukan hanya memberikan pengalaman menyenangkan, tetapi juga memicu respons biologis yang berdampak positif bagi tubuh.",
+      "publishedAt": "Wed, 30 Dec 2026 07:00:00 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 8
+    },
+    {
+      "title": "4 Daerah Ini Jadi Lokasi Uji Coba KRIS JKN Mulai 1 Januari 2027",
+      "url": "https://health.detik.com/berita-detikhealth/d-8819627/4-daerah-ini-jadi-lokasi-uji-coba-kris-jkn-mulai-1-januari-2027",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2024/06/15/ilustrasi-peserta-bpjs-kesehatan_169.jpeg?w=360&amp;q=90",
+      "summary": "Kemenkes akan memulai uji coba KRIS bagi peserta Jaminan Kesehatan Nasional (JKN) pada 1 Januari 2027. Uji coba ini akan dilaksanakan di empat wilayah.",
+      "publishedAt": "Wed, 30 Dec 2026 04:23:02 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e",
+      "trending": true,
+      "trendRank": 1
+    },
     {
       "title": "Berita Terbaru Tentang Produk Kesehatan Hari Ini 30 Desember 2026",
       "url": "https://www.tempo.co/tag/produk-kesehatan",
@@ -31,7 +64,9 @@
       "summary": "Kelas Rawat Inap Standar (KRIS) akan mulai diuji coba pada 1 Januari 2027 dengan menerapkan 12 kriteria minimum bagi seluruh peserta JKN.",
       "publishedAt": "Wed, 30 Dec 2026 01:26:27 GMT",
       "source": "Detik Health",
-      "color": "#e63a2e"
+      "color": "#e63a2e",
+      "trending": true,
+      "trendRank": 6
     },
     {
       "title": "Penelitian Menunjukkan Tambahan Durasi Sekolah Kurangi Risiko Demensia",
@@ -94,6 +129,15 @@
       "color": "#c0392b"
     },
     {
+      "title": "Demam Berdarah Bisa Menyerang Semua Usia, Dokter Ingatkan Risiko pada Ibu Hamil dan Lansia - Halaman 4",
+      "url": "https://m.tribunnews.com/kesehatan/7930723/demam-berdarah-bisa-menyerang-semua-usia-dokter-ingatkan-risiko-pada-ibu-hamil-dan-lansia?page=4",
+      "image": "https://asset.tribunnews.com/Cn_c_LUzxho7MJVJkGvWMfVVYlI=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/ilustrasi-nyamuk-demam-berdarah-dangue.jpg",
+      "summary": "Demam berdarah dengue (DBD) menjadi salah satu penyakit yang perlu diwaspadai oleh masyarakat dari berbagai kelompok usia. - Halaman 4",
+      "publishedAt": "Tue, 29 Dec 2026 09:31:00 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
+    },
+    {
       "title": "FDA AS Hentikan Izin Darurat Alat Tes hingga Pelindung COVID-19",
       "url": "https://health.detik.com/berita-detikhealth/d-8818599/fda-as-hentikan-izin-darurat-alat-tes-hingga-pelindung-covid-19",
       "image": "https://akcdn.detik.net.id/community/media/visual/2022/02/25/ilustrasi-tes-covid_169.jpeg?w=360&amp;q=90",
@@ -127,9 +171,7 @@
       "summary": "Fenomena jasa pura-pura nonton konser BTS menciptakan pertanyaan tentang validasi sosial. Psikolog menjelaskan dampak FOMO dan kebutuhan akan pengakuan.",
       "publishedAt": "Tue, 29 Dec 2026 06:04:04 GMT",
       "source": "Detik Health",
-      "color": "#e63a2e",
-      "trending": true,
-      "trendRank": 1
+      "color": "#e63a2e"
     },
     {
       "title": "Kaleidoskop 2026: 5 Isu Kesehatan dari Superflu hingga Stevia",
@@ -147,9 +189,7 @@
       "summary": "Dukungan suami saat istri menonton konser K-pop ternyata bukan hanya soal perhatian. Psikiater mengungkapkan hal ini mencerminkan relasi yang dewasa.",
       "publishedAt": "Tue, 29 Dec 2026 03:30:53 GMT",
       "source": "Detik Health",
-      "color": "#e63a2e",
-      "trending": true,
-      "trendRank": 6
+      "color": "#e63a2e"
     },
     {
       "title": "Kurang Tidur Berkaitan dengan Penurunan Harapan Hidup, Ini Faktanya",
@@ -194,20 +234,7 @@
       "summary": "Kenali kebiasaan sederhana yang dapat dijadikan resolusi tahun baru untuk menjaga kesehatan tubuh dan pikiran sepanjang tahun.",
       "publishedAt": "Mon, 28 Dec 2026 13:00:39 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22",
-      "trending": true,
-      "trendRank": 8
-    },
-    {
-      "title": "Rutin Olahraga Bantu Tingkatkan Daya Ingat dan Jaga Kesehatan Otak",
-      "url": "https://kesehatan.liputan6.com/diet-dan-kebugaran/read/8361264/rutin-olahraga-bantu-tingkatkan-daya-ingat-dan-jaga-kesehatan-otak",
-      "image": "https://cdn1-production-images-kly.akamaized.net/I9I6JZT3iePyjbf-YbrEMpFo6t4=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4585278/original/071235300_1695378943-chander-r-AtfA8NDgpKA-unsplash.jpg",
-      "summary": "Rutin berolahraga, mulai dari jalan kaki hingga tai chi, dapat membantu menjaga daya ingat dan kesehatan otak.",
-      "publishedAt": "Mon, 28 Dec 2026 12:00:00 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22",
-      "trending": true,
-      "trendRank": 3
+      "color": "#e67e22"
     },
     {
       "title": "Sudut Bibir Pecah-pecah Tak Kunjung Sembuh? Bisa Jadi Ada Jamur",
@@ -220,9 +247,9 @@
     },
     {
       "title": "Unik, Dokter Gigi di Meksiko Terima Pembayaran Pakai Kartu Pokemon",
-      "url": "https://www.liputan6.com/global/read/8361236/unik-dokter-gigi-di-meksiko-terima-pembayaran-pakai-kartu-pokemon",
-      "image": "https://cdn1-production-images-kly.akamaized.net/P1EHOMcrP77K9mLplQNIwnLmdJU=/0x0:0x0/1200x675/filters:quality(75):strip_icc():format(jpeg):watermark(kly-media-production/assets/images/watermarks/liputan6/watermark-gray-landscape-new.png,1100,20,0)/kly-media-production/medias/2876832/original/026833000_1565261516-pokemon-04.jpg",
-      "summary": "Nantinya, pasien yang melakukan tindakan di dokter gigi ini akan diberikan diskon sesuai kartu yang dibawa.",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNalh1NWEtZkthZkVtRGxab2xxUVdpNUNiZWV3SW5jNGtpOGNBMy0tckNQUTFnWjJ5MW9TQXFqNTBmaWhFX214aFFYZklqcFFWNGR0eno3U09PODBGWGFBbE5RcE52MGJjRTVaRHlmdmloX3N6U2wteHZGSEh3b09fd3RqQ0FrNktRdGZvdmljY2ZoM3FWZGUtWlpwYWxUZlVQUnNKNURxeUNYcDBVNDVF0gGkAUFVX3lxTE1JcDFaRVh0TGVqZEVaN0JpOGQ3RHIzSTBpWEJ3ZXRzaVdZckpuQmxPZWJKSHRJUzhVa08tbzh3RllqRXEwdFpWSTlyZnpuNlBUcVJ3ODlQc0RNUVNFVFl3dk5lNmlhbFRCb3BqSGkzLVdCOVJhYzFWWnhUOFdRU3hDUHdiSG52b1ZEVFBnYktJRzdONEFncmR4SWFjSW02LWFEc3Ey?oc=5",
+      "image": null,
+      "summary": "Unik, Dokter Gigi di Meksiko Terima Pembayaran Pakai Kartu Pokemon Liputan6.com",
       "publishedAt": "Mon, 28 Dec 2026 11:35:00 GMT",
       "source": "Liputan6.com",
       "color": "#e67e22"
@@ -246,15 +273,6 @@
       "color": "#e63a2e"
     },
     {
-      "title": "Rumah Berantakan Bisa Picu Stres, Ini Manfaat Rutin Bersih-Bersih",
-      "url": "https://kesehatan.liputan6.com/psikologi/read/8361104/rumah-berantakan-bisa-picu-stres-ini-manfaat-rutin-bersih-bersih",
-      "image": "https://cdn1-production-images-kly.akamaized.net/wfJ_zoB3KVH-KcOthMbbi-XdEBM=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/3068721/original/058897500_1583385348-volha-flaxeco-jCPL0oxBhB0-unsplash.jpg",
-      "summary": "Rumah berantakan dapat memicu stres. Ketahui manfaat bersih-bersih rumah bagi kesehatan mental.",
-      "publishedAt": "Mon, 28 Dec 2026 10:00:00 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
-    },
-    {
       "title": "4 Tips Menjaga Sirkulasi Darah Tetap Lancar Selama Perjalanan Liburan Akhir Tahun",
       "url": "https://health.kompas.com/read/26L28152100068/4-tips-menjaga-sirkulasi-darah-tetap-lancar-selama-perjalanan-liburan-akhir-tahun",
       "image": "https://asset.kompas.com/crops/o6aLM9oGMU6h8bi6HhFjeMVG1KI=/187x0:5133x3297/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/03/17/69b8e43e33a16.jpg",
@@ -273,15 +291,6 @@
       "color": "#e63a2e"
     },
     {
-      "title": "Kisah Manusia Terjangkung di Dunia, Saat Tubuh Tak Berhenti Tumbuh",
-      "url": "https://health.detik.com/berita-detikhealth/d-8816591/kisah-manusia-terjangkung-di-dunia-saat-tubuh-tak-berhenti-tumbuh",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2022/11/22/kisah-tragis-kematian-pria-tertinggi-dunia-di-usia-22-tahun-6_169.jpeg?w=360&amp;q=90",
-      "summary": "Robert Wadlow tercatat sebagai manusia paling jangkung di dunia sepanjang sejarah, tingginya 2,72 meter. Ia mengalami kondisi langka pada kelenjar pituitari.",
-      "publishedAt": "Mon, 28 Dec 2026 07:09:37 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
       "title": "Sering Merasa Overthinking, Kapan Harus Konsultasi ke Psikiater?",
       "url": "https://health.detik.com/berita-detikhealth/d-8816625/sering-merasa-overthinking-kapan-harus-konsultasi-ke-psikiater",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/08/20/ilustrasi-perempuan-overthinking-1787208622952_169.jpeg?w=360&amp;q=90",
@@ -289,15 +298,6 @@
       "publishedAt": "Mon, 28 Dec 2026 06:07:46 GMT",
       "source": "Detik Health",
       "color": "#e63a2e"
-    },
-    {
-      "title": "Bea-Cukai Ungkap 11.752 Cartridge Rokok Elektronik Mengandung Etomidate di Pekanbaru",
-      "url": "https://www.tempo.co/hukum/bea-cukai-ungkap-11-752-cartridge-rokok-elektronik-mengandung-etomidate-di-pekanbaru-2312295",
-      "image": null,
-      "summary": "Bea-Cukai Ungkap 11.752 Cartridge Rokok Elektronik Mengandung Etomidate di Pekanbaru Tempo.co",
-      "publishedAt": "Mon, 28 Dec 2026 06:02:00 GMT",
-      "source": "Tempo.co",
-      "color": "#2c3e50"
     },
     {
       "title": "120 Nasihat Islami tentang Menjaga Hati dari Rasa Iri dan Dengki agar Tenang dan Terhindar Penyakit Batin",
@@ -329,13 +329,13 @@
       "trendRank": 10
     },
     {
-      "title": "Hamil Anak Kedua, Jennifer Coppen Pilih Istirahat dan Tunda Pekerjaan demi Kesehatan",
-      "url": "https://wow.tribunnews.com/kesehatan/422923/hamil-anak-kedua-jennifer-coppen-pilih-istirahat-dan-tunda-pekerjaan-demi-kesehatan",
-      "image": "https://asset.tribunnews.com/FHk6i_OyRNiuBaYviOCnRpKlRdk=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/wow/foto/bank/originals/TIMNAS-JUARA-Jennifer-Coppen-bahagia-usai-menyaksikan-sang-suami-Justin-Hubner-berlaga.jpg",
-      "summary": "Jennifer Coppen memilih membatasi aktivitas dan menunda pekerjaan demi menjaga kehamilan anak keduanya yang memasuki bulan keempat.",
-      "publishedAt": "Mon, 28 Dec 2026 00:53:03 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
+      "title": "Seperti Apa Perubahan Sistem Rawat Inap KRIS BPJS pada 2027?",
+      "url": "https://www.tempo.co/politik/seperti-apa-perubahan-sistem-rawat-inap-kris-bpjs-pada-2027--2312244",
+      "image": null,
+      "summary": "Seperti Apa Perubahan Sistem Rawat Inap KRIS BPJS pada 2027? Tempo.co",
+      "publishedAt": "Mon, 28 Dec 2026 01:57:00 GMT",
+      "source": "Tempo.co",
+      "color": "#2c3e50"
     },
     {
       "title": "Kasus MERS Muncul Lagi, Jemaah Umrah Wajib Waspada Tanpa Panik, Ini Panduan Agar Ibadah Aman",
