@@ -1,5 +1,5 @@
 {
-  "crawledAt": "2026-12-31T11:59:31.921Z",
+  "crawledAt": "2026-12-31T16:07:01.317Z",
   "count": 40,
   "articles": [
     {
@@ -19,6 +19,17 @@
       "publishedAt": "Thu, 31 Dec 2026 04:29:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b"
+    },
+    {
+      "title": "Video: Kata Dokter soal Pijat, Atasi Pegal Usai Perjalanan Jauh",
+      "url": "https://health.detik.com/detiktv/d-8821089/video-kata-dokter-soal-pijat-atasi-pegal-usai-perjalanan-jauh",
+      "image": "https://awsimages.detik.net.id/api/wm/2026/12/30/dr-fauzan-illavi-sppd-1798647650916_169.jpeg?w=1200",
+      "summary": "Sekalipun cuma duduk sepanjang perjalanan, berkendara jarak jauh pasti terasa melelahkan. Apa saja dampaknya bagi tubuh dan benarkah pijat efektif mengatasinya?",
+      "publishedAt": "Thu, 31 Dec 2026 03:01:20 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e",
+      "trending": true,
+      "trendRank": 1
     },
     {
       "title": "Pengobatan HIV Semakin Berkembang, dari Banyak Pil Menjadi Satu Tablet",
@@ -65,7 +76,9 @@
       "summary": "Kemendukbangga Menguatkan Keluarga Sepanjang 2026: Pemenuhan Gizi Ibu Hamil hingga Sekolah Lansia Tempo.co",
       "publishedAt": "Wed, 30 Dec 2026 12:47:00 GMT",
       "source": "Tempo.co",
-      "color": "#2c3e50"
+      "color": "#2c3e50",
+      "trending": true,
+      "trendRank": 10
     },
     {
       "title": "Sering Minum Kopi dan Susu? Dokter Ungkap Kebiasaan yang Bisa Menghambat Penyerapan Zat Besi - Halaman 4",
@@ -88,15 +101,6 @@
       "trendRank": 8
     },
     {
-      "title": "Tanda Fungsi Ginjal Mulai Menurun, Waspadai Gejala yang Muncul - Halaman 3",
-      "url": "https://m.tribunnews.com/kesehatan/7931095/tanda-fungsi-ginjal-mulai-menurun-waspadai-gejala-yang-muncul?page=3",
-      "image": "https://asset.tribunnews.com/VDtkI2K7-TShwomxa7LL5CPcLH8=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/Cek-kesehatan-gratis-di-Colomadu-Tohudan.jpg",
-      "summary": "Kenali tanda fungsi ginjal mulai menurun, mulai dari tubuh mudah lemas, wajah bengkak, mual, muntah, hingga kulit terasa gatal, ini penjelasan dokter. - Halaman 3",
-      "publishedAt": "Wed, 30 Dec 2026 07:22:00 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
-    },
-    {
       "title": "Tren Hiking untuk Healing, Ini Manfaat Alam bagi Kesehatan Tubuh dan Pikiran",
       "url": "https://www.liputan6.com/lifestyle/read/8358558/tren-hiking-untuk-healing-ini-manfaat-alam-bagi-kesehatan-tubuh-dan-pikiran",
       "image": "https://cdn1-production-images-kly.akamaized.net/4W4lPxhDLKtXokcwVD1MKgLhC3Y=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/3255691/original/075926700_1601602751-art-of-hoping-OE88GEKiJ94-unsplash.jpg",
@@ -108,22 +112,13 @@
     {
       "title": "Pulang Konser BTS Kok Malah Sedih? Psikiater Singgung Kondisi Ini",
       "url": "https://health.detik.com/berita-detikhealth/d-8819808/pulang-konser-bts-kok-malah-sedih-psikiater-singgung-kondisi-ini",
-      "image": "https://awsimages.detik.net.id/api/wm/2026/12/27/bts-1798328082815_169.jpeg?w=1200",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/27/bts-1798328082815_169.jpeg?w=360&amp;q=90",
       "summary": "Kemarin teriak bareng puluhan ribu ARMY di venue, hari ini mendadak lebih sensitif dan sedih. Ternyata, kondisi ini bisa dijelaskan secara medis.",
       "publishedAt": "Wed, 30 Dec 2026 06:03:23 GMT",
       "source": "Detik Health",
       "color": "#e63a2e",
       "trending": true,
-      "trendRank": 1
-    },
-    {
-      "title": "4 Daerah Ini Jadi Lokasi Uji Coba KRIS JKN Mulai 1 Januari 2027",
-      "url": "https://health.detik.com/berita-detikhealth/d-8819627/4-daerah-ini-jadi-lokasi-uji-coba-kris-jkn-mulai-1-januari-2027",
-      "image": "https://awsimages.detik.net.id/api/wm/2024/06/15/ilustrasi-peserta-bpjs-kesehatan_169.jpeg?w=1200",
-      "summary": "Kemenkes akan memulai uji coba KRIS bagi peserta Jaminan Kesehatan Nasional (JKN) pada 1 Januari 2027. Uji coba ini akan dilaksanakan di empat wilayah.",
-      "publishedAt": "Wed, 30 Dec 2026 04:23:02 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
+      "trendRank": 6
     },
     {
       "title": "Berita Terbaru Tentang Produk Kesehatan Hari Ini 30 Desember 2026",
@@ -155,15 +150,6 @@
       "color": "#c0392b",
       "trending": true,
       "trendRank": 2
-    },
-    {
-      "title": "Mulai 2027, Pasien JKN Bakal Nikmati Ruang Rawat Inap dengan 12 Standar KRIS",
-      "url": "https://health.detik.com/berita-detikhealth/d-8819380/mulai-2027-pasien-jkn-bakal-nikmati-ruang-rawat-inap-dengan-12-standar-kris",
-      "image": "https://awsimages.detik.net.id/api/wm/2024/05/29/ilustrasi-program-bpjs-kesehatan_169.jpeg?w=1200",
-      "summary": "Kelas Rawat Inap Standar (KRIS) akan mulai diuji coba pada 1 Januari 2027 dengan menerapkan 12 kriteria minimum bagi seluruh peserta JKN.",
-      "publishedAt": "Wed, 30 Dec 2026 01:26:27 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
     },
     {
       "title": "Penelitian Menunjukkan Tambahan Durasi Sekolah Kurangi Risiko Demensia",
@@ -202,6 +188,15 @@
       "publishedAt": "Tue, 29 Dec 2026 12:18:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b"
+    },
+    {
+      "title": "Mengapa DBD Banyak Terjadi saat Musim Hujan? Dokter Ungkap Penyebabnya - Halaman 4",
+      "url": "https://m.tribunnews.com/kesehatan/7930791/mengapa-dbd-banyak-terjadi-saat-musim-hujan-dokter-ungkap-penyebabnya?page=4",
+      "image": "https://asset.tribunnews.com/Du5HJs1Jbo19Yt_5Ft0kU74ARkA=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/ilustrasi-nyamuk-penyebab-demam-berdarah-dengue.jpg",
+      "summary": "Kasus demam berdarah dengue (DBD) menjadi salah satu masalah kesehatan yang perlu diwaspadai ketika memasuki musim hujan. - Halaman 4",
+      "publishedAt": "Tue, 29 Dec 2026 11:36:00 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
     },
     {
       "title": "Dari Mana Asal Bunyi \"Krek\" di Jari dan Apa Dampaknya? Begini Kata Dokter Ortopedi",
@@ -244,19 +239,17 @@
     {
       "title": "Wabah Flu Ganas di AS, Hampir 21 Ribu Orang Dirawat di Rumah Sakit",
       "url": "https://health.detik.com/berita-detikhealth/d-8818324/wabah-flu-ganas-di-as-hampir-21-ribu-orang-dirawat-di-rumah-sakit",
-      "image": "https://awsimages.detik.net.id/api/wm/2023/02/24/ilustrasi-dirawat_169.jpeg?w=1200",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2023/02/24/ilustrasi-dirawat_169.jpeg?w=360&amp;q=90",
       "summary": "Wabah flu yang melanda California, Amerika Serikat (AS), semakin mengkhawatirkan. Hampir 21 ribu orang harus dirawat di rumah sakit.",
       "publishedAt": "Tue, 29 Dec 2026 07:00:49 GMT",
       "source": "Detik Health",
-      "color": "#e63a2e",
-      "trending": true,
-      "trendRank": 6
+      "color": "#e63a2e"
     },
     {
       "title": "Prabowo Resmikan RSUP Jayapura, Ada Layanan Jantung hingga Kanker",
-      "url": "https://berita.liputan6.com/peristiwa/read/8361963/prabowo-resmikan-rsup-jayapura-ada-layanan-jantung-hingga-kanker",
-      "image": "https://cdn1-production-images-kly.akamaized.net/auoQ90ZizCaeBx1eLjsQJXzpqkI=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9428100/original/005308500_1798505258-WhatsApp-Image-2026-12-28-at-17.11.11-1.jpeg",
-      "summary": "RSUP Jayapura dilengkapi fasilitas medis untuk menangani penyakit jantung, stroke, kanker, dan ginjal serta didukung 764 tenaga kesehatan.",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeWtWek5QN0ZzcVZqRjlMN2dZaVNjNkR0eTZMMGpGWFBlVWhyU2VEWEJqOU5sVWFYdTF2SjlDaVJLeVRXWDBsYVRXS2thdkNzTjRxd1hud1d6YVpmU0pnQ0E2NU84Nm9uS0R3ZlBPZ2EtdlRzSllNNGpOX2JXMHUzenRuN29tWUtzTGdxdnhTZzNjcmlXODhUa2lpekcwWExteGdrZWtfX2lkUTc1aVRmaS1xWVVmd9IBpwFBVV95cUxOZm9Tbi04c2dIM2lyZ2xWX3V4M0xEZExxVXJLanY0dE5TQmNDSjZSd0pZRldDOVhGQmNCRnRKRW9XZEpLdlA4SE5SM2RUbEhXaWFHUS13MEJUVElUQ3ZhZmhLcVc5aVdWWnhic2p1Ri1qZXNOTWJ0WktPMUlpS3FwTVhUOFljMkR3Mlo3Y08wb1F0QXlna2I2NkRvel9nMlVVMDJEbmxIOA?oc=5",
+      "image": null,
+      "summary": "Prabowo Resmikan RSUP Jayapura, Ada Layanan Jantung hingga Kanker Liputan6.com",
       "publishedAt": "Tue, 29 Dec 2026 07:00:33 GMT",
       "source": "Liputan6.com",
       "color": "#e67e22"
@@ -264,7 +257,7 @@
     {
       "title": "Viral Jasa Pura-pura Nonton Konser BTS, Sekadar Gengsi atau Haus Validasi?",
       "url": "https://health.detik.com/berita-detikhealth/d-8818179/viral-jasa-pura-pura-nonton-konser-bts-sekadar-gengsi-atau-haus-validasi",
-      "image": "https://awsimages.detik.net.id/api/wm/2026/12/27/bts-1798328082680_169.jpeg?w=1200",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/27/bts-1798328082680_169.jpeg?w=360&amp;q=90",
       "summary": "Fenomena jasa pura-pura nonton konser BTS menciptakan pertanyaan tentang validasi sosial. Psikolog menjelaskan dampak FOMO dan kebutuhan akan pengakuan.",
       "publishedAt": "Tue, 29 Dec 2026 06:04:04 GMT",
       "source": "Detik Health",
@@ -282,7 +275,7 @@
     {
       "title": "Psikiater Sebut Suami Izinkan Istri Nonton BTS Tanda Hubungan Sehat",
       "url": "https://health.detik.com/berita-detikhealth/d-8817891/psikiater-sebut-suami-izinkan-istri-nonton-bts-tanda-hubungan-sehat",
-      "image": "https://awsimages.detik.net.id/api/wm/2026/12/27/viral-di-medsos-ini-kumpulan-bahasa-indonesia-yang-diucapkan-member-bts-1798343605565_169.png?w=1200",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/27/viral-di-medsos-ini-kumpulan-bahasa-indonesia-yang-diucapkan-member-bts-1798343605565_169.png?w=360&amp;q=90",
       "summary": "Dukungan suami saat istri menonton konser K-pop ternyata bukan hanya soal perhatian. Psikiater mengungkapkan hal ini mencerminkan relasi yang dewasa.",
       "publishedAt": "Tue, 29 Dec 2026 03:30:53 GMT",
       "source": "Detik Health",
@@ -309,16 +302,25 @@
     {
       "title": "BGN Tambah 1.500 SPPG Baru untuk MBG di Awal 2027",
       "url": "https://health.detik.com/berita-detikhealth/d-8817177/bgn-tambah-1-500-sppg-baru-untuk-mbg-di-awal-2027",
-      "image": "https://awsimages.detik.net.id/api/wm/2025/09/30/ilustrasi-makan-siang-gratis-1759218011364_169.jpeg?w=1200",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2025/09/30/ilustrasi-makan-siang-gratis-1759218011364_169.jpeg?w=360&amp;q=90",
       "summary": "BGN mengaktifkan 1.500 Satuan Pelayanan Pemenuhan Gizi baru untuk program Makan Bergizi Gratis pada 2027, fokus pada wilayah 3T dan pondok pesantren.",
       "publishedAt": "Mon, 28 Dec 2026 10:02:59 GMT",
       "source": "Detik Health",
       "color": "#e63a2e"
     },
     {
+      "title": "Benarkah Pakaian Tertentu Bikin Keringat Lebih Bau? Begini Kata Dermatolog",
+      "url": "https://health.detik.com/berita-detikhealth/d-8816859/benarkah-pakaian-tertentu-bikin-keringat-lebih-bau-begini-kata-dermatolog",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2024/03/13/1785806447_169.jpeg?w=360&amp;q=90",
+      "summary": "Pemilihan pakaian memengaruhi bau badan. Bahan yang menyerap keringat penting, dan kebersihan tubuh setelah aktivitas juga perlu diperhatikan.",
+      "publishedAt": "Mon, 28 Dec 2026 08:07:21 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
       "title": "Sering Merasa Overthinking, Kapan Harus Konsultasi ke Psikiater?",
       "url": "https://health.detik.com/berita-detikhealth/d-8816625/sering-merasa-overthinking-kapan-harus-konsultasi-ke-psikiater",
-      "image": "https://awsimages.detik.net.id/api/wm/2026/08/20/ilustrasi-perempuan-overthinking-1787208622952_169.jpeg?w=1200",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/08/20/ilustrasi-perempuan-overthinking-1787208622952_169.jpeg?w=360&amp;q=90",
       "summary": "Dokter spesialis jiwa menjelaskan cara mengatasi overthinking. Penting untuk memetakan kondisi dan mengalihkan fokus agar tidak mengganggu aktivitas harian.",
       "publishedAt": "Mon, 28 Dec 2026 06:07:46 GMT",
       "source": "Detik Health",
@@ -337,14 +339,12 @@
     },
     {
       "title": "Perubahan Sistem Rawat Inap KRIS BPJS yang Perlu Anda Tahu",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSVBGbUcwN2Joc0t1aEk0a18xV1dzejhrWF9iak1jUEpqSWhZcDNzRUoyNlA5T1Z1bTdTN2xZM1VIZjR1Vkt2b0FMVzBab3NQU0NRZXBYUEh3ZzlIQWFOaEtHM0ZKeV9lMWhCczNvbWxOSUM4Umc5MjZWUmVCLTlVSGVQcVJIZw?oc=5",
+      "url": "https://www.tempo.co/politik/perubahan-sistem-rawat-inap-kris-bpjs-2027-2312244",
       "image": null,
       "summary": "Perubahan Sistem Rawat Inap KRIS BPJS yang Perlu Anda Tahu Tempo.co",
       "publishedAt": "Mon, 28 Dec 2026 01:57:00 GMT",
       "source": "Tempo.co",
-      "color": "#2c3e50",
-      "trending": true,
-      "trendRank": 10
+      "color": "#2c3e50"
     },
     {
       "title": "Seperti Apa Perubahan Sistem Rawat Inap KRIS BPJS pada 2027?",
