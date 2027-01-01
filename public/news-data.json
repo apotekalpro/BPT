@@ -1,7 +1,38 @@
 {
-  "crawledAt": "2027-01-01T12:15:51.603Z",
+  "crawledAt": "2027-01-01T16:29:33.678Z",
   "count": 40,
   "articles": [
+    {
+      "title": "5 Tanda Obat Kolesterol Belum Bekerja Optimal Menurut Dokter",
+      "url": "https://health.kompas.com/read/27A01223200668/5-tanda-obat-kolesterol-belum-bekerja-optimal-menurut-dokter",
+      "image": "https://asset.kompas.com/crops/PN6Af_F0FMu4Ry4vvuVzWG9Dbv4=/0x0:6337x4225/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/12/30/6b34c7690b8d3.jpg",
+      "summary": "Dokter menjelaskan lima tanda pengobatan kolesterol belum optimal, termasuk LDL yang sulit turun dan efek samping statin.",
+      "publishedAt": "Fri, 01 Jan 2027 15:32:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b",
+      "trending": true,
+      "trendRank": 7
+    },
+    {
+      "title": "Terasa Berputar Saat Berguling atau Menoleh, Bisa Jadi karena BPPV",
+      "url": "https://health.kompas.com/read/27A01214600968/terasa-berputar-saat-berguling-atau-menoleh-bisa-jadi-karena-bppv",
+      "image": "https://asset.kompas.com/crops/DYlTnUWg5bCtlhIVrZYm_4-o8Cc=/120x80:1080x720/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/12/30/6b3499e771633.jpg",
+      "summary": "Rasa pusing dapat disebabkan oleh perpindahan kristal kecil di telinga bagian dalam.",
+      "publishedAt": "Fri, 01 Jan 2027 14:46:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b"
+    },
+    {
+      "title": "Penyakit Celiac Bisa Merusak Usus Meski Tidak Menimbulkan Gejala",
+      "url": "https://health.kompas.com/read/27A01204548468/penyakit-celiac-bisa-merusak-usus-meski-tidak-menimbulkan-gejala",
+      "image": "https://asset.kompas.com/crops/JomzKLWplCf2pXzFg9RRnaS4ebU=/0x0:1999x1333/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2025/05/30/68391a70e9b06.jpg",
+      "summary": "Penyakit celiac dapat merusak usus halus tanpa menimbulkan keluhan. Kenali gejala dan alasan kondisi ini tetap perlu dideteksi.",
+      "publishedAt": "Fri, 01 Jan 2027 13:45:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b",
+      "trending": true,
+      "trendRank": 2
+    },
     {
       "title": "Ahli Forensik Ungkap Penyebab Kematian Siswi SMAN 7 Malang karena Asfiksia",
       "url": "https://wow.tribunnews.com/kesehatan/424057/ahli-forensik-ungkap-penyebab-kematian-siswi-sman-7-malang-karena-asfiksia",
@@ -13,9 +44,9 @@
     },
     {
       "title": "BPJS Kesehatan Uji Coba 3 Perubahan dalam Sistem Layanan JKN",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQempKZTdveFFMamtQMTdNTUpRRTlkclp2cmotOW5FVzl0cW9YSWxBXzUxb1U3QnpsV0REYlN5ektnS05jX2RxZFJlblplY1Q1UkdUQlVGa2E5NWYyTjZHc3lId2Z6YkRwdW5VZW5OU1Z4dXBiU1ZDQzFXY191VDVwOTZqSDhfamNJUXRIUDQyZF8wZmw3OVZTamdScDJkejhYTXJMWkR6cS1aeG1UZDQ1c0k0aFA4d9IBpgFBVV95cUxNczUyVUFXemNWNFpwbm9WTXBpTDNzMEZoUEw1UnVySjJLWVVYLXRlZ0Zyc3ZiSkRFWjFiUEZQYTREbUR2OW5yLXB3eGp6LWhsUldvSlowc2pDXzhRNndiZlFBeUNjTkVDSGZ6RUNuU1o3MEo2TEVVTHJaaXNYS182b1lqYnVUVTB3emJyMW4xNmpTR19TXzZoSEIwVE9Wb1hYQkRBOExR?oc=5",
-      "image": null,
-      "summary": "BPJS Kesehatan Uji Coba 3 Perubahan dalam Sistem Layanan JKN Liputan6.com",
+      "url": "https://kesehatan.liputan6.com/info-sehat/read/8363168/bpjs-kesehatan-uji-coba-3-perubahan-dalam-sistem-layanan-jkn",
+      "image": "https://cdn1-production-images-kly.akamaized.net/xnF-9mAxV3xGAI3TWW2341GxTM8=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/5324802/original/060018200_1755861992-1001086370.jpg",
+      "summary": "Mulai 1 Januari 2027, ada tiga uji coba transformasi sistem pada pasien BPJS di empat kabupaten/kota. Salah satunya perubahan sistem rujukan.",
       "publishedAt": "Fri, 01 Jan 2027 08:40:53 GMT",
       "source": "Liputan6.com",
       "color": "#e67e22",
@@ -34,6 +65,17 @@
       "trendRank": 8
     },
     {
+      "title": "WHO Laporkan Kontak Serumah Pasien MERS di China Ikut Positif",
+      "url": "https://health.detik.com/berita-detikhealth/d-8822825/who-laporkan-kontak-serumah-pasien-mers-di-china-ikut-positif",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2027/01/01/1200706447-1798774107740_169.jpeg?w=360&amp;q=90",
+      "summary": "WHO melaporkan kontak serumah pasien MERS di China positif antibodi virus tersebut. Penyelidikan dilakukan untuk menilai kemungkinan penularan antarmanusia.",
+      "publishedAt": "Fri, 01 Jan 2027 03:31:51 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e",
+      "trending": true,
+      "trendRank": 6
+    },
+    {
       "title": "Per 1 Januari 2027, BPJS Uji Coba Sistem Rujukan Baru di 4 Daerah",
       "url": "https://kesehatan.liputan6.com/info-sehat/read/8363055/per-1-januari-2027-bpjs-uji-coba-sistem-rujukan-baru-di-4-daerah",
       "image": "https://cdn0-production-images-kly.akamaized.net/0o_ku_JdSD5R5wLUnAY0EBhyseg=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/3167349/original/049156100_1593592165-20200701-Iuran-BPJS-Kesehatan-Resmi-Naik--ANGGA-4.jpg",
@@ -49,9 +91,7 @@
       "summary": "Tren olahraga diprediksi masih populer di 2027. Olahraga berbasis komunitas, seperti lari, serta latihan hybrid diperkirakan masih akan banjir peminat.",
       "publishedAt": "Fri, 01 Jan 2027 02:01:02 GMT",
       "source": "Detik Health",
-      "color": "#e63a2e",
-      "trending": true,
-      "trendRank": 6
+      "color": "#e63a2e"
     },
     {
       "title": "Tren Diet 2027 Menurut Dokter Gizi, Intermittent Fasting Masih Populer?",
@@ -77,6 +117,15 @@
       "image": "https://asset.tribunnews.com/cHxRSWpGZotYhA-q9pwG4JIfcnQ=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/wisatawan-menyantap-jajanan-kaki-lima-kiri-dan-pelancong-meminum-air-mineral-kemasan.jpg",
       "summary": "Kalap jajan saat liburan rawan memicu gangguan perut. Simak aturan makan aman dari dokter Kemenkes agar tetap bugar. - Halaman 2",
       "publishedAt": "Thu, 31 Dec 2026 16:12:40 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
+    },
+    {
+      "title": "Duduk Lebih dari 4 Jam Saat Perjalanan Liburan, Dokter Ungkap Dampaknya bagi Tubuh",
+      "url": "https://www.tribunnews.com/kesehatan/7931650/duduk-lebih-dari-4-jam-saat-perjalanan-liburan-dokter-ungkap-dampaknya-bagi-tubuh",
+      "image": "https://asset.tribunnews.com/qRZOtxBZSeJhsjnIZPQUaYrd7P0=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/safety-belt-untuk-penumpang-bus.jpg",
+      "summary": "Perjalanan panjang lebih dari empat jam dapat membuat tubuh kaku dan meningkatkan risiko DVT.",
+      "publishedAt": "Thu, 31 Dec 2026 10:57:00 GMT",
       "source": "Tribunnews.com",
       "color": "#d35400"
     },
@@ -111,9 +160,9 @@
     },
     {
       "title": "Video: Kata Dokter soal Pijat, Atasi Pegal Usai Perjalanan Jauh",
-      "url": "https://health.detik.com/detiktv/d-8821089/video-kata-dokter-soal-pijat-atasi-pegal-usai-perjalanan-jauh",
-      "image": "https://awsimages.detik.net.id/api/wm/2026/12/30/dr-fauzan-illavi-sppd-1798647650916_169.jpeg?w=1200",
-      "summary": "Sekalipun cuma duduk sepanjang perjalanan, berkendara jarak jauh pasti terasa melelahkan. Apa saja dampaknya bagi tubuh dan benarkah pijat efektif mengatasinya?",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONkFmcW5zcGluc0VLT0w5OFAxYUQ2Q2tWT2hGdHdibEgzcGxRZV8tTjBLSUFWMTFkSE1YVnJkdHk5QTFYcTBBLVFDVnZOTGIyNnpaWUtuVE00MFp6YXZPYWdnV3h2OGtFdkxVWnB3Z1lHWTRhamJuNE00ODZ1X3RJRmk1T2ZTb2lIMmx4d1lBOHNmM0h4RFZsZVNLWFRmSDlmSFcwQ0dEONIBrAFBVV95cUxPRnhfMno0WFVnVDhVRDFPV3FRY2NRRmFhY3RxMklBUDdSUjFzWExmXzN5VlQzZjhLWVBLQTZUaDhTdEJ1ZEhLYkF2SDNCTnhuZ2trdWtsX3JyR3dqeHF3WUh4TmdCeExsNF9KVTl3aUVlLUlMSW5xNFRackNRMTBmVnBMTU0tVmxtQzZ3WThid0xUTTBGbV9GRlI2NDlpdjZIczd2VDdwbjg0SzJj?oc=5",
+      "image": null,
+      "summary": "Video: Kata Dokter soal Pijat, Atasi Pegal Usai Perjalanan Jauh detikHealth",
       "publishedAt": "Thu, 31 Dec 2026 03:01:20 GMT",
       "source": "Detik Health",
       "color": "#e63a2e"
@@ -125,9 +174,7 @@
       "summary": "Terapi HIV kini lebih praktis, tetapi pemilihan obat dan pemantauan kesehatan tetap perlu disesuaikan dengan kondisi pasien.",
       "publishedAt": "Thu, 31 Dec 2026 02:14:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b",
-      "trending": true,
-      "trendRank": 2
+      "color": "#c0392b"
     },
     {
       "title": "Dokter Sebut Terdakwa Kasus Silva Sehat Meski Muntah Darah",
@@ -145,9 +192,7 @@
       "summary": "Sejumlah penyakit menular yang menjadi perhatian WHO dari berbagai negara, mulai dari virus Nipah, hingga hantavirus.",
       "publishedAt": "Wed, 30 Dec 2026 23:55:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b",
-      "trending": true,
-      "trendRank": 7
+      "color": "#c0392b"
     },
     {
       "title": "Jangan Campur Bubuk Vitamin C ke Kopi Panas, Ini 3 Minuman yang Dibatasi - Halaman 2",
@@ -161,8 +206,8 @@
     {
       "title": "Kemendukbangga Menguatkan Keluarga Sepanjang 2026: Pemenuhan Gizi Ibu Hamil hingga Sekolah Lansia",
       "url": "https://www.tempo.co/politik/kemendukbangga-menguatkan-keluarga-sepanjang-2026-pemenuhan-gizi-ibu-hamil-hingga-sekolah-lansia-2312829",
-      "image": "https://statik.tempo.co/data/2026/12/30/id_1498733/1498733_720.jpg",
-      "summary": "Menteri Kependudukan dan Pembangunan Keluarga/Kepala BKKBN Wihaji mengatakan pembangunan keluarga harus dilihat dari manfaat yang dirasakan masyarakat. Mulai dari menjaga kesehatan ibu, memastikan anak tumbuh sehat, mendampingi remaja, hingga memberdayakan orang lansia.",
+      "image": null,
+      "summary": "Kemendukbangga Menguatkan Keluarga Sepanjang 2026: Pemenuhan Gizi Ibu Hamil hingga Sekolah Lansia Tempo.co",
       "publishedAt": "Wed, 30 Dec 2026 12:47:00 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50",
@@ -176,7 +221,9 @@
       "summary": "Ternyata, kebiasaan mengonsumsi kopi dan susu tersebut perlu diperhatikan. Terutama bagi orang yang ingin menjaga kadar zat besi dalam tubuh. - Halaman 4",
       "publishedAt": "Wed, 30 Dec 2026 11:28:00 GMT",
       "source": "Tribunnews.com",
-      "color": "#d35400"
+      "color": "#d35400",
+      "trending": true,
+      "trendRank": 9
     },
     {
       "title": "Tren Hiking untuk Healing, Ini Manfaat Alam bagi Kesehatan Tubuh dan Pikiran",
@@ -232,9 +279,7 @@
       "summary": "Sebuah penelitian terbaru menemukan bahwa tambahan satu tahun masa sekolah berpotensi menurunkan risiko diagnosis demensia.",
       "publishedAt": "Wed, 30 Dec 2026 00:01:55 GMT",
       "source": "Tribunnews.com",
-      "color": "#d35400",
-      "trending": true,
-      "trendRank": 9
+      "color": "#d35400"
     },
     {
       "title": "Terlalu Banyak atau Kurang Minum Sama-Sama Picu Urgensi Berkemih",
@@ -257,24 +302,6 @@
       "trendRank": 4
     },
     {
-      "title": "Tes Ibu Jari Bisa Beri Petunjuk Aneurisma Aorta, Dokter Jelaskan Caranya",
-      "url": "https://health.kompas.com/read/26L29172400868/tes-ibu-jari-bisa-beri-petunjuk-aneurisma-aorta-dokter-jelaskan-caranya?source=terkini_artikel",
-      "image": "https://asset.kompas.com/crops/xUFteFJURq3VY6n8kt6nibJ9B94=/0x0:1248x832/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/12/28/6b3209a1300f5.jpg",
-      "summary": "Dokter menjelaskan cara tes ibu jari, kaitannya dengan aneurisma aorta, keterbatasan hasil, serta pemeriksaan medis untuk memastikannya.",
-      "publishedAt": "Tue, 29 Dec 2026 10:24:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
-    },
-    {
-      "title": "Demam Berdarah Bisa Menyerang Semua Usia, Dokter Ingatkan Risiko pada Ibu Hamil dan Lansia - Halaman 4",
-      "url": "https://m.tribunnews.com/kesehatan/7930723/demam-berdarah-bisa-menyerang-semua-usia-dokter-ingatkan-risiko-pada-ibu-hamil-dan-lansia?page=4",
-      "image": "https://asset.tribunnews.com/Cn_c_LUzxho7MJVJkGvWMfVVYlI=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/ilustrasi-nyamuk-demam-berdarah-dangue.jpg",
-      "summary": "Demam berdarah dengue (DBD) menjadi salah satu penyakit yang perlu diwaspadai oleh masyarakat dari berbagai kelompok usia. - Halaman 4",
-      "publishedAt": "Tue, 29 Dec 2026 09:31:00 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
-    },
-    {
       "title": "FDA AS Hentikan Izin Darurat Alat Tes hingga Pelindung COVID-19",
       "url": "https://health.detik.com/berita-detikhealth/d-8818599/fda-as-hentikan-izin-darurat-alat-tes-hingga-pelindung-covid-19",
       "image": "https://akcdn.detik.net.id/community/media/visual/2022/02/25/ilustrasi-tes-covid_169.jpeg?w=360&amp;q=90",
@@ -284,15 +311,6 @@
       "color": "#e63a2e"
     },
     {
-      "title": "Sering Membunyikan Jari sampai Bunyi \"Krek\", Amankah? Ini Kata Dokter",
-      "url": "https://health.kompas.com/read/26L29152200068/sering-membunyikan-jari-sampai-bunyi-krek-amankah-ini-kata-dokter?source=terkini_artikel",
-      "image": "https://asset.kompas.com/crops/JarC5ulN27Y8eTQcVpsPQ0DIfyk=/120x80:1080x720/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/12/28/6b3200cd9cb71.png",
-      "summary": "Benarkah kebiasaan menarik atau menekan buku jari hingga berbunyi krek sering dianggap bisa menyebabkan radang sendi?",
-      "publishedAt": "Tue, 29 Dec 2026 08:22:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
-    },
-    {
       "title": "Wabah Flu Ganas di AS, Hampir 21 Ribu Orang Dirawat di Rumah Sakit",
       "url": "https://health.detik.com/berita-detikhealth/d-8818324/wabah-flu-ganas-di-as-hampir-21-ribu-orang-dirawat-di-rumah-sakit",
       "image": "https://akcdn.detik.net.id/community/media/visual/2023/02/24/ilustrasi-dirawat_169.jpeg?w=360&amp;q=90",
@@ -300,24 +318,6 @@
       "publishedAt": "Tue, 29 Dec 2026 07:00:49 GMT",
       "source": "Detik Health",
       "color": "#e63a2e"
-    },
-    {
-      "title": "Viral Jasa Pura-pura Nonton Konser BTS, Sekadar Gengsi atau Haus Validasi?",
-      "url": "https://health.detik.com/berita-detikhealth/d-8818179/viral-jasa-pura-pura-nonton-konser-bts-sekadar-gengsi-atau-haus-validasi",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/27/bts-1798328082680_169.jpeg?w=360&amp;q=90",
-      "summary": "Fenomena jasa pura-pura nonton konser BTS menciptakan pertanyaan tentang validasi sosial. Psikolog menjelaskan dampak FOMO dan kebutuhan akan pengakuan.",
-      "publishedAt": "Tue, 29 Dec 2026 06:04:04 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
-      "title": "Kaleidoskop 2026: 5 Isu Kesehatan dari Superflu hingga Stevia",
-      "url": "https://health.kompas.com/read/26L29130415368/kaleidoskop-2026-5-isu-kesehatan-dari-superflu-hingga-stevia",
-      "image": "https://asset.kompas.com/crops/xLlcFnT-W3ZspqJ0BfAtYZYu3E0=/243x0:1931x1125/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/01/02/6957b82ad0eb5.jpg",
-      "summary": "Sejumlah isu kesehatan menjadi perhatian sepanjang 2026. Seperti. superflu, dampak kabut asap karhutla, hingga penyebaran penyakit.",
-      "publishedAt": "Tue, 29 Dec 2026 06:04:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
     },
     {
       "title": "Konser BTS di Jakarta jadi 'kemenangan' Army dan peluang bagi pelaku usaha – 'Ini bukan rapor kesehatan ekonomi, warga berusaha keras sendiri'",
@@ -348,7 +348,7 @@
     },
     {
       "title": "Perubahan Sistem Rawat Inap KRIS BPJS yang Perlu Anda Tahu",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSVBGbUcwN2Joc0t1aEk0a18xV1dzejhrWF9iak1jUEpqSWhZcDNzRUoyNlA5T1Z1bTdTN2xZM1VIZjR1Vkt2b0FMVzBab3NQU0NRZXBYUEh3ZzlIQWFOaEtHM0ZKeV9lMWhCczNvbWxOSUM4Umc5MjZWUmVCLTlVSGVQcVJIZw?oc=5",
+      "url": "https://www.tempo.co/politik/perubahan-sistem-rawat-inap-kris-bpjs-2027-2312244",
       "image": null,
       "summary": "Perubahan Sistem Rawat Inap KRIS BPJS yang Perlu Anda Tahu Tempo.co",
       "publishedAt": "Mon, 28 Dec 2026 01:57:00 GMT",
