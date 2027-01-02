@@ -1,7 +1,67 @@
 {
-  "crawledAt": "2027-01-01T16:29:33.678Z",
+  "crawledAt": "2027-01-02T05:01:04.012Z",
   "count": 40,
   "articles": [
+    {
+      "title": "Memelihara Kucing Ternyata Bisa Membantu Menjaga Kesehatan Mental",
+      "url": "https://kesehatan.liputan6.com/info-sehat/read/8361209/memelihara-kucing-ternyata-bisa-membantu-menjaga-kesehatan-mental",
+      "image": "https://cdn1-production-images-kly.akamaized.net/J85mAjFn2hbSDHDsfafhadJiB1M=/0x0:1280x720/1200x675/filters:quality(75):strip_icc():format(jpeg):watermark(kly-media-production/assets/images/watermarks/liputan6/watermark-color-landscape-new.png,1100,20,0)/kly-media-production/medias/9423849/original/021857300_1797846323-WhatsApp_Image_2026-12-21_at_16.41.24__1_.jpeg",
+      "summary": "Memelihara kucing dapat membantu mengurangi stres, kesepian, dan memberikan dampak positif bagi mental.",
+      "publishedAt": "Sat, 02 Jan 2027 03:00:00 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 3
+    },
+    {
+      "title": "Bukan Hanya Genetik, Main Gawai sambil Makan Camilan Bisa Picu Obesitas pada Anak",
+      "url": "https://wow.tribunnews.com/kesehatan/424111/bukan-hanya-genetik-main-gawai-sambil-makan-camilan-bisa-picu-obesitas-pada-anak",
+      "image": "https://asset.tribunnews.com/KJYHqf6un8g2_ljBCHAQ3TuHcWs=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/wow/foto/bank/originals/healthy-talk-dampak-obesitas-pada-anak.jpg",
+      "summary": "Dokter spesialis anak RS UNS mengingatkan obesitas anak tak hanya dipicu keturunan, tetapi juga pola makan, gawai, dan kurang aktivitas fisik.",
+      "publishedAt": "Sat, 02 Jan 2027 02:36:33 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400",
+      "trending": true,
+      "trendRank": 9
+    },
+    {
+      "title": "Rutin Berolahraga, Berat Badan Kenzy Taulany Naik dari 56 ke 63 Kilogram",
+      "url": "https://wow.tribunnews.com/kesehatan/424110/rutin-berolahraga-berat-badan-kenzy-taulany-naik-dari-56-ke-63-kilogram",
+      "image": "https://asset.tribunnews.com/KelmJy8y8f-Ceok6KBjO-lExoM8=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/wow/foto/bank/originals/kenzy-marah-mendengar-mobilnya-akan-dibeli-baim-wong.jpg",
+      "summary": "Putra Andre Taulany, Kenzy Taulany, bahagia berat badannya naik dari 56 menjadi 63 kilogram berkat rutin olahraga dan pola hidup sehat.",
+      "publishedAt": "Sat, 02 Jan 2027 02:30:06 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
+    },
+    {
+      "title": "Penderita Diabetes Rentan Kena Penyakit Gusi, Ini Cara Mencegahnya",
+      "url": "https://health.kompas.com/read/27A02092600268/penderita-diabetes-rentan-kena-penyakit-gusi-ini-cara-mencegahnya",
+      "image": "https://asset.kompas.com/crops/ZB1ymU5dDasNrQ0bQDX3so1QYlk=/0x0:1000x667/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2021/09/25/614e08cbcb775.jpg",
+      "summary": "Penderita diabetes lebih berisiko mengalami penyakit gusi akibat kadar gula darah tinggi, sehingga kebersihan gigi dan pemeriksaan rutin. ",
+      "publishedAt": "Sat, 02 Jan 2027 02:26:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b",
+      "trending": true,
+      "trendRank": 2
+    },
+    {
+      "title": "Negara Tetangga RI Perketat Pemeriksaan di Perbatasan Imbas Kasus MERS China",
+      "url": "https://health.detik.com/berita-detikhealth/d-8823533/negara-tetangga-ri-perketat-pemeriksaan-di-perbatasan-imbas-kasus-mers-china",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2021/09/27/singapura-covid-hari-ini-kasus-pecah-rekor-lagi-kematian-bertambah_169.jpeg?w=360&amp;q=90",
+      "summary": "Singapura akan memperketat pemeriksaan kesehatan di perbatasan menyusul laporan sejumlah kasus Middle East Respiratory Syndrome (MERS) di China.",
+      "publishedAt": "Sat, 02 Jan 2027 01:03:25 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
+      "title": "Dokter Ungkap yang Terjadi pada Pankreas-Lambung Jika Makan Berlebihan saat Tahun Baru",
+      "url": "https://health.detik.com/berita-detikhealth/d-8823534/dokter-ungkap-yang-terjadi-pada-pankreas-lambung-jika-makan-berlebihan-saat-tahun-baru",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2027/01/01/1829241109-1798803277869_169.jpeg?w=360&amp;q=90",
+      "summary": "Kebiasaan makan berlebihan selama liburan perlu diwaspadai karena dapat berdampak pada kesehatan sejumlah organ, termasuk pankreas dan lambung.",
+      "publishedAt": "Fri, 01 Jan 2027 23:06:51 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
     {
       "title": "5 Tanda Obat Kolesterol Belum Bekerja Optimal Menurut Dokter",
       "url": "https://health.kompas.com/read/27A01223200668/5-tanda-obat-kolesterol-belum-bekerja-optimal-menurut-dokter",
@@ -9,29 +69,36 @@
       "summary": "Dokter menjelaskan lima tanda pengobatan kolesterol belum optimal, termasuk LDL yang sulit turun dan efek samping statin.",
       "publishedAt": "Fri, 01 Jan 2027 15:32:00 GMT",
       "source": "Kompas.com",
+      "color": "#c0392b"
+    },
+    {
+      "title": "Terasa Berputar Saat Berguling atau Menoleh, Bisa Jadi karena BPPV",
+      "url": "https://health.kompas.com/read/27A01214600968/terasa-berputar-saat-berguling-atau-menoleh-bisa-jadi-karena-bppv?source=wp_terkini",
+      "image": "https://asset.kompas.com/crops/DYlTnUWg5bCtlhIVrZYm_4-o8Cc=/120x80:1080x720/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/12/30/6b3499e771633.jpg",
+      "summary": "Rasa pusing dapat disebabkan oleh perpindahan kristal kecil di telinga bagian dalam.",
+      "publishedAt": "Fri, 01 Jan 2027 14:46:00 GMT",
+      "source": "Kompas.com",
       "color": "#c0392b",
       "trending": true,
       "trendRank": 7
     },
     {
-      "title": "Terasa Berputar Saat Berguling atau Menoleh, Bisa Jadi karena BPPV",
-      "url": "https://health.kompas.com/read/27A01214600968/terasa-berputar-saat-berguling-atau-menoleh-bisa-jadi-karena-bppv",
-      "image": "https://asset.kompas.com/crops/DYlTnUWg5bCtlhIVrZYm_4-o8Cc=/120x80:1080x720/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/12/30/6b3499e771633.jpg",
-      "summary": "Rasa pusing dapat disebabkan oleh perpindahan kristal kecil di telinga bagian dalam.",
-      "publishedAt": "Fri, 01 Jan 2027 14:46:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
-    },
-    {
       "title": "Penyakit Celiac Bisa Merusak Usus Meski Tidak Menimbulkan Gejala",
-      "url": "https://health.kompas.com/read/27A01204548468/penyakit-celiac-bisa-merusak-usus-meski-tidak-menimbulkan-gejala",
+      "url": "https://health.kompas.com/read/27A01204548468/penyakit-celiac-bisa-merusak-usus-meski-tidak-menimbulkan-gejala?source=wp_terkini",
       "image": "https://asset.kompas.com/crops/JomzKLWplCf2pXzFg9RRnaS4ebU=/0x0:1999x1333/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2025/05/30/68391a70e9b06.jpg",
       "summary": "Penyakit celiac dapat merusak usus halus tanpa menimbulkan keluhan. Kenali gejala dan alasan kondisi ini tetap perlu dideteksi.",
       "publishedAt": "Fri, 01 Jan 2027 13:45:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b",
-      "trending": true,
-      "trendRank": 2
+      "color": "#c0392b"
+    },
+    {
+      "title": "Tak Perlu Diet Ketat demi Tubuh Ideal, Dokter Ungkap Cara Mengatur Pola Makan Sehat - Halaman 4",
+      "url": "https://m.tribunnews.com/kesehatan/7932062/tak-perlu-diet-ketat-demi-tubuh-ideal-dokter-ungkap-cara-mengatur-pola-makan-sehat?page=4",
+      "image": "https://asset.tribunnews.com/93HfnZK1-7eZD1Ppbahl2JBOs3s=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/METODE-DIET-Foto-ilustrasi-puasa-intermiten.jpg",
+      "summary": "Menjaga berat badan dan kesehatan tubuh tidak selalu membutuhkan metode diet yang rumit, yang terpenting memahami kebutuhan gizi. - Halaman 4",
+      "publishedAt": "Fri, 01 Jan 2027 12:12:00 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
     },
     {
       "title": "Ahli Forensik Ungkap Penyebab Kematian Siswi SMAN 7 Malang karena Asfiksia",
@@ -51,7 +118,7 @@
       "source": "Liputan6.com",
       "color": "#e67e22",
       "trending": true,
-      "trendRank": 3
+      "trendRank": 8
     },
     {
       "title": "Resolusi 2027: 5 Manfaat Pola Makan Nabati bagi Kesehatan",
@@ -60,9 +127,7 @@
       "summary": "Pola makan nabati bisa membantu menjaga berat badan, menurunkan kolesterol, dan menghemat pengeluaran.",
       "publishedAt": "Fri, 01 Jan 2027 05:00:00 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22",
-      "trending": true,
-      "trendRank": 8
+      "color": "#e67e22"
     },
     {
       "title": "WHO Laporkan Kontak Serumah Pasien MERS di China Ikut Positif",
@@ -73,7 +138,7 @@
       "source": "Detik Health",
       "color": "#e63a2e",
       "trending": true,
-      "trendRank": 6
+      "trendRank": 1
     },
     {
       "title": "Per 1 Januari 2027, BPJS Uji Coba Sistem Rujukan Baru di 4 Daerah",
@@ -91,7 +156,9 @@
       "summary": "Tren olahraga diprediksi masih populer di 2027. Olahraga berbasis komunitas, seperti lari, serta latihan hybrid diperkirakan masih akan banjir peminat.",
       "publishedAt": "Fri, 01 Jan 2027 02:01:02 GMT",
       "source": "Detik Health",
-      "color": "#e63a2e"
+      "color": "#e63a2e",
+      "trending": true,
+      "trendRank": 6
     },
     {
       "title": "Tren Diet 2027 Menurut Dokter Gizi, Intermittent Fasting Masih Populer?",
@@ -121,24 +188,13 @@
       "color": "#d35400"
     },
     {
-      "title": "Duduk Lebih dari 4 Jam Saat Perjalanan Liburan, Dokter Ungkap Dampaknya bagi Tubuh",
-      "url": "https://www.tribunnews.com/kesehatan/7931650/duduk-lebih-dari-4-jam-saat-perjalanan-liburan-dokter-ungkap-dampaknya-bagi-tubuh",
-      "image": "https://asset.tribunnews.com/qRZOtxBZSeJhsjnIZPQUaYrd7P0=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/safety-belt-untuk-penumpang-bus.jpg",
-      "summary": "Perjalanan panjang lebih dari empat jam dapat membuat tubuh kaku dan meningkatkan risiko DVT.",
-      "publishedAt": "Thu, 31 Dec 2026 10:57:00 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
-    },
-    {
       "title": "Riwayat Sakit Putra Bungsu BJ Habibie Thareq Kemal Sebelum Meninggal",
       "url": "https://health.detik.com/berita-detikhealth/d-8821807/riwayat-sakit-putra-bungsu-bj-habibie-thareq-kemal-sebelum-meninggal",
       "image": "https://akcdn.detik.net.id/community/media/visual/2019/09/10/4f6da384-0d01-4aa4-b774-2e27e0e63b92_169.jpeg?w=360&amp;q=90",
       "summary": "Putra bungsu BJ Habibie, Thareq Kemal Habibie, meninggal dunia di usia 60 tahun pada Kamis (31/12/2026). Ia dikenal karena perjuangannya melawan glaukoma.",
       "publishedAt": "Thu, 31 Dec 2026 08:32:22 GMT",
       "source": "Detik Health",
-      "color": "#e63a2e",
-      "trending": true,
-      "trendRank": 1
+      "color": "#e63a2e"
     },
     {
       "title": "Kaleidoskop 2026: Masalah Kesehatan yang Jadi Sorotan di Indonesia",
@@ -160,9 +216,9 @@
     },
     {
       "title": "Video: Kata Dokter soal Pijat, Atasi Pegal Usai Perjalanan Jauh",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONkFmcW5zcGluc0VLT0w5OFAxYUQ2Q2tWT2hGdHdibEgzcGxRZV8tTjBLSUFWMTFkSE1YVnJkdHk5QTFYcTBBLVFDVnZOTGIyNnpaWUtuVE00MFp6YXZPYWdnV3h2OGtFdkxVWnB3Z1lHWTRhamJuNE00ODZ1X3RJRmk1T2ZTb2lIMmx4d1lBOHNmM0h4RFZsZVNLWFRmSDlmSFcwQ0dEONIBrAFBVV95cUxPRnhfMno0WFVnVDhVRDFPV3FRY2NRRmFhY3RxMklBUDdSUjFzWExmXzN5VlQzZjhLWVBLQTZUaDhTdEJ1ZEhLYkF2SDNCTnhuZ2trdWtsX3JyR3dqeHF3WUh4TmdCeExsNF9KVTl3aUVlLUlMSW5xNFRackNRMTBmVnBMTU0tVmxtQzZ3WThid0xUTTBGbV9GRlI2NDlpdjZIczd2VDdwbjg0SzJj?oc=5",
-      "image": null,
-      "summary": "Video: Kata Dokter soal Pijat, Atasi Pegal Usai Perjalanan Jauh detikHealth",
+      "url": "https://health.detik.com/detiktv/d-8821089/video-kata-dokter-soal-pijat-atasi-pegal-usai-perjalanan-jauh",
+      "image": "https://awsimages.detik.net.id/api/wm/2026/12/30/dr-fauzan-illavi-sppd-1798647650916_169.jpeg?w=1200",
+      "summary": "Sekalipun cuma duduk sepanjang perjalanan, berkendara jarak jauh pasti terasa melelahkan. Apa saja dampaknya bagi tubuh dan benarkah pijat efektif mengatasinya?",
       "publishedAt": "Thu, 31 Dec 2026 03:01:20 GMT",
       "source": "Detik Health",
       "color": "#e63a2e"
@@ -195,15 +251,6 @@
       "color": "#c0392b"
     },
     {
-      "title": "Jangan Campur Bubuk Vitamin C ke Kopi Panas, Ini 3 Minuman yang Dibatasi - Halaman 2",
-      "url": "https://m.tribunnews.com/kesehatan/7931310/jangan-campur-bubuk-vitamin-c-ke-kopi-panas-ini-3-minuman-yang-dibatasi?page=2",
-      "image": "https://asset.tribunnews.com/U77Z3PrIoMQP8uLqfjuRgzD4dbg=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/Ilustrasi-tiga-jenis-minuman-termasuk-kopi.jpg",
-      "summary": "Kebiasaan melarutkan bubuk vitamin C ke teh atau kopi panas ternyata bisa merusak nutrisinya, simak aturan amannya. - Halaman 2",
-      "publishedAt": "Wed, 30 Dec 2026 14:43:24 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
-    },
-    {
       "title": "Kemendukbangga Menguatkan Keluarga Sepanjang 2026: Pemenuhan Gizi Ibu Hamil hingga Sekolah Lansia",
       "url": "https://www.tempo.co/politik/kemendukbangga-menguatkan-keluarga-sepanjang-2026-pemenuhan-gizi-ibu-hamil-hingga-sekolah-lansia-2312829",
       "image": null,
@@ -221,18 +268,7 @@
       "summary": "Ternyata, kebiasaan mengonsumsi kopi dan susu tersebut perlu diperhatikan. Terutama bagi orang yang ingin menjaga kadar zat besi dalam tubuh. - Halaman 4",
       "publishedAt": "Wed, 30 Dec 2026 11:28:00 GMT",
       "source": "Tribunnews.com",
-      "color": "#d35400",
-      "trending": true,
-      "trendRank": 9
-    },
-    {
-      "title": "Tren Hiking untuk Healing, Ini Manfaat Alam bagi Kesehatan Tubuh dan Pikiran",
-      "url": "https://www.liputan6.com/lifestyle/read/8358558/tren-hiking-untuk-healing-ini-manfaat-alam-bagi-kesehatan-tubuh-dan-pikiran",
-      "image": "https://cdn1-production-images-kly.akamaized.net/4W4lPxhDLKtXokcwVD1MKgLhC3Y=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/3255691/original/075926700_1601602751-art-of-hoping-OE88GEKiJ94-unsplash.jpg",
-      "summary": "Paparan alam saat hiking bukan hanya memberikan pengalaman menyenangkan, tetapi juga memicu respons biologis yang berdampak positif bagi tubuh.",
-      "publishedAt": "Wed, 30 Dec 2026 07:00:00 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
+      "color": "#d35400"
     },
     {
       "title": "Pulang Konser BTS Kok Malah Sedih? Psikiater Singgung Kondisi Ini",
@@ -244,10 +280,10 @@
       "color": "#e63a2e"
     },
     {
-      "title": "Berita Terbaru Tentang Produk Kesehatan Hari Ini 30 Desember 2026",
+      "title": "Berita Terbaru Tentang Produk Kesehatan Hari Ini 2 Januari 2027",
       "url": "https://www.tempo.co/tag/produk-kesehatan",
-      "image": null,
-      "summary": "Berita Terbaru Tentang Produk Kesehatan Hari Ini 30 Desember 2026 Tempo.co",
+      "image": "https://www.tempo.co/favicon.ico",
+      "summary": "Baca berita terbaru tentang produk-kesehatan di sini. Informasi terkini seputar produk-kesehatan yang akurat dan terpercaya.",
       "publishedAt": "Wed, 30 Dec 2026 03:20:54 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50",
@@ -255,38 +291,11 @@
       "trendRank": 5
     },
     {
-      "title": "Resolusi Skincare 2027, 3 Kebiasaan Sederhana untuk Menjaga Kesehatan Kulit",
-      "url": "https://www.liputan6.com/lifestyle/read/8361802/resolusi-skincare-2027-3-kebiasaan-sederhana-untuk-menjaga-kesehatan-kulit",
-      "image": "https://cdn0-production-images-kly.akamaized.net/CjmZG-ZQZ7Q_e-kVxZM6v0dyUd0=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9428640/original/095858200_1798537674-lip6_wondermis_2912.jpg",
-      "summary": "Sambut 2027 dengan kulit yang lebih terawat. Kenali basic skincare routine dan cara membangun kebiasaan merawat kulit secara konsisten.",
-      "publishedAt": "Wed, 30 Dec 2026 02:00:00 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
-    },
-    {
       "title": "Penderita Rheumatoid Arthritis Rentan Terkena Infeksi, Ini 4 Cara Mencegahnya",
       "url": "https://health.kompas.com/read/26L30082700068/penderita-rheumatoid-arthritis-rentan-terkena-infeksi-ini-4-cara-mencegahnya?source=wp_terkini",
       "image": "https://asset.kompas.com/crops/XkZL7jWlvdgXhzEH5T95U9-iw5g=/0x0:4608x3072/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/08/13/6a7d3b1bd79a6.jpg",
       "summary": "Penderita rheumatoid arthritis perlu memperhatikan vaksinasi, kebersihan diri, keamanan makanan, hingga gejala infeksi sejak dini.",
       "publishedAt": "Wed, 30 Dec 2026 01:27:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
-    },
-    {
-      "title": "Penelitian Menunjukkan Tambahan Durasi Sekolah Kurangi Risiko Demensia",
-      "url": "https://www.tribunnews.com/kesehatan/7930885/penelitian-menunjukkan-tambahan-durasi-sekolah-kurangi-risiko-demensia",
-      "image": "https://asset.tribunnews.com/suF85w9nm0l6y4Vw6a39EoLtpOM=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/demensia-skrining.jpg",
-      "summary": "Sebuah penelitian terbaru menemukan bahwa tambahan satu tahun masa sekolah berpotensi menurunkan risiko diagnosis demensia.",
-      "publishedAt": "Wed, 30 Dec 2026 00:01:55 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
-    },
-    {
-      "title": "Terlalu Banyak atau Kurang Minum Sama-Sama Picu Urgensi Berkemih",
-      "url": "https://health.kompas.com/read/26L29191800768/terlalu-banyak-atau-kurang-minum-sama-sama-picu-urgensi-berkemih?source=terkini_artikel",
-      "image": "https://asset.kompas.com/crops/t6UAs7OjVpKVW9GQTrtFs-yT2eo=/52x0:799x498/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2018/12/18/33206834801.JPG",
-      "summary": "Kenali fakta urgensi berkemih dan cara tepat mengatasinya.",
-      "publishedAt": "Tue, 29 Dec 2026 12:18:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b"
     },
@@ -300,24 +309,6 @@
       "color": "#d35400",
       "trending": true,
       "trendRank": 4
-    },
-    {
-      "title": "FDA AS Hentikan Izin Darurat Alat Tes hingga Pelindung COVID-19",
-      "url": "https://health.detik.com/berita-detikhealth/d-8818599/fda-as-hentikan-izin-darurat-alat-tes-hingga-pelindung-covid-19",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2022/02/25/ilustrasi-tes-covid_169.jpeg?w=360&amp;q=90",
-      "summary": "FDA mengakhiri semua izin penggunaan darurat untuk perangkat medis COVID-19 per 26 Desember 2026, termasuk alat tes dan perlengkapan pelindung.",
-      "publishedAt": "Tue, 29 Dec 2026 09:03:27 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
-    },
-    {
-      "title": "Wabah Flu Ganas di AS, Hampir 21 Ribu Orang Dirawat di Rumah Sakit",
-      "url": "https://health.detik.com/berita-detikhealth/d-8818324/wabah-flu-ganas-di-as-hampir-21-ribu-orang-dirawat-di-rumah-sakit",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2023/02/24/ilustrasi-dirawat_169.jpeg?w=360&amp;q=90",
-      "summary": "Wabah flu yang melanda California, Amerika Serikat (AS), semakin mengkhawatirkan. Hampir 21 ribu orang harus dirawat di rumah sakit.",
-      "publishedAt": "Tue, 29 Dec 2026 07:00:49 GMT",
-      "source": "Detik Health",
-      "color": "#e63a2e"
     },
     {
       "title": "Konser BTS di Jakarta jadi 'kemenangan' Army dan peluang bagi pelaku usaha – 'Ini bukan rapor kesehatan ekonomi, warga berusaha keras sendiri'",
@@ -363,6 +354,15 @@
       "publishedAt": "Sun, 27 Dec 2026 09:55:00 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50"
+    },
+    {
+      "title": "Tim ITB Pasang Filter Air untuk Bantu Layanan Kesehatan di Papua",
+      "url": "https://www.liputan6.com/regional/read/8363307/tim-itb-pasang-filter-air-untuk-bantu-layanan-kesehatan-di-papua",
+      "image": "https://cdn1-production-images-kly.akamaized.net/gSFRZI0XCCmAup2ekIxNVR0otF8=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9430488/original/076351300_1798846497-177735.jpg",
+      "summary": "AHY menekankan bahwa pembangunan tidak cukup hanya berorientasi pada penyelesaian proyek, tetapi harus memberikan manfaat nyata bagi masyarakat.",
+      "publishedAt": "Sat, 26 Dec 2026 23:20:40 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22"
     },
     {
       "title": "Sumber penularan virus MERS di China masih menjadi misteri – 'Perlu ditangani dengan sangat hati-hati'",
