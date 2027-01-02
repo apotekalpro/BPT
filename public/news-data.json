@@ -1,7 +1,56 @@
 {
-  "crawledAt": "2027-01-02T05:01:04.012Z",
+  "crawledAt": "2027-01-02T11:09:48.820Z",
   "count": 40,
   "articles": [
+    {
+      "title": "5 Cara Menjaga Kesehatan Mental agar Liburan Tahun Baru Menyenangkan",
+      "url": "https://kesehatan.liputan6.com/info-sehat/read/8361228/5-cara-menjaga-kesehatan-mental-agar-liburan-tahun-baru-menyenangkan",
+      "image": "https://cdn0-production-images-kly.akamaized.net/cWFYSvFoGytadu0K9MdS98zuA-E=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9426599/original/056135000_1798207312-hendrik-morkel-alntoCD-PsI-unsplash.jpg",
+      "summary": "Atasi stres dan kecemasan saat liburan tahun baru 2027 dengan lima cara sederhana menjaga kesehatan mental.",
+      "publishedAt": "Sat, 02 Jan 2027 07:00:00 GMT",
+      "source": "Liputan6.com",
+      "color": "#e67e22",
+      "trending": true,
+      "trendRank": 3
+    },
+    {
+      "title": "Ketidaksuburan Pria Bisa Jadi Sinyal Risiko Penyakit di Masa Tua",
+      "url": "https://health.kompas.com/read/27A02124000968/ketidaksuburan-pria-bisa-jadi-sinyal-risiko-penyakit-di-masa-tua?source=wp_terkini",
+      "image": "https://asset.kompas.com/crops/bUQsep_ClfL1chhVajLyekM7wIc=/0x0:1000x667/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2022/03/31/6245b24ecb374.jpg",
+      "summary": "Sejumlah studi mengaitkan ketidaksuburan pria dengan risiko kanker, diabetes, hingga penyakit jantung di masa tua.",
+      "publishedAt": "Sat, 02 Jan 2027 05:40:00 GMT",
+      "source": "Kompas.com",
+      "color": "#c0392b"
+    },
+    {
+      "title": "Tips Memilih Moisturizer saat Musim Hujan, Sesuaikan dengan Jenis Kulit - Halaman 2",
+      "url": "https://m.tribunnews.com/kesehatan/7932187/tips-memilih-moisturizer-saat-musim-hujan-sesuaikan-dengan-jenis-kulit?page=2",
+      "image": "https://asset.tribunnews.com/qsrshO5nUEQheIwvZlPzW793qlc=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/Kulit-wajah-sehat-1-07032026.jpg",
+      "summary": "Pemilihan moisturizer saat musim hujan perlu disesuaikan dengan jenis dan kondisi kulit. - Halaman 2",
+      "publishedAt": "Sat, 02 Jan 2027 05:15:00 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
+    },
+    {
+      "title": "BPOM Tetap Sidak Pasar saat Libur Tahun Baru, Ini Produk yang Diawasi",
+      "url": "https://www.tribunnews.com/kesehatan/7932184/bpom-tetap-sidak-pasar-saat-libur-tahun-baru-ini-produk-yang-diawasi",
+      "image": "https://asset.tribunnews.com/pnR4zqOxclSBx_iikS5pemye0Qc=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/razia-makanan-bpom-nataru.jpg",
+      "summary": "BPOM tetap awasi peredaran obat dan makanan saat libur akhir tahun untuk keamanan konsumen.",
+      "publishedAt": "Sat, 02 Jan 2027 05:03:11 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400"
+    },
+    {
+      "title": "Singapura Perketat Pengawasan Kesehatan Pintu Masuk Negara Pasca Temuan Kasus MERS di China",
+      "url": "https://www.tribunnews.com/kesehatan/7932162/singapura-perketat-pengawasan-kesehatan-pintu-masuk-negara-pasca-temuan-kasus-mers-di-china",
+      "image": "https://asset.tribunnews.com/p1NICnwDXR0D4SNcyBc-lnM6McU=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/merschina11111.jpg",
+      "summary": "Singapura perketat pengawasan kesehatan di pintu masuk negara menyusul temuan kasus MERS di Xinjiang.",
+      "publishedAt": "Sat, 02 Jan 2027 03:51:43 GMT",
+      "source": "Tribunnews.com",
+      "color": "#d35400",
+      "trending": true,
+      "trendRank": 4
+    },
     {
       "title": "Memelihara Kucing Ternyata Bisa Membantu Menjaga Kesehatan Mental",
       "url": "https://kesehatan.liputan6.com/info-sehat/read/8361209/memelihara-kucing-ternyata-bisa-membantu-menjaga-kesehatan-mental",
@@ -11,27 +60,7 @@
       "source": "Liputan6.com",
       "color": "#e67e22",
       "trending": true,
-      "trendRank": 3
-    },
-    {
-      "title": "Bukan Hanya Genetik, Main Gawai sambil Makan Camilan Bisa Picu Obesitas pada Anak",
-      "url": "https://wow.tribunnews.com/kesehatan/424111/bukan-hanya-genetik-main-gawai-sambil-makan-camilan-bisa-picu-obesitas-pada-anak",
-      "image": "https://asset.tribunnews.com/KJYHqf6un8g2_ljBCHAQ3TuHcWs=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/wow/foto/bank/originals/healthy-talk-dampak-obesitas-pada-anak.jpg",
-      "summary": "Dokter spesialis anak RS UNS mengingatkan obesitas anak tak hanya dipicu keturunan, tetapi juga pola makan, gawai, dan kurang aktivitas fisik.",
-      "publishedAt": "Sat, 02 Jan 2027 02:36:33 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400",
-      "trending": true,
-      "trendRank": 9
-    },
-    {
-      "title": "Rutin Berolahraga, Berat Badan Kenzy Taulany Naik dari 56 ke 63 Kilogram",
-      "url": "https://wow.tribunnews.com/kesehatan/424110/rutin-berolahraga-berat-badan-kenzy-taulany-naik-dari-56-ke-63-kilogram",
-      "image": "https://asset.tribunnews.com/KelmJy8y8f-Ceok6KBjO-lExoM8=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/wow/foto/bank/originals/kenzy-marah-mendengar-mobilnya-akan-dibeli-baim-wong.jpg",
-      "summary": "Putra Andre Taulany, Kenzy Taulany, bahagia berat badannya naik dari 56 menjadi 63 kilogram berkat rutin olahraga dan pola hidup sehat.",
-      "publishedAt": "Sat, 02 Jan 2027 02:30:06 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
+      "trendRank": 8
     },
     {
       "title": "Penderita Diabetes Rentan Kena Penyakit Gusi, Ini Cara Mencegahnya",
@@ -40,18 +69,18 @@
       "summary": "Penderita diabetes lebih berisiko mengalami penyakit gusi akibat kadar gula darah tinggi, sehingga kebersihan gigi dan pemeriksaan rutin. ",
       "publishedAt": "Sat, 02 Jan 2027 02:26:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b",
-      "trending": true,
-      "trendRank": 2
+      "color": "#c0392b"
     },
     {
-      "title": "Negara Tetangga RI Perketat Pemeriksaan di Perbatasan Imbas Kasus MERS China",
-      "url": "https://health.detik.com/berita-detikhealth/d-8823533/negara-tetangga-ri-perketat-pemeriksaan-di-perbatasan-imbas-kasus-mers-china",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2021/09/27/singapura-covid-hari-ini-kasus-pecah-rekor-lagi-kematian-bertambah_169.jpeg?w=360&amp;q=90",
-      "summary": "Singapura akan memperketat pemeriksaan kesehatan di perbatasan menyusul laporan sejumlah kasus Middle East Respiratory Syndrome (MERS) di China.",
-      "publishedAt": "Sat, 02 Jan 2027 01:03:25 GMT",
+      "title": "Kilas Balik 2026: Geger Ikan Asin Disemprot Baygon",
+      "url": "https://health.detik.com/berita-detikhealth/d-8823617/kilas-balik-2026-geger-ikan-asin-disemprot-baygon",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/10/27/penyemprotan-ikan-asin-dengan-baygon-1793078584917_169.jpeg?w=360&amp;q=90",
+      "summary": "Isu keamanan pangan sempat ramai diperbincangkan pada Oktober 2026 setelah beredar video ikan asin yang dinarasikan disemprot Baygon.",
+      "publishedAt": "Sat, 02 Jan 2027 02:09:43 GMT",
       "source": "Detik Health",
-      "color": "#e63a2e"
+      "color": "#e63a2e",
+      "trending": true,
+      "trendRank": 6
     },
     {
       "title": "Dokter Ungkap yang Terjadi pada Pankreas-Lambung Jika Makan Berlebihan saat Tahun Baru",
@@ -80,16 +109,18 @@
       "source": "Kompas.com",
       "color": "#c0392b",
       "trending": true,
-      "trendRank": 7
+      "trendRank": 2
     },
     {
       "title": "Penyakit Celiac Bisa Merusak Usus Meski Tidak Menimbulkan Gejala",
-      "url": "https://health.kompas.com/read/27A01204548468/penyakit-celiac-bisa-merusak-usus-meski-tidak-menimbulkan-gejala?source=wp_terkini",
+      "url": "https://health.kompas.com/read/27A01204548468/penyakit-celiac-bisa-merusak-usus-meski-tidak-menimbulkan-gejala",
       "image": "https://asset.kompas.com/crops/JomzKLWplCf2pXzFg9RRnaS4ebU=/0x0:1999x1333/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2025/05/30/68391a70e9b06.jpg",
       "summary": "Penyakit celiac dapat merusak usus halus tanpa menimbulkan keluhan. Kenali gejala dan alasan kondisi ini tetap perlu dideteksi.",
       "publishedAt": "Fri, 01 Jan 2027 13:45:00 GMT",
       "source": "Kompas.com",
-      "color": "#c0392b"
+      "color": "#c0392b",
+      "trending": true,
+      "trendRank": 7
     },
     {
       "title": "Tak Perlu Diet Ketat demi Tubuh Ideal, Dokter Ungkap Cara Mengatur Pola Makan Sehat - Halaman 4",
@@ -101,13 +132,15 @@
       "color": "#d35400"
     },
     {
-      "title": "Ahli Forensik Ungkap Penyebab Kematian Siswi SMAN 7 Malang karena Asfiksia",
-      "url": "https://wow.tribunnews.com/kesehatan/424057/ahli-forensik-ungkap-penyebab-kematian-siswi-sman-7-malang-karena-asfiksia",
-      "image": "https://asset.tribunnews.com/htQ4Fp22xGNChF1DHass51tsH4s=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/wow/foto/bank/originals/Hotman-Paris-Ibu-Silva-Kecewa-Sidang-Perundungan-Siswi-Malang-Digelar-Tertutup.jpg",
-      "summary": "Ahli forensik ungkap penyebab kematian Silva Nur Intania Putri akibat asfiksia dan temukan luka lebam di leher korban.",
-      "publishedAt": "Fri, 01 Jan 2027 11:44:42 GMT",
+      "title": "Makanan Kemasan Bisa Picu Kecanduan hingga Diabetes, Dokter Ingatkan Risikonya - Halaman 3",
+      "url": "https://m.tribunnews.com/kesehatan/7932033/makanan-kemasan-bisa-picu-kecanduan-hingga-diabetes-dokter-ingatkan-risikonya?page=3",
+      "image": "https://asset.tribunnews.com/eeSBeymgFP3g5g7gCyRakxIr2Uo=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/Dokter-Filsuf-Ahli-Gizi-Komunitas-yang-berpraktik-di-Tangerang-Selatan-Banten-dr-Tan-Shot-Yen.jpg",
+      "summary": "Makanan kemasan menjadi bagian dari pola konsumsi sehari-hari karena mudah ditemukan, praktis disajikan, dan memiliki beragam pilihan rasa. - Halaman 3",
+      "publishedAt": "Fri, 01 Jan 2027 10:30:00 GMT",
       "source": "Tribunnews.com",
-      "color": "#d35400"
+      "color": "#d35400",
+      "trending": true,
+      "trendRank": 9
     },
     {
       "title": "BPJS Kesehatan Uji Coba 3 Perubahan dalam Sistem Layanan JKN",
@@ -116,9 +149,7 @@
       "summary": "Mulai 1 Januari 2027, ada tiga uji coba transformasi sistem pada pasien BPJS di empat kabupaten/kota. Salah satunya perubahan sistem rujukan.",
       "publishedAt": "Fri, 01 Jan 2027 08:40:53 GMT",
       "source": "Liputan6.com",
-      "color": "#e67e22",
-      "trending": true,
-      "trendRank": 8
+      "color": "#e67e22"
     },
     {
       "title": "Resolusi 2027: 5 Manfaat Pola Makan Nabati bagi Kesehatan",
@@ -142,9 +173,9 @@
     },
     {
       "title": "Per 1 Januari 2027, BPJS Uji Coba Sistem Rujukan Baru di 4 Daerah",
-      "url": "https://kesehatan.liputan6.com/info-sehat/read/8363055/per-1-januari-2027-bpjs-uji-coba-sistem-rujukan-baru-di-4-daerah",
-      "image": "https://cdn0-production-images-kly.akamaized.net/0o_ku_JdSD5R5wLUnAY0EBhyseg=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/3167349/original/049156100_1593592165-20200701-Iuran-BPJS-Kesehatan-Resmi-Naik--ANGGA-4.jpg",
-      "summary": "Uji coba pasien BPJS Kesehatan di 4 kabupaten/kota ini bukan lagi didasarkan sistem berjenjang.",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaEdCSlZLLWRuQjJNX1l0b2tGS185MlkwZzRRbllieGpfb2psXzZ6MTJvNC1Gb2lTUk5ZNExqUmtxWmpxeFVNTS1yYXIzZ3MzanpiNDlrcE1ZNDVCT1k1LTRCZUVtdEJMenZUVWJXMkpRa2dyR2c3ejAybTB4OU5hNC1LeUlhUTI1a0Q3d2YxMG9wZHpjbEw5cU1TejJheVJXbEtuTVpENmx6aHJJUURvMEY5U2tmaXlIdkMw0gGrAUFVX3lxTFA0emVoZk1ZWlJ0Y2RaaVBzWGZFbDNCYnRPWDVSQm05b0YyaEkxeWxWb1pELWZPSWw2Q2FBSGFYZ2ZILUVCc1g3UHM0UGZXbkd1a2NaWVprWjdTY0U5MzJXUHhwcDdpVk0yMnFNcmVoSWtXZ05YbzhWZHZEMlIwWHZQNjBnR2Jtem94emU1eDhIcUhJd3hzbHlhY0ljVHBfUDVhOW9XNEFqWk9zTQ?oc=5",
+      "image": null,
+      "summary": "Per 1 Januari 2027, BPJS Uji Coba Sistem Rujukan Baru di 4 Daerah Liputan6.com",
       "publishedAt": "Fri, 01 Jan 2027 03:04:09 GMT",
       "source": "Liputan6.com",
       "color": "#e67e22"
@@ -156,9 +187,7 @@
       "summary": "Tren olahraga diprediksi masih populer di 2027. Olahraga berbasis komunitas, seperti lari, serta latihan hybrid diperkirakan masih akan banjir peminat.",
       "publishedAt": "Fri, 01 Jan 2027 02:01:02 GMT",
       "source": "Detik Health",
-      "color": "#e63a2e",
-      "trending": true,
-      "trendRank": 6
+      "color": "#e63a2e"
     },
     {
       "title": "Tren Diet 2027 Menurut Dokter Gizi, Intermittent Fasting Masih Populer?",
@@ -188,6 +217,15 @@
       "color": "#d35400"
     },
     {
+      "title": "Rekomendasi Minuman Kolagen yang Bermanfaat untuk Kesehatan Kulit & Tubuh",
+      "url": "https://health.detik.com/berita-detikhealth/d-8821502/rekomendasi-minuman-kolagen-yang-bermanfaat-untuk-kesehatan-kulit-tubuh",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/31/rekomendasi-minuman-kolagen-yang-bermanfaat-untuk-kesehatan-kulit-tubuh-1798698310389.png?w=360&amp;q=90",
+      "summary": "Minuman kolagen semakin populer di Indonesia. AYUÉ dari Sido Muncul menawarkan kemudahan konsumsi kolagen dengan tiga varian rasa dan nutrisi tambahan.",
+      "publishedAt": "Thu, 31 Dec 2026 13:35:04 GMT",
+      "source": "Detik Health",
+      "color": "#e63a2e"
+    },
+    {
       "title": "Riwayat Sakit Putra Bungsu BJ Habibie Thareq Kemal Sebelum Meninggal",
       "url": "https://health.detik.com/berita-detikhealth/d-8821807/riwayat-sakit-putra-bungsu-bj-habibie-thareq-kemal-sebelum-meninggal",
       "image": "https://akcdn.detik.net.id/community/media/visual/2019/09/10/4f6da384-0d01-4aa4-b774-2e27e0e63b92_169.jpeg?w=360&amp;q=90",
@@ -195,15 +233,6 @@
       "publishedAt": "Thu, 31 Dec 2026 08:32:22 GMT",
       "source": "Detik Health",
       "color": "#e63a2e"
-    },
-    {
-      "title": "Kaleidoskop 2026: Masalah Kesehatan yang Jadi Sorotan di Indonesia",
-      "url": "https://m.tribunnews.com/kesehatan/7931498/kaleidoskop-2026-masalah-kesehatan-yang-jadi-sorotan-di-indonesia?page=2",
-      "image": "https://asset.tribunnews.com/Atz9cz0OKh9IaXZa_8hLtA_Ljxs=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/tribunnews/foto/bank/originals/KESEHATAN-Ilustrasi-flu-diambil.jpg",
-      "summary": "Sepanjang tahun 2026, sektor kesehatan Indonesia dihadapkan pada beragam tantangan serius.  - Halaman 2",
-      "publishedAt": "Thu, 31 Dec 2026 05:48:12 GMT",
-      "source": "Tribunnews.com",
-      "color": "#d35400"
     },
     {
       "title": "Bau Mulut Tak Selalu Berasal dari Gigi, Bisa Jadi karena Batu Amandel",
@@ -231,15 +260,6 @@
       "publishedAt": "Thu, 31 Dec 2026 02:14:00 GMT",
       "source": "Kompas.com",
       "color": "#c0392b"
-    },
-    {
-      "title": "Dokter Sebut Terdakwa Kasus Silva Sehat Meski Muntah Darah",
-      "url": "https://www.liputan6.com/regional/read/8362634/dokter-sebut-terdakwa-kasus-silva-sehat-meski-muntah-darah",
-      "image": "https://cdn0-production-images-kly.akamaized.net/LaqQUqlS4mM70YNjtSI_9fUWDSA=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9429666/original/067565900_1798682281-20261228_162509.jpg",
-      "summary": "Terdakwa pembunuh Silva berinisial IDH dinyatakan dalam kondisi sehat usai menjalani pemeriksaan medis di RS Bhayangkara Surabaya.",
-      "publishedAt": "Thu, 31 Dec 2026 01:58:26 GMT",
-      "source": "Liputan6.com",
-      "color": "#e67e22"
     },
     {
       "title": "Kaleidoskop 2026: 7 Isu Wabah dan Penyakit Menular yang Disorot WHO",
@@ -291,24 +311,13 @@
       "trendRank": 5
     },
     {
-      "title": "Penderita Rheumatoid Arthritis Rentan Terkena Infeksi, Ini 4 Cara Mencegahnya",
-      "url": "https://health.kompas.com/read/26L30082700068/penderita-rheumatoid-arthritis-rentan-terkena-infeksi-ini-4-cara-mencegahnya?source=wp_terkini",
-      "image": "https://asset.kompas.com/crops/XkZL7jWlvdgXhzEH5T95U9-iw5g=/0x0:4608x3072/1200x675/filters:watermark(data/photo/2026/01/30/697c819f9c086.png,0,-0,1)/data/photo/2026/08/13/6a7d3b1bd79a6.jpg",
-      "summary": "Penderita rheumatoid arthritis perlu memperhatikan vaksinasi, kebersihan diri, keamanan makanan, hingga gejala infeksi sejak dini.",
-      "publishedAt": "Wed, 30 Dec 2026 01:27:00 GMT",
-      "source": "Kompas.com",
-      "color": "#c0392b"
-    },
-    {
       "title": "Dari Mana Asal Bunyi \"Krek\" di Jari dan Apa Dampaknya? Begini Kata Dokter Ortopedi",
       "url": "https://bogor.tribunnews.com/kesehatan/327030/dari-mana-asal-bunyi-krek-di-jari-dan-apa-dampaknya-begini-kata-dokter-ortopedi",
       "image": "https://asset.tribunnews.com/Ecj1exsxzKRG8ltjzPHaXqrIG_E=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/bogor/foto/bank/originals/kretek-tangan.jpg",
       "summary": "Kebiasaan bunyikan sendi tidak terbukti menyebabkan radang sendi atau pembesaran jari. Ini penjelasan dokter orthopedi.",
       "publishedAt": "Tue, 29 Dec 2026 10:37:09 GMT",
       "source": "Tribunnews.com",
-      "color": "#d35400",
-      "trending": true,
-      "trendRank": 4
+      "color": "#d35400"
     },
     {
       "title": "Konser BTS di Jakarta jadi 'kemenangan' Army dan peluang bagi pelaku usaha – 'Ini bukan rapor kesehatan ekonomi, warga berusaha keras sendiri'",
@@ -325,6 +334,15 @@
       "image": null,
       "summary": "Bea-Cukai Ungkap 11.752 Cartridge Rokok Elektronik Mengandung Etomidate di Pekanbaru Tempo.co",
       "publishedAt": "Mon, 28 Dec 2026 06:02:00 GMT",
+      "source": "Tempo.co",
+      "color": "#2c3e50"
+    },
+    {
+      "title": "Kendala Pemanfaatan Ganja Medis di Indonesia",
+      "url": "https://www.tempo.co/hukum/kendala-pemanfaatan-ganja-medis-di-indonesia-2312236",
+      "image": null,
+      "summary": "Kendala Pemanfaatan Ganja Medis di Indonesia Tempo.co",
+      "publishedAt": "Mon, 28 Dec 2026 03:45:00 GMT",
       "source": "Tempo.co",
       "color": "#2c3e50"
     },
@@ -348,7 +366,7 @@
     },
     {
       "title": "Salah sayatan bisa membuat seseorang kehilangan kemampuan berbahasa – Bagaimana ahli bedah otak menjaga kemampuan bicara pasien?",
-      "url": "https://www.tempo.co/internasional/bbc/salah-sayatan-bisa-membuat-seseorang-kehilangan-kemampuan-berbahasa-%E2%80%93-bagaimana-ahli-bedah-otak-menjaga-kemampuan-bicara-pasien-12632",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNd0JlWGdwWFIxc2pXTnozUmNZUFc4NHIzczlYMG5JTkd5NjBENUxIX3FCbmNPR0VsS2dVV1ZvaW9WeFEzdnQydklFbldUQk93cTd1UGUya3NyNHZXWWRxeUh2WVByZHRiSFVZMFJNZ2FxQ2tzTXlRMDBncDJfalRoZEJWNFUxY1E4RDRrYkFOTTNGMGFtUURiMnNsM0dxLWlSblJiUWtiZE5IYlRWdVh0N002NGtLNjZ4THlLLTBsLTRLOEpmSFZtVEI5b0U3RlJZc0hBa2tLbW12VkI1ZUtOd0ZBNXN1ZXdhMEc3dlF1aktOOURhT3dsMFF4SFgwME5wX1NUYU91Tkk5Y0Nv?oc=5",
       "image": null,
       "summary": "Salah sayatan bisa membuat seseorang kehilangan kemampuan berbahasa – Bagaimana ahli bedah otak menjaga kemampuan bicara pasien? Tempo.co",
       "publishedAt": "Sun, 27 Dec 2026 09:55:00 GMT",
@@ -363,24 +381,6 @@
       "publishedAt": "Sat, 26 Dec 2026 23:20:40 GMT",
       "source": "Liputan6.com",
       "color": "#e67e22"
-    },
-    {
-      "title": "Sumber penularan virus MERS di China masih menjadi misteri – 'Perlu ditangani dengan sangat hati-hati'",
-      "url": "https://www.tempo.co/internasional/bbc/sumber-penularan-virus-mers-di-china-masih-menjadi-misteri-%E2%80%93-perlu-ditangani-dengan-sangat-hati-hati-12629",
-      "image": null,
-      "summary": "Sumber penularan virus MERS di China masih menjadi misteri – 'Perlu ditangani dengan sangat hati-hati' Tempo.co",
-      "publishedAt": "Sat, 26 Dec 2026 08:26:00 GMT",
-      "source": "Tempo.co",
-      "color": "#2c3e50"
-    },
-    {
-      "title": "Alasan Kemenkes Periksa Medsos Pelamar CPNS 2026",
-      "url": "https://www.tempo.co/politik/alasan-kemenkes-periksa-medsos-pelamar-cpns-2026-2312045",
-      "image": null,
-      "summary": "Alasan Kemenkes Periksa Medsos Pelamar CPNS 2026 Tempo.co",
-      "publishedAt": "Sat, 26 Dec 2026 06:40:00 GMT",
-      "source": "Tempo.co",
-      "color": "#2c3e50"
     }
   ]
 }
